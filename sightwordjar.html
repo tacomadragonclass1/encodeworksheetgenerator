@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sight Word Jar Generator</title>
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/sightwordjar.css" />
+</head>
+<body>
+
+<div id="app">
+
+  <aside id="sidebar" class="swj-sidebar">
+    <a id="home-link" href="index.html">&larr; All worksheet makers</a>
+    <h1>
+      Sight Word Jar
+      <span>Generator</span>
+    </h1>
+
+    <div class="control-group">
+      <div class="control-label">Target words (2)</div>
+      <div class="swj-row">
+        <input id="target-1" class="swj-input" type="text" placeholder="have" autocomplete="off" spellcheck="false" />
+        <input id="target-2" class="swj-input" type="text" placeholder="the"  autocomplete="off" spellcheck="false" />
+      </div>
+      <div class="swj-hint">Traced on the right, and hidden 3–6 times each in the jar.</div>
+    </div>
+
+    <div class="control-group">
+      <div class="control-label">Decoy words (2–5)</div>
+      <textarea id="decoys" class="swj-input" rows="3" placeholder="you&#10;is&#10;can" spellcheck="false"></textarea>
+      <div class="swj-hint">One per line, or separated by commas.</div>
+    </div>
+
+    <div class="control-group swj-grow">
+      <div class="control-label">Student names</div>
+      <textarea id="names" class="swj-input" placeholder="Paste your class list, one name per line" spellcheck="false"></textarea>
+      <div class="swj-hint">First letters are capitalized automatically.</div>
+    </div>
+
+    <div class="control-group">
+      <div class="control-label">Preview size</div>
+      <select id="zoom" class="swj-input">
+        <option value="1">Small</option>
+        <option value="1.5" selected>Medium</option>
+        <option value="2">Large (sharper screen grab)</option>
+      </select>
+    </div>
+
+    <div id="status" class="swj-status"></div>
+    <button id="generate-btn" disabled>Generate Jar</button>
+  </aside>
+
+  <main id="preview-area">
+    <div id="preview-placeholder">
+      <div class="icon">🫙</div>
+      <p>Your sight word jar will appear here</p>
+      <small>Enter two target words and some decoys, paste names, and click Generate. Click again for a new mix.</small>
+    </div>
+    <div id="worksheet" class="swj-sheet" style="display:none;"></div>
+  </main>
+
+</div>
+
+<script type="module" src="src/sightwordjar/app.js"></script>
+</body>
+</html>

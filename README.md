@@ -25,7 +25,7 @@ This will:
 
 ## Running locally
 
-Open `index.html` with VS Code Live Server, or run:
+Open `index.html` (the landing page) with VS Code Live Server, or run:
 
 ```bash
 python3 -m http.server 8000
@@ -60,11 +60,29 @@ then visit `http://localhost:8000`.
 
 ---
 
+## Sight Word Jar Generator (`sightwordjar.html`)
+
+Layout, fonts (KG Red Hands in the jar, KG Primary Dots for tracing) and box
+positions come from `sight word jar2.docx`; white space above and below is cropped.
+
+1. **Target words** — two; each is traced on the right and hidden 3–6 times in the jar.
+2. **Decoy words** — 2–5; repeated as needed so the jar looks full.
+3. **Student names** — paste the class list. 20 boxes (3 in the lid, 17 in the body);
+   short lists repeat names to fill, longer lists get one box each. First letters are capitalized.
+4. **Generate Jar** — every click reshuffles positions, tilt and name sizes. Screenshot the white area.
+
+`src/sightwordjar/jarMask.js` (where words may go) and `public/sightwordjar/jar.svg`
+(traced from the template's jar picture) are generated — regenerate both if the jar art changes.
+
+---
+
 ## Project structure
 
 ```
 worksheetgenerator/
-├── index.html              Main app
+├── index.html              Landing page — links to each worksheet maker
+├── cvc.html                CVC Worksheet Maker
+├── sightwordjar.html       Sight Word Jar Generator (src/sightwordjar/, public/sightwordjar/)
 ├── styles/main.css         All styling
 ├── src/
 │   ├── app.js              UI logic and worksheet renderer

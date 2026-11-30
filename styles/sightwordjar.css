@@ -1,0 +1,47 @@
+/* Sight Word Jar Generator — layered on top of main.css */
+
+/* Font family names match the Word template exactly. */
+@font-face {
+  font-family: 'KG Red Hands';
+  src: url('../public/fonts/KGRedHands.ttf') format('truetype');
+  font-display: block;
+}
+@font-face {
+  font-family: 'KG Primary Dots';
+  src: url('../public/fonts/KGPrimaryDots.ttf') format('truetype');
+  font-display: block;
+}
+
+#sidebar.swj-sidebar { overflow-y: auto; }
+
+.swj-row { display: flex; gap: 8px; }
+.swj-row .swj-input { flex: 1; min-width: 0; }
+
+.swj-input {
+  width: 100%;
+  background: #1e1e3c;
+  color: #fff;
+  border: 1px solid #3a3a66;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 14px;
+  resize: vertical;
+}
+.swj-input:focus { outline: none; border-color: #6c63ff; }
+.swj-input::placeholder { color: #5a5a7a; }
+
+.swj-grow { flex: 1 1 auto; min-height: 140px; }
+.swj-grow textarea { flex: 1; min-height: 120px; resize: none; }
+
+.swj-hint { font-size: 11.5px; color: #7c7ca8; }
+
+.swj-status { font-size: 12.5px; color: #a0a0cc; min-height: 1.2em; flex-shrink: 0; }
+.swj-status.error { color: #ff9b9b; }
+
+#worksheet.swj-sheet {
+  width: auto;
+  padding: 0;
+  line-height: 0;
+}
+.swj-sheet svg { display: block; }

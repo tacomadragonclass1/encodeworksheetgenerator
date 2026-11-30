@@ -40,6 +40,15 @@ body {
   top: 0;
 }
 
+#home-link {
+  font-size: 12px;
+  color: #9090bb;
+  text-decoration: none;
+  flex-shrink: 0;
+  margin-bottom: -6px;
+}
+#home-link:hover { color: #ffffff; }
+
 #sidebar h1 {
   font-size: 20px;
   font-weight: 800;
