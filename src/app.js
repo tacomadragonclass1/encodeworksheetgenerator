@@ -201,15 +201,14 @@ function buildSoundFilterRow(f) {
   return row;
 }
 
-// Each dropdown lists values that still have pictured words given the OTHER
-// filter, with that count — so no combination leads to an empty list.
+// Each dropdown lists values that still have words given the OTHER filter,
+// with that count — so no combination leads to an empty list.
 function refreshOnsetOptions() {
   for (const f of SOUND_FILTERS) {
     if (!f.select) continue;
     const counts = {};
     for (const pat of CVC_PATTERNS) {
       for (const w of pat.words) {
-        if (!(w.hasClipart || overrides.has(w.word))) continue;
         if (!matchesSoundFilters(w.word, f.key)) continue;
         const v = splitAtVowel(w.word)[f.key];
         if (v) counts[v] = (counts[v] || 0) + 1;
@@ -298,17 +297,18 @@ function pruneDeselectedWords() {
 }
 
 // ── Word pool ─────────────────────────────────────────────────────────────────
-// A word is available if it has clipart from phonicsData OR from overrides.
+// Every word in the selection is offered. Words without clipart (from
+// phonicsData or overrides) are flagged so the list can show them in red;
+// the worksheet leaves a dashed box to paste a picture into by hand.
 function getAvailableWords() {
   const seen   = new Set();
   const result = [];
   for (const [pat, w] of selectedWordEntries()) {
-    const hasImage = w.hasClipart || overrides.has(w.word);
-    if (hasImage && !seen.has(w.word)) {
-      seen.add(w.word);
-      const image = w.image || overrides.get(w.word) || null;
-      result.push({ word: w.word, image, rime: pat.rime });
-    }
+    if (seen.has(w.word)) continue;
+    seen.add(w.word);
+    const hasImage = !!(w.hasClipart || overrides.has(w.word));
+    const image    = w.image || overrides.get(w.word) || null;
+    result.push({ word: w.word, image, hasImage, rime: pat.rime });
   }
   return result;
 }
@@ -334,7 +334,7 @@ function renderWordList() {
   if (available.length === 0) {
     wordListContainer.classList.add('empty');
     wordListContainer.innerHTML =
-      `<p style="font-size:12px;color:#5a5a7a;text-align:center;padding:8px;">${hasSource() ? 'No pictured words for this selection' : 'Select patterns above'}</p>`;
+      `<p style="font-size:12px;color:#5a5a7a;text-align:center;padding:8px;">${hasSource() ? 'No words for this selection' : 'Select patterns above'}</p>`;
     updateBadge();
     return;
   }
@@ -343,7 +343,9 @@ function renderWordList() {
 
   const hdr = document.createElement('div');
   hdr.className   = 'word-list-header';
-  hdr.textContent = `${available.length} word${available.length > 1 ? 's' : ''} available`;
+  const noPic = available.filter(e => !e.hasImage).length;
+  hdr.textContent = `${available.length} word${available.length > 1 ? 's' : ''} available`
+    + (noPic ? ` · ${noPic} without picture` : '');
   wordListContainer.appendChild(hdr);
 
   const byRime     = {};
@@ -355,10 +357,20 @@ function renderWordList() {
   // Onset/ending words span several rimes, so tag them too
   const showTags = state.selectedPatternIds.size > 1 || hasSoundFilter();
 
-  for (const [rime, entries] of Object.entries(byRime)) {
+  // Pictured words first, red (no picture) words after — each still grouped
+  // by rime — so usable words aren't buried, whatever order patterns were picked.
+  const grouped = Object.values(byRime).flat();
+  const tiers   = [grouped.filter(e => e.hasImage), grouped.filter(e => !e.hasImage)];
+
+  for (const entries of tiers) {
     for (const e of entries) {
+      const rime = e.rime;
       const row = document.createElement('div');
       row.className = 'word-item';
+      if (!e.hasImage) {
+        row.classList.add('no-picture');
+        row.title = 'No picture yet — the worksheet leaves a blank box to paste one into';
+      }
 
       const cb    = document.createElement('input');
       cb.type     = 'checkbox';

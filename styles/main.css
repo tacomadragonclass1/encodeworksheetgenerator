@@ -272,6 +272,10 @@ body {
   flex: 1;
 }
 
+/* Word with no picture yet: still selectable, shown in red */
+.word-item.no-picture { border-color: #7a3040; }
+.word-item.no-picture label { color: #ff6b7a; }
+
 .word-item .word-pattern-tag {
   font-size: 10px;
   color: #7070a0;
