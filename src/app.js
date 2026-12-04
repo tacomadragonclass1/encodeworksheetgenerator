@@ -153,7 +153,7 @@ function buildPatternPanel() {
 // ── Same-onset / same-ending filters (CVC) ───────────────────────────────────
 // Onset = every grapheme before the vowel, ending = every grapheme after it,
 // so onset "b" means b-a-t words only; bl/br words sit under their own entry.
-// Both set → words must match both (b + g → bag, beg, big, bug).
+// Both set → words matching EITHER (b + g → bat, bed… plus bag, dog, rug…).
 function splitAtVowel(word) {
   const gs = getGraphemes(word);
   const v  = gs.findIndex(g => g.isVowel);
@@ -171,11 +171,11 @@ function hasSoundFilter() {
   return !!(state.cvcOnset || state.cvcEnding);
 }
 
-// Does this word pass every active sound filter, optionally ignoring one?
-function matchesSoundFilters(word, skipKey = null) {
+// Does this word match ANY active sound filter? (Filters don't narrow each
+// other: onset b + ending g offers every b- word and every -g word.)
+function matchesSoundFilters(word) {
   const parts = splitAtVowel(word);
-  return SOUND_FILTERS.every(f =>
-    f.key === skipKey || !state[f.stateKey] || parts[f.key] === state[f.stateKey]);
+  return SOUND_FILTERS.some(f => state[f.stateKey] && parts[f.key] === state[f.stateKey]);
 }
 
 function buildSoundFilterRow(f) {
@@ -192,7 +192,7 @@ function buildSoundFilterRow(f) {
   f.select.className = 'sound-filter-select';
   f.select.addEventListener('change', () => {
     state[f.stateKey] = f.select.value;
-    refreshOnsetOptions();   // the other dropdown's counts depend on this one
+    f.select.classList.toggle('active', !!f.select.value);
     onSourceChanged();
   });
 
@@ -201,15 +201,13 @@ function buildSoundFilterRow(f) {
   return row;
 }
 
-// Each dropdown lists values that still have words given the OTHER filter,
-// with that count — so no combination leads to an empty list.
+// Each dropdown lists every onset/ending in the CVC bank, with its word count.
 function refreshOnsetOptions() {
   for (const f of SOUND_FILTERS) {
     if (!f.select) continue;
     const counts = {};
     for (const pat of CVC_PATTERNS) {
       for (const w of pat.words) {
-        if (!matchesSoundFilters(w.word, f.key)) continue;
         const v = splitAtVowel(w.word)[f.key];
         if (v) counts[v] = (counts[v] || 0) + 1;
       }
@@ -229,10 +227,7 @@ function refreshOnsetOptions() {
       }
       if (og.children.length) f.select.appendChild(og);
     }
-    // Keep the current choice even if the other filter emptied it, so a
-    // value never silently disappears; the word list will just say so.
     const cur = state[f.stateKey];
-    if (cur && !counts[cur]) f.select.appendChild(new Option(`${cur}  (0 words)`, cur));
     f.select.value = cur;
     f.select.classList.toggle('active', !!cur);
   }
@@ -285,7 +280,7 @@ function updatePatternCount() {
   const sounds = [
     state.cvcOnset  && `onset ${state.cvcOnset}`,
     state.cvcEnding && `ending ${state.cvcEnding}`,
-  ].filter(Boolean).join(' + ');
+  ].filter(Boolean).join(' or ');
   if (sounds) text = n === 0 ? sounds[0].toUpperCase() + sounds.slice(1) : `${text} + ${sounds}`;
   patternCountEl.textContent = text;
   patternCountEl.classList.toggle('has-selection', hasSource());
