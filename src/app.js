@@ -11,7 +11,11 @@ const state = {
   selectedPatternIds: new Set(),
   selectedWords: [],
   mode: 'encode',
+  cvcOnset: '',    // '' = off; otherwise CVC words with this onset are offered
+  cvcEnding: '',   // same for the final sound; both set → must match both
 };
+
+const CVC_PATTERNS = phonicsData.patterns.filter(p => p.category === 'CVC');
 
 // ── DOM refs ─────────────────────────────────────────────────────────────────
 const patternSelector    = document.getElementById('pattern-selector');
@@ -77,7 +81,8 @@ function onOverrideSaved(word, _filename) {
   // overrides Map already updated by developer.js before this is called.
   // If any patterns are currently selected, the new word should now be
   // visible and selectable in the generator word list.
-  if (state.selectedPatternIds.size > 0) {
+  refreshOnsetOptions();
+  if (hasSource()) {
     renderWordList();
     updateGenerateButton();
   }
@@ -139,7 +144,118 @@ function buildPatternPanel() {
     }
 
     group.appendChild(btnRow);
+    if (cat === 'CVC') SOUND_FILTERS.forEach(f => group.appendChild(buildSoundFilterRow(f)));
     patternSelector.appendChild(group);
+  }
+  refreshOnsetOptions();
+}
+
+// ── Same-onset / same-ending filters (CVC) ───────────────────────────────────
+// Onset = every grapheme before the vowel, ending = every grapheme after it,
+// so onset "b" means b-a-t words only; bl/br words sit under their own entry.
+// Both set → words must match both (b + g → bag, beg, big, bug).
+function splitAtVowel(word) {
+  const gs = getGraphemes(word);
+  const v  = gs.findIndex(g => g.isVowel);
+  if (v === -1) return { onset: '', ending: '' };
+  const join = a => a.map(g => g.grapheme).join('').toLowerCase();
+  return { onset: join(gs.slice(0, v)), ending: join(gs.slice(v + 1)) };
+}
+
+const SOUND_FILTERS = [
+  { key: 'onset',  stateKey: 'cvcOnset',  label: 'Same onset',  select: null },
+  { key: 'ending', stateKey: 'cvcEnding', label: 'Same ending', select: null },
+];
+
+function hasSoundFilter() {
+  return !!(state.cvcOnset || state.cvcEnding);
+}
+
+// Does this word pass every active sound filter, optionally ignoring one?
+function matchesSoundFilters(word, skipKey = null) {
+  const parts = splitAtVowel(word);
+  return SOUND_FILTERS.every(f =>
+    f.key === skipKey || !state[f.stateKey] || parts[f.key] === state[f.stateKey]);
+}
+
+function buildSoundFilterRow(f) {
+  const row = document.createElement('div');
+  row.className = 'onset-row';
+
+  const lbl = document.createElement('label');
+  lbl.className   = 'onset-label';
+  lbl.htmlFor     = `${f.key}-select`;
+  lbl.textContent = f.label;
+
+  f.select    = document.createElement('select');
+  f.select.id = `${f.key}-select`;
+  f.select.className = 'sound-filter-select';
+  f.select.addEventListener('change', () => {
+    state[f.stateKey] = f.select.value;
+    refreshOnsetOptions();   // the other dropdown's counts depend on this one
+    onSourceChanged();
+  });
+
+  row.appendChild(lbl);
+  row.appendChild(f.select);
+  return row;
+}
+
+// Each dropdown lists values that still have pictured words given the OTHER
+// filter, with that count — so no combination leads to an empty list.
+function refreshOnsetOptions() {
+  for (const f of SOUND_FILTERS) {
+    if (!f.select) continue;
+    const counts = {};
+    for (const pat of CVC_PATTERNS) {
+      for (const w of pat.words) {
+        if (!(w.hasClipart || overrides.has(w.word))) continue;
+        if (!matchesSoundFilters(w.word, f.key)) continue;
+        const v = splitAtVowel(w.word)[f.key];
+        if (v) counts[v] = (counts[v] || 0) + 1;
+      }
+    }
+
+    f.select.innerHTML = '';
+    f.select.appendChild(new Option('— none —', ''));
+    const groups = [
+      ['Single letters',    v => v.length === 1],
+      ['Digraphs & blends', v => v.length > 1],
+    ];
+    for (const [name, test] of groups) {
+      const og = document.createElement('optgroup');
+      og.label = name;
+      for (const v of Object.keys(counts).filter(test).sort()) {
+        og.appendChild(new Option(`${v}  (${counts[v]} word${counts[v] > 1 ? 's' : ''})`, v));
+      }
+      if (og.children.length) f.select.appendChild(og);
+    }
+    // Keep the current choice even if the other filter emptied it, so a
+    // value never silently disappears; the word list will just say so.
+    const cur = state[f.stateKey];
+    if (cur && !counts[cur]) f.select.appendChild(new Option(`${cur}  (0 words)`, cur));
+    f.select.value = cur;
+    f.select.classList.toggle('active', !!cur);
+  }
+}
+
+function hasSource() {
+  return state.selectedPatternIds.size > 0 || hasSoundFilter();
+}
+
+// Every [pattern, word] pair the current selection offers (may repeat words).
+function* selectedWordEntries() {
+  for (const patId of state.selectedPatternIds) {
+    const pat = phonicsData.patterns.find(p => p.id === patId);
+    if (!pat) continue;
+    for (const w of pat.words) yield [pat, w];
+  }
+  if (hasSoundFilter()) {
+    for (const pat of CVC_PATTERNS) {
+      for (const w of pat.words) {
+        if (matchesSoundFilters(w.word)) yield [pat, w];
+      }
+    }
   }
 }
 
@@ -147,12 +263,15 @@ function togglePattern(patId, btn) {
   if (state.selectedPatternIds.has(patId)) {
     state.selectedPatternIds.delete(patId);
     btn.classList.remove('active');
-    pruneDeselectedWords();
   } else {
     state.selectedPatternIds.add(patId);
     btn.classList.add('active');
   }
+  onSourceChanged();
+}
 
+function onSourceChanged() {
+  pruneDeselectedWords();
   updatePatternCount();
   renderWordList();
   updateGenerateButton();
@@ -163,10 +282,14 @@ function togglePattern(patId, btn) {
 
 function updatePatternCount() {
   const n = state.selectedPatternIds.size;
-  patternCountEl.textContent = n === 0
-    ? '0 patterns selected'
-    : `${n} pattern${n > 1 ? 's' : ''} selected`;
-  patternCountEl.classList.toggle('has-selection', n > 0);
+  let text = `${n} pattern${n === 1 ? '' : 's'} selected`;
+  const sounds = [
+    state.cvcOnset  && `onset ${state.cvcOnset}`,
+    state.cvcEnding && `ending ${state.cvcEnding}`,
+  ].filter(Boolean).join(' + ');
+  if (sounds) text = n === 0 ? sounds[0].toUpperCase() + sounds.slice(1) : `${text} + ${sounds}`;
+  patternCountEl.textContent = text;
+  patternCountEl.classList.toggle('has-selection', hasSource());
 }
 
 function pruneDeselectedWords() {
@@ -179,16 +302,12 @@ function pruneDeselectedWords() {
 function getAvailableWords() {
   const seen   = new Set();
   const result = [];
-  for (const patId of state.selectedPatternIds) {
-    const pat = phonicsData.patterns.find(p => p.id === patId);
-    if (!pat) continue;
-    for (const w of pat.words) {
-      const hasImage = w.hasClipart || overrides.has(w.word);
-      if (hasImage && !seen.has(w.word)) {
-        seen.add(w.word);
-        const image = w.image || overrides.get(w.word) || null;
-        result.push({ word: w.word, image, rime: pat.rime });
-      }
+  for (const [pat, w] of selectedWordEntries()) {
+    const hasImage = w.hasClipart || overrides.has(w.word);
+    if (hasImage && !seen.has(w.word)) {
+      seen.add(w.word);
+      const image = w.image || overrides.get(w.word) || null;
+      result.push({ word: w.word, image, rime: pat.rime });
     }
   }
   return result;
@@ -196,15 +315,11 @@ function getAvailableWords() {
 
 function buildWordMap() {
   const map = {};
-  for (const patId of state.selectedPatternIds) {
-    const pat = phonicsData.patterns.find(p => p.id === patId);
-    if (!pat) continue;
-    for (const w of pat.words) {
-      if (!map[w.word]) {
-        const hasImage = w.hasClipart || overrides.has(w.word);
-        const image    = w.image || overrides.get(w.word) || null;
-        map[w.word]    = { ...w, hasClipart: hasImage, image, category: pat.category };
-      }
+  for (const [pat, w] of selectedWordEntries()) {
+    if (!map[w.word]) {
+      const hasImage = w.hasClipart || overrides.has(w.word);
+      const image    = w.image || overrides.get(w.word) || null;
+      map[w.word]    = { ...w, hasClipart: hasImage, image, category: pat.category };
     }
   }
   return map;
@@ -219,7 +334,7 @@ function renderWordList() {
   if (available.length === 0) {
     wordListContainer.classList.add('empty');
     wordListContainer.innerHTML =
-      '<p style="font-size:12px;color:#5a5a7a;text-align:center;padding:8px;">Select patterns above</p>';
+      `<p style="font-size:12px;color:#5a5a7a;text-align:center;padding:8px;">${hasSource() ? 'No pictured words for this selection' : 'Select patterns above'}</p>`;
     updateBadge();
     return;
   }
@@ -237,7 +352,8 @@ function renderWordList() {
     byRime[e.rime].push(e);
   }
 
-  const showTags = state.selectedPatternIds.size > 1;
+  // Onset/ending words span several rimes, so tag them too
+  const showTags = state.selectedPatternIds.size > 1 || hasSoundFilter();
 
   for (const [rime, entries] of Object.entries(byRime)) {
     for (const e of entries) {
@@ -310,13 +426,12 @@ function setupModeSelect() {
 
 // ── Generate button state ─────────────────────────────────────────────────────
 function updateGenerateButton() {
-  generateBtn.disabled =
-    state.selectedPatternIds.size === 0 || state.selectedWords.length === 0;
+  generateBtn.disabled = !hasSource() || state.selectedWords.length === 0;
 }
 
 // ── Generate ──────────────────────────────────────────────────────────────────
 function onGenerate() {
-  if (state.selectedPatternIds.size === 0) return;
+  if (!hasSource()) return;
 
   const words = state.selectedWords.slice(0, 10);
 
