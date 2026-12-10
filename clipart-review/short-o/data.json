@@ -1,0 +1,1149 @@
+{
+ "vowel": "o",
+ "model": "Krea 2 Turbo (local, 8 steps)",
+ "skipped": {
+  "bong": "drug-paraphernalia meaning; recommend removing from the -ong list",
+  "gob": "British slang (mouth / spit); recommend removing from the -ob list",
+  "throng": "too obscure for K-1; recommend removing from the -ong list"
+ },
+ "words": [
+  {
+   "word": "cot",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/cot_1.png",
+     "why": "A cot is a small fold-up bed, so the picture is just the bed itself."
+    },
+    {
+     "file": "img/cot_2.png",
+     "why": "Showing a child sleeping on it ties the cot to camping, which kids may know."
+    }
+   ]
+  },
+  {
+   "word": "dot",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/dot_1.png",
+     "why": "Kindergarten rooms use dot markers, so 'dot' is the thing the marker makes."
+    },
+    {
+     "file": "img/dot_3.png",
+     "why": "The one-dot face of a die is a dot the children already count in math games."
+    }
+   ]
+  },
+  {
+   "word": "got",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/got_1.png",
+     "why": "Teach it as 'he GOT a present' - the excited face sells receiving something."
+    },
+    {
+     "file": "img/got_2.png",
+     "why": "Catching a ball is 'I got it!', a phrase kids shout on the playground."
+    },
+    {
+     "file": "img/got_3.png",
+     "why": "Holding a prize says 'she got the trophy'; easy to explain in one line."
+    }
+   ]
+  },
+  {
+   "word": "jot",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/jot_1.png",
+     "why": "Jot means write something down fast, so a quick note with speed lines."
+    },
+    {
+     "file": "img/jot_2.png",
+     "why": "A sticky note is the classic thing you jot on; the scribble is not real letters."
+    },
+    {
+     "file": "img/jot_3.png",
+     "why": "A child jotting down what they see, like a little scientist taking notes."
+    }
+   ]
+  },
+  {
+   "word": "lot",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/lot_1.png",
+     "why": "Teach it as 'a LOT of apples' - too many to fit in the basket."
+    },
+    {
+     "file": "img/lot_2.png",
+     "why": "A tower of books is 'a lot of books' and the wobble makes it funny and memorable."
+    },
+    {
+     "file": "img/lot_3.png",
+     "why": "A parking lot is the noun meaning of lot, if you prefer a concrete place."
+    }
+   ]
+  },
+  {
+   "word": "not",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/not_1.png",
+     "why": "Your own idea: a head-shake and finger-wag is the body language for 'not'."
+    },
+    {
+     "file": "img/not_2.png",
+     "why": "The no-symbol is a sign kids see on doors; read it as 'NOT allowed'."
+    },
+    {
+     "file": "img/not_3.png",
+     "why": "A child refusing food is 'I'm NOT eating that' - a scene every kid recognises."
+    }
+   ]
+  },
+  {
+   "word": "rot",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/rot_1.png",
+     "why": "Stink lines and flies make it obvious the apple has gone bad, which is rot."
+    },
+    {
+     "file": "img/rot_2.png",
+     "why": "An old squished pumpkin after Halloween is a rot example kids have seen."
+    },
+    {
+     "file": "img/rot_3.png",
+     "why": "A crumbly log with mushrooms shows rot in nature."
+    }
+   ]
+  },
+  {
+   "word": "tot",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/tot_1.png",
+     "why": "A tot is a very small child, so a toddler learning to walk."
+    },
+    {
+     "file": "img/tot_2.png",
+     "why": "A toddler with a teddy is the cosiest way to show 'a little tot'."
+    }
+   ]
+  },
+  {
+   "word": "blot",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/blot_1.png",
+     "why": "A splat beside a spilled bottle shows a blot and how it got there."
+    }
+   ]
+  },
+  {
+   "word": "knot",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/knot_1.png",
+     "why": "A knot is concrete - just a rope tied in a knot."
+    },
+    {
+     "file": "img/knot_2.png",
+     "why": "Tying shoes is the knot every kindergartner is learning."
+    }
+   ]
+  },
+  {
+   "word": "plot",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/plot_1.png",
+     "why": "A garden plot is the concrete meaning: a small patch of ground."
+    },
+    {
+     "file": "img/plot_2.png",
+     "why": "A child planting in their own patch: 'this is my plot'."
+    },
+    {
+     "file": "img/plot_3.png",
+     "why": "Story plot - beginning, middle, end - if you'd rather link it to reading."
+    }
+   ]
+  },
+  {
+   "word": "shot",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/shot_1.png",
+     "why": "A basketball shot is the most kid-friendly meaning of shot."
+    },
+    {
+     "file": "img/shot_2.png",
+     "why": "A shot on goal in soccer, the sport most of them play."
+    },
+    {
+     "file": "img/shot_3.png",
+     "why": "A doctor's shot, kept gentle by giving it to a teddy bear."
+    }
+   ]
+  },
+  {
+   "word": "slot",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/slot_1.png",
+     "why": "The coin slot on a piggy bank is a slot every child knows."
+    },
+    {
+     "file": "img/slot_2.png",
+     "why": "A mail slot is the other everyday slot."
+    }
+   ]
+  },
+  {
+   "word": "trot",
+   "source": "bank:-ot",
+   "options": [
+    {
+     "file": "img/trot_1.png",
+     "why": "Trot is how a horse moves, so a mid-stride horse with one leg up."
+    },
+    {
+     "file": "img/trot_2.png",
+     "why": "A child on a trotting pony adds a fun 'trot, trot, trot' moment."
+    }
+   ]
+  },
+  {
+   "word": "pop",
+   "source": "bank:-op",
+   "options": [
+    {
+     "file": "img/pop_1.png",
+     "why": "A balloon going POP is the sound word made visible."
+    },
+    {
+     "file": "img/pop_2.png",
+     "why": "Popcorn pops - kids know the sound and the snack."
+    },
+    {
+     "file": "img/pop_3.png",
+     "why": "Popping a bubble with a finger is a tiny pop every child has made."
+    }
+   ]
+  },
+  {
+   "word": "crop",
+   "source": "bank:-op",
+   "options": [
+    {
+     "file": "img/crop_1.png",
+     "why": "Crops are plants a farmer grows in rows, so rows of corn."
+    },
+    {
+     "file": "img/crop_2.png",
+     "why": "A farmer holding the harvest is 'the crop' being picked."
+    }
+   ]
+  },
+  {
+   "word": "drop",
+   "source": "bank:-op",
+   "options": [
+    {
+     "file": "img/drop_1.png",
+     "why": "A drop of water is the simplest picture of drop."
+    },
+    {
+     "file": "img/drop_2.png",
+     "why": "The verb: letting something fall, with an arrow like your 'sat' picture."
+    },
+    {
+     "file": "img/drop_3.png",
+     "why": "A dripping tap shows one drop at a time."
+    }
+   ]
+  },
+  {
+   "word": "flop",
+   "source": "bank:-op",
+   "options": [
+    {
+     "file": "img/flop_1.png",
+     "why": "A fish out of water flops around - funny and clear."
+    },
+    {
+     "file": "img/flop_2.png",
+     "why": "Flopping onto your bed when you're tired - every kid does it."
+    },
+    {
+     "file": "img/flop_3.png",
+     "why": "A puppy flopping down is a cute way to say flop."
+    }
+   ]
+  },
+  {
+   "word": "plop",
+   "source": "bank:-op",
+   "options": [
+    {
+     "file": "img/plop_1.png",
+     "why": "Plop is the sound a frog makes landing in water."
+    },
+    {
+     "file": "img/plop_2.png",
+     "why": "Food plopped onto a plate - a lunch-line sound."
+    },
+    {
+     "file": "img/plop_3.png",
+     "why": "A pebble going plop in a puddle is quick to explain."
+    }
+   ]
+  },
+  {
+   "word": "prop",
+   "source": "bank:-op",
+   "options": [
+    {
+     "file": "img/prop_1.png",
+     "why": "Props are the things actors use in a play."
+    },
+    {
+     "file": "img/prop_2.png",
+     "why": "To prop is to hold something up with a support, like this stick."
+    },
+    {
+     "file": "img/prop_3.png",
+     "why": "A child holding the tower up is 'propping' it - easy to act out."
+    }
+   ]
+  },
+  {
+   "word": "bog",
+   "source": "bank:-og",
+   "options": [
+    {
+     "file": "img/bog_1.png",
+     "why": "A bog is a wet swampy place, shown with cattails and a frog."
+    },
+    {
+     "file": "img/bog_2.png",
+     "why": "Getting stuck in the mud is what a bog is famous for."
+    }
+   ]
+  },
+  {
+   "word": "cog",
+   "source": "bank:-og",
+   "options": [
+    {
+     "file": "img/cog_1.png",
+     "why": "A cog is a gear wheel, so one gear."
+    },
+    {
+     "file": "img/cog_2.png",
+     "why": "Two gears turning shows how cogs work together."
+    }
+   ]
+  },
+  {
+   "word": "fog",
+   "source": "bank:-og",
+   "options": [
+    {
+     "file": "img/fog_1.png",
+     "why": "Wavy bands hiding a house is how fog looks in line art."
+    },
+    {
+     "file": "img/fog_2.png",
+     "why": "A lighthouse exists to help ships in fog."
+    },
+    {
+     "file": "img/fog_3.png",
+     "why": "A child who can barely see is 'lost in the fog'."
+    }
+   ]
+  },
+  {
+   "word": "hog",
+   "source": "bank:-og",
+   "options": [
+    {
+     "file": "img/hog_1.png",
+     "why": "A hog is a big pig."
+    },
+    {
+     "file": "img/hog_2.png",
+     "why": "A hog wallowing in mud is the picture kids expect."
+    }
+   ]
+  },
+  {
+   "word": "smog",
+   "source": "bank:-og",
+   "options": [
+    {
+     "file": "img/smog_1.png",
+     "why": "Smog is dirty air over a city, so chimneys and a heavy cloud."
+    },
+    {
+     "file": "img/smog_2.png",
+     "why": "A child pinching their nose makes 'yucky air' clear."
+    }
+   ]
+  },
+  {
+   "word": "bob",
+   "source": "bank:-ob",
+   "options": [
+    {
+     "file": "img/bob_1.png",
+     "why": "A bobber bobs on the water - the thing named after the word."
+    },
+    {
+     "file": "img/bob_2.png",
+     "why": "Bobbing for apples - a party game the word comes from."
+    },
+    {
+     "file": "img/bob_3.png",
+     "why": "Bobbing up and down on waves, the arrow showing the motion."
+    }
+   ]
+  },
+  {
+   "word": "cob",
+   "source": "bank:-ob",
+   "options": [
+    {
+     "file": "img/cob_1.png",
+     "why": "Corn on the cob - the cob is the ear of corn."
+    },
+    {
+     "file": "img/cob_2.png",
+     "why": "A child munching corn on the cob is familiar from summer dinners."
+    }
+   ]
+  },
+  {
+   "word": "job",
+   "source": "bank:-ob",
+   "options": [
+    {
+     "file": "img/job_1.png",
+     "why": "Classroom jobs: 'your job is plant waterer' - kids have job charts."
+    },
+    {
+     "file": "img/job_2.png",
+     "why": "A worker in a hard hat is a grown-up going to their job."
+    },
+    {
+     "file": "img/job_3.png",
+     "why": "Community helpers - three people with three different jobs."
+    }
+   ]
+  },
+  {
+   "word": "mob",
+   "source": "bank:-ob",
+   "options": [
+    {
+     "file": "img/mob_1.png",
+     "why": "A crowd of seagulls fighting over a fry is a funny, memorable mob."
+    },
+    {
+     "file": "img/mob_2.png",
+     "why": "Kids mobbing the ice cream truck is a mob they'd understand."
+    },
+    {
+     "file": "img/mob_3.png",
+     "why": "Plain crowd of people, the dictionary meaning."
+    }
+   ]
+  },
+  {
+   "word": "sob",
+   "source": "bank:-ob",
+   "options": [
+    {
+     "file": "img/sob_2.png",
+     "why": "A crying puppy is gentler for children who don't like sad faces."
+    },
+    {
+     "file": "img/sob_3.png",
+     "why": "The broken toy tells the reason for the sobbing."
+    }
+   ]
+  },
+  {
+   "word": "glob",
+   "source": "bank:-ob",
+   "options": [
+    {
+     "file": "img/glob_2.png",
+     "why": "A glob of glue is classroom-familiar (and a lesson in 'too much glue')."
+    },
+    {
+     "file": "img/glob_3.png",
+     "why": "A fat glob of toothpaste is an everyday glob."
+    }
+   ]
+  },
+  {
+   "word": "knob",
+   "source": "bank:-ob",
+   "options": [
+    {
+     "file": "img/knob_1.png",
+     "why": "A door knob is the clearest knob."
+    },
+    {
+     "file": "img/knob_2.png",
+     "why": "Adding the hand and arrow shows what a knob is for."
+    }
+   ]
+  },
+  {
+   "word": "slob",
+   "source": "bank:-ob",
+   "options": [
+    {
+     "file": "img/slob_1.png",
+     "why": "A slob is someone very messy, so the mess does the talking."
+    },
+    {
+     "file": "img/slob_2.png",
+     "why": "A pig making a mess at the table is a playful, non-mean slob."
+    }
+   ]
+  },
+  {
+   "word": "gong",
+   "source": "bank:-ong",
+   "options": [
+    {
+     "file": "img/gong_1.png",
+     "why": "A gong is an object; the sound lines show it ringing."
+    },
+    {
+     "file": "img/gong_2.png",
+     "why": "A child banging the gong is a fun, loud picture."
+    }
+   ]
+  },
+  {
+   "word": "song",
+   "source": "bank:-ong",
+   "options": [
+    {
+     "file": "img/song_1.png",
+     "why": "Music notes coming out of a mouth means singing a song."
+    },
+    {
+     "file": "img/song_2.png",
+     "why": "A bird singing is the classic song picture."
+    }
+   ]
+  },
+  {
+   "word": "prong",
+   "source": "bank:-ong",
+   "options": [
+    {
+     "file": "img/prong_1.png",
+     "why": "Prongs are the points on a fork."
+    },
+    {
+     "file": "img/prong_2.png",
+     "why": "A pitchfork has big obvious prongs."
+    }
+   ]
+  },
+  {
+   "word": "strong",
+   "source": "bank:-ong",
+   "options": [
+    {
+     "file": "img/strong_1.png",
+     "why": "Flexing muscles is the universal 'strong' pose."
+    },
+    {
+     "file": "img/strong_2.png",
+     "why": "Lifting something heavy shows strength in action."
+    },
+    {
+     "file": "img/strong_3.png",
+     "why": "An ant lifting something huge is the 'strongest bug' fact kids love."
+    }
+   ]
+  },
+  {
+   "word": "wrong",
+   "source": "bank:-ong",
+   "options": [
+    {
+     "file": "img/wrong_1.png",
+     "why": "Shoes on the wrong feet - every kindergartner has done it."
+    },
+    {
+     "file": "img/wrong_2.png",
+     "why": "A puzzle piece that won't fit is 'the wrong piece'."
+    },
+    {
+     "file": "img/wrong_3.png",
+     "why": "Thumbs down is the hand sign for 'that's wrong'."
+    }
+   ]
+  },
+  {
+   "word": "clock",
+   "source": "bank:cl-",
+   "options": [
+    {
+     "file": "img/clock_1.png",
+     "why": "A clock is concrete; tick marks instead of numbers keep it text-free."
+    },
+    {
+     "file": "img/clock_2.png",
+     "why": "The alarm clock is the cartoon-classic clock."
+    }
+   ]
+  },
+  {
+   "word": "cloth",
+   "source": "bank:cl-",
+   "options": [
+    {
+     "file": "img/cloth_1.png",
+     "why": "A folded piece of cloth is the plain noun."
+    },
+    {
+     "file": "img/cloth_2.png",
+     "why": "Wiping the table with a cloth shows what cloth is for."
+    }
+   ]
+  },
+  {
+   "word": "flock",
+   "source": "bank:fl-",
+   "options": [
+    {
+     "file": "img/flock_1.png",
+     "why": "A flock is a group of birds flying together."
+    },
+    {
+     "file": "img/flock_2.png",
+     "why": "A flock of sheep is the other common flock."
+    }
+   ]
+  },
+  {
+   "word": "slop",
+   "source": "bank:sl-",
+   "options": [
+    {
+     "file": "img/slop_1.png",
+     "why": "Slop is the mushy food pigs eat."
+    },
+    {
+     "file": "img/slop_2.png",
+     "why": "Slopping soup over the bowl's edge shows the verb."
+    }
+   ]
+  },
+  {
+   "word": "cross",
+   "source": "bank:cr-",
+   "options": [
+    {
+     "file": "img/cross_1.png",
+     "why": "Crossing the street with the crossing guard is school-routine."
+    },
+    {
+     "file": "img/cross_2.png",
+     "why": "Walking across a bridge shows the verb 'cross'."
+    },
+    {
+     "file": "img/cross_3.png",
+     "why": "Cross also means grumpy - a cross face."
+    }
+   ]
+  },
+  {
+   "word": "frost",
+   "source": "bank:fr-",
+   "options": [
+    {
+     "file": "img/frost_1.png",
+     "why": "Frost is the icy pattern on a cold window."
+    },
+    {
+     "file": "img/frost_2.png",
+     "why": "Frost on grass is what they see on a cold morning walk."
+    },
+    {
+     "file": "img/frost_3.png",
+     "why": "Scraping frost off the car is a winter morning job."
+    }
+   ]
+  },
+  {
+   "word": "snob",
+   "source": "bank:sn-",
+   "options": [
+    {
+     "file": "img/snob_1.png",
+     "why": "A snooty cat refusing ordinary food is a gentle snob."
+    },
+    {
+     "file": "img/snob_2.png",
+     "why": "Nose in the air is the classic 'snob' pose."
+    }
+   ]
+  },
+  {
+   "word": "bond",
+   "source": "bank:-nd",
+   "options": [
+    {
+     "file": "img/bond_1.png",
+     "why": "A bond is a close friendship, shown as two friends hugging."
+    },
+    {
+     "file": "img/bond_2.png",
+     "why": "A handshake is a promise or bond."
+    },
+    {
+     "file": "img/bond_3.png",
+     "why": "Glue bonds things together - the 'stick together' meaning."
+    }
+   ]
+  },
+  {
+   "word": "fond",
+   "source": "bank:-nd",
+   "options": [
+    {
+     "file": "img/fond_1.png",
+     "why": "Fond means you really like something - hugging a puppy with hearts."
+    },
+    {
+     "file": "img/fond_2.png",
+     "why": "A treasured teddy is 'I'm fond of my bear'."
+    },
+    {
+     "file": "img/fond_3.png",
+     "why": "A grandparent hug for a warm 'fond' feeling."
+    }
+   ]
+  },
+  {
+   "word": "lost",
+   "source": "bank:-st",
+   "options": [
+    {
+     "file": "img/lost_1.png",
+     "why": "A lost puppy who doesn't know where home is."
+    },
+    {
+     "file": "img/lost_2.png",
+     "why": "A lost mitten - every winter classroom has one."
+    },
+    {
+     "file": "img/lost_3.png",
+     "why": "A child who doesn't know which way to go is lost."
+    }
+   ]
+  },
+  {
+   "word": "stomp",
+   "source": "bank:-mp",
+   "options": [
+    {
+     "file": "img/stomp_1.png",
+     "why": "Puddle stomping is the joyful version of stomp."
+    },
+    {
+     "file": "img/stomp_2.png",
+     "why": "Dinosaurs stomp - kids will act it out."
+    },
+    {
+     "file": "img/stomp_3.png",
+     "why": "An angry stomp, if you want the emotion version."
+    }
+   ]
+  },
+  {
+   "word": "chomp",
+   "source": "bank:-mp",
+   "options": [
+    {
+     "file": "img/chomp_1.png",
+     "why": "Chomp is a big bite - a child biting an apple."
+    },
+    {
+     "file": "img/chomp_2.png",
+     "why": "Alligator jaws going CHOMP - kids already do the arm motion."
+    },
+    {
+     "file": "img/chomp_3.png",
+     "why": "A shark chomp is very memorable."
+    }
+   ]
+  },
+  {
+   "word": "romp",
+   "source": "bank:-mp",
+   "options": [
+    {
+     "file": "img/romp_1.png",
+     "why": "Romp means rough happy play, like puppies tumbling."
+    },
+    {
+     "file": "img/romp_2.png",
+     "why": "Playing wildly in leaves is a romp."
+    },
+    {
+     "file": "img/romp_3.png",
+     "why": "Kittens playing rough is another romp."
+    }
+   ]
+  },
+  {
+   "word": "dock",
+   "source": "new:-ock",
+   "options": [
+    {
+     "file": "img/dock_1.png",
+     "why": "A dock is where boats tie up."
+    },
+    {
+     "file": "img/dock_2.png",
+     "why": "Fishing off a dock is a summer memory."
+    }
+   ]
+  },
+  {
+   "word": "lock",
+   "source": "new:-ock",
+   "options": [
+    {
+     "file": "img/lock_1.png",
+     "why": "A padlock is the clearest lock."
+    },
+    {
+     "file": "img/lock_2.png",
+     "why": "A key in a lock shows what locks do."
+    }
+   ]
+  },
+  {
+   "word": "rock",
+   "source": "new:-ock",
+   "options": [
+    {
+     "file": "img/rock_1.png",
+     "why": "A rock is just a rock."
+    },
+    {
+     "file": "img/rock_2.png",
+     "why": "Rock collecting is a kid favourite."
+    }
+   ]
+  },
+  {
+   "word": "sock",
+   "source": "new:-ock",
+   "options": [
+    {
+     "file": "img/sock_1.png",
+     "why": "One sock is the whole word."
+    },
+    {
+     "file": "img/sock_2.png",
+     "why": "A pair of socks on the line, if you want two."
+    }
+   ]
+  },
+  {
+   "word": "block",
+   "source": "new:-ock",
+   "options": [
+    {
+     "file": "img/block_1.png",
+     "why": "Toy blocks from the block centre."
+    },
+    {
+     "file": "img/block_2.png",
+     "why": "A child stacking blocks shows them in use."
+    }
+   ]
+  },
+  {
+   "word": "shock",
+   "source": "new:-ock",
+   "options": [
+    {
+     "file": "img/shock_1.png",
+     "why": "Shock is a huge surprise, shown with a cartoon shocked face."
+    },
+    {
+     "file": "img/shock_2.png",
+     "why": "A static shock from a door knob - they all know the zap."
+    },
+    {
+     "file": "img/shock_3.png",
+     "why": "A puffed-up startled cat is a classic shock picture."
+    }
+   ]
+  },
+  {
+   "word": "ox",
+   "source": "new:-ox",
+   "options": [
+    {
+     "file": "img/ox_1.png",
+     "why": "An ox is an animal; horns tell it apart from a cow."
+    },
+    {
+     "file": "img/ox_2.png",
+     "why": "An ox pulling a cart is how oxen are pictured in stories."
+    }
+   ]
+  },
+  {
+   "word": "nod",
+   "source": "new:-od",
+   "options": [
+    {
+     "file": "img/nod_1.png",
+     "why": "Nodding yes, with arrows like your 'sat' picture."
+    },
+    {
+     "file": "img/nod_2.png",
+     "why": "'Nodding off' - a sleepy head dropping forward."
+    },
+    {
+     "file": "img/nod_3.png",
+     "why": "A nodding dog for a sillier version."
+    }
+   ]
+  },
+  {
+   "word": "pod",
+   "source": "new:-od",
+   "options": [
+    {
+     "file": "img/pod_1.png",
+     "why": "A pea pod is the everyday pod."
+    },
+    {
+     "file": "img/pod_2.png",
+     "why": "A group of dolphins is called a pod."
+    }
+   ]
+  },
+  {
+   "word": "rod",
+   "source": "new:-od",
+   "options": [
+    {
+     "file": "img/rod_1.png",
+     "why": "A fishing rod is the clearest rod."
+    },
+    {
+     "file": "img/rod_2.png",
+     "why": "A child with a fishing rod and a catch."
+    }
+   ]
+  },
+  {
+   "word": "cod",
+   "source": "new:-od",
+   "options": [
+    {
+     "file": "img/cod_1.png",
+     "why": "A cod is a type of fish."
+    },
+    {
+     "file": "img/cod_2.png",
+     "why": "A fisherman with his catch, 'he caught a cod'."
+    }
+   ]
+  },
+  {
+   "word": "prod",
+   "source": "new:-od",
+   "options": [
+    {
+     "file": "img/prod_1.png",
+     "why": "To prod is to poke - a gentle poke at a sleepy dog."
+    },
+    {
+     "file": "img/prod_2.png",
+     "why": "Poking something with a stick is the textbook prod."
+    },
+    {
+     "file": "img/prod_3.png",
+     "why": "A poke on the shoulder: 'he prodded me'."
+    }
+   ]
+  },
+  {
+   "word": "boss",
+   "source": "new:-oss",
+   "options": [
+    {
+     "file": "img/boss_1.png",
+     "why": "The boss is the one who tells others what to do."
+    },
+    {
+     "file": "img/boss_2.png",
+     "why": "A child in charge of the sandcastle team is a kid-sized boss."
+    },
+    {
+     "file": "img/boss_3.png",
+     "why": "The head chef is boss of the kitchen."
+    }
+   ]
+  },
+  {
+   "word": "moss",
+   "source": "new:-oss",
+   "options": [
+    {
+     "file": "img/moss_1.png",
+     "why": "Moss is the soft green fuzz on rocks."
+    },
+    {
+     "file": "img/moss_2.png",
+     "why": "Moss on a tree, as seen on nature walks."
+    }
+   ]
+  },
+  {
+   "word": "toss",
+   "source": "new:-oss",
+   "options": [
+    {
+     "file": "img/toss_1.png",
+     "why": "Toss means throw gently up - a ball and its arc."
+    },
+    {
+     "file": "img/toss_2.png",
+     "why": "Tossing a pancake is a fun toss."
+    }
+   ]
+  },
+  {
+   "word": "floss",
+   "source": "new:-oss",
+   "options": [
+    {
+     "file": "img/floss_2.png",
+     "why": "The floss itself, if you'd rather show the thing."
+    }
+   ]
+  },
+  {
+   "word": "soft",
+   "source": "new:-oft",
+   "options": [
+    {
+     "file": "img/soft_1.png",
+     "why": "Hugging a fluffy pillow is how 'soft' feels."
+    },
+    {
+     "file": "img/soft_2.png",
+     "why": "A fluffy kitten is the softest thing kids touch."
+    },
+    {
+     "file": "img/soft_3.png",
+     "why": "A feather is a classic 'soft as a feather'."
+    }
+   ]
+  },
+  {
+   "word": "moth",
+   "source": "new:-oth",
+   "options": [
+    {
+     "file": "img/moth_1.png",
+     "why": "A moth is an insect; feathery antennae tell it from a butterfly."
+    },
+    {
+     "file": "img/moth_2.png",
+     "why": "Moths around a light is how kids usually see them."
+    }
+   ]
+  },
+  {
+   "word": "broth",
+   "source": "new:-oth",
+   "options": [
+    {
+     "file": "img/broth_1.png",
+     "why": "Broth is a thin soup, so a steaming bowl."
+    },
+    {
+     "file": "img/broth_2.png",
+     "why": "A soup pot of broth for a kitchen version."
+    }
+   ]
+  },
+  {
+   "word": "golf",
+   "source": "new:-olf",
+   "options": [
+    {
+     "file": "img/golf_1.png",
+     "why": "Golf is a sport: a child mid-swing."
+    },
+    {
+     "file": "img/golf_2.png",
+     "why": "Ball, club and flag together say golf."
+    }
+   ]
+  },
+  {
+   "word": "doll",
+   "source": "new:-oll",
+   "options": [
+    {
+     "file": "img/doll_1.png",
+     "why": "A rag doll is the clearest doll."
+    },
+    {
+     "file": "img/doll_2.png",
+     "why": "A child hugging a doll shows it as a toy."
+    }
+   ]
+  },
+  {
+   "word": "honk",
+   "source": "new:-onk",
+   "options": [
+    {
+     "file": "img/honk_1.png",
+     "why": "Honk is the car horn sound, shown with sound lines."
+    },
+    {
+     "file": "img/honk_2.png",
+     "why": "Geese honk too - a funny farm sound."
+    }
+   ]
+  }
+ ]
+}

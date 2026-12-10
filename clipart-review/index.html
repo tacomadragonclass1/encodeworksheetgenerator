@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clipart Review</title>
+<style>
+  :root {
+    --bg: #f4f2ee; --card: #fff; --ink: #1d1d1f; --muted: #6b6b70; --line: #dddad3;
+    --pick: #1f7a3a; --pick-bg: #e6f4ea; --rej: #b3261e; --rej-bg: #fbe9e7; --accent: #2b59c3;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--card);
+           border-bottom: 1px solid var(--line); padding: 10px 16px; }
+  .bar { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+  h1 { font-size: 18px; margin: 0 8px 0 0; }
+  .prog { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .filters button, .actions button {
+    border: 1px solid var(--line); background: var(--card); border-radius: 999px;
+    padding: 5px 12px; font: inherit; cursor: pointer; }
+  .filters button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .actions { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+  .actions button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  main { max-width: 1200px; margin: 0 auto; padding: 16px; }
+  .intro { color: var(--muted); margin: 0 0 16px; max-width: 70ch; }
+  .intro a { color: var(--accent); }
+  .word { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+          padding: 14px; margin-bottom: 14px; }
+  .word.done { border-color: var(--pick); }
+  .word.redo { border-color: var(--rej); }
+  .whead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 10px; }
+  .whead h2 { margin: 0; font-size: 26px; letter-spacing: .02em; }
+  .tag { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: #eee; color: var(--muted); }
+  .tag.new { background: #fff4d6; color: #7a5a00; }
+  .wstate { font-size: 13px; font-weight: 600; }
+  .wstate.ok { color: var(--pick); } .wstate.bad { color: var(--rej); }
+  .newword { font-size: 13px; display: flex; gap: 6px; align-items: center; }
+  .opts { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+  .opt { border: 2px solid var(--line); border-radius: 10px; padding: 8px; display: flex;
+         flex-direction: column; gap: 8px; background: #fff; }
+  .opt.pick { border-color: var(--pick); background: var(--pick-bg); }
+  .opt.rej  { border-color: var(--rej); background: var(--rej-bg); }
+  .opt.rej img { opacity: .35; }
+  .imgwrap { aspect-ratio: 1; display: grid; place-items: center; background: #fff; border-radius: 6px; cursor: zoom-in; }
+  .imgwrap img { max-width: 100%; max-height: 100%; }
+  .why { font-size: 14px; margin: 0; flex: 1; }
+  .btns { display: flex; gap: 6px; }
+  .btns button { flex: 1; border: 1px solid var(--line); border-radius: 8px; padding: 7px 4px;
+                 font: inherit; font-weight: 600; cursor: pointer; background: #fff; }
+  .btns .p.on { background: var(--pick); color: #fff; border-color: var(--pick); }
+  .btns .r.on { background: var(--rej); color: #fff; border-color: var(--rej); }
+  textarea { width: 100%; margin-top: 10px; font: inherit; font-size: 14px; padding: 6px 8px;
+             border: 1px solid var(--line); border-radius: 8px; min-height: 2.4em; resize: vertical; }
+  .skipped { background: var(--card); border: 1px dashed var(--line); border-radius: 12px; padding: 12px 14px; color: var(--muted); }
+  dialog { border: 0; border-radius: 12px; padding: 0; max-width: 92vw; }
+  dialog img { display: block; max-width: 90vw; max-height: 85vh; }
+  dialog::backdrop { background: rgba(0,0,0,.6); }
+  #toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: var(--ink);
+           color: #fff; padding: 8px 14px; border-radius: 8px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  #toast.show { opacity: 1; }
+  @media (max-width: 600px) { .actions { margin-left: 0; } .opts { grid-template-columns: 1fr 1fr; } .why { font-size: 13px; } }
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <h1>Short o clipart review</h1>
+  <span class="prog" id="prog"></span>
+  <span class="filters" id="filters">
+    <button data-f="all" class="on">All</button>
+    <button data-f="todo">Undecided</button>
+    <button data-f="done">Picked</button>
+    <button data-f="redo">Redo</button>
+  </span>
+  <span class="actions">
+    <button id="copy" class="primary">Copy my choices</button>
+    <button id="issue">Send as GitHub issue</button>
+  </span>
+</div></header>
+<main>
+  <p class="intro">For each word, <b>Pick</b> the picture that goes on worksheets, or <b>Reject</b> the ones that don't work.
+  If every option is rejected, the word goes on the redo list. Add a note if you have a better idea.
+  Words tagged <span class="tag new">proposed new word</span> aren't in the word bank yet. Untick "add this word" to drop the word itself.
+  Your choices save in this browser automatically. When you're done, press <b>Copy my choices</b> and paste the result to Claude.
+  The full word-bank audit is in <a href="https://github.com/tacomadragonclass1/encodeworksheetgenerator/blob/main/clipart-review/AUDIT.md">AUDIT.md</a>.</p>
+  <div id="list"></div>
+</main>
+<dialog id="zoom"><img alt=""></dialog>
+<div id="toast"></div>
+<script>
+const KEY = 'clipart-review-short-o-v1';
+const REPO = 'tacomadragonclass1/encodeworksheetgenerator';
+let data, st = { pick: {}, rej: {}, note: {}, dropWord: {} }, filter = 'all';
+try { Object.assign(st, JSON.parse(localStorage.getItem(KEY)) || {}); } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {} };
+const optId = f => f.replace(/^img\//, '').replace(/\.png$/, '');
+
+function wordState(w) {
+  if (st.pick[w.word]) return 'done';
+  if (w.options.every(o => st.rej[optId(o.file)])) return 'redo';
+  return 'todo';
+}
+
+function render() {
+  const list = document.getElementById('list');
+  list.innerHTML = '';
+  let done = 0, redo = 0;
+  for (const w of data.words) {
+    const s = wordState(w);
+    if (s === 'done') done++; if (s === 'redo') redo++;
+    if (filter !== 'all' && filter !== s) continue;
+    const el = document.createElement('section');
+    el.className = 'word ' + s;
+    const isNew = w.source.startsWith('new:');
+    const fam = w.source.split(':')[1];
+    el.innerHTML = `<div class="whead"><h2>${w.word}</h2>
+      <span class="tag ${isNew ? 'new' : ''}">${isNew ? 'proposed new word · ' + fam : 'in bank · ' + fam}</span>
+      <span class="wstate ${s === 'done' ? 'ok' : s === 'redo' ? 'bad' : ''}">${s === 'done' ? '✓ picked' : s === 'redo' ? '↻ redo' : ''}</span>
+      ${isNew ? `<label class="newword"><input type="checkbox" ${st.dropWord[w.word] ? '' : 'checked'}> add this word to the bank</label>` : ''}
+      </div><div class="opts"></div>
+      <textarea placeholder="Note / better idea for '${w.word}' (optional)">${st.note[w.word] || ''}</textarea>`;
+    const opts = el.querySelector('.opts');
+    for (const o of w.options) {
+      const id = optId(o.file), picked = st.pick[w.word] === id, rej = !!st.rej[id];
+      const c = document.createElement('div');
+      c.className = 'opt' + (picked ? ' pick' : rej ? ' rej' : '');
+      c.innerHTML = `<div class="imgwrap"><img loading="lazy" src="short-o/${o.file}" alt="${w.word} option"></div>
+        <p class="why">${o.why}</p>
+        <div class="btns"><button class="p ${picked ? 'on' : ''}">Pick</button><button class="r ${rej ? 'on' : ''}">Reject</button></div>`;
+      c.querySelector('img').onerror = () => c.querySelector('.imgwrap').textContent = 'not rendered yet';
+      c.querySelector('.imgwrap').onclick = () => { const d = document.getElementById('zoom'); d.querySelector('img').src = 'short-o/' + o.file; d.showModal(); };
+      c.querySelector('.p').onclick = () => {
+        if (picked) delete st.pick[w.word]; else { st.pick[w.word] = id; delete st.rej[id]; }
+        save(); render();
+      };
+      c.querySelector('.r').onclick = () => {
+        if (rej) delete st.rej[id]; else { st.rej[id] = 1; if (picked) delete st.pick[w.word]; }
+        save(); render();
+      };
+      opts.appendChild(c);
+    }
+    const cb = el.querySelector('.newword input');
+    if (cb) cb.onchange = () => { if (cb.checked) delete st.dropWord[w.word]; else st.dropWord[w.word] = 1; save(); };
+    const ta = el.querySelector('textarea');
+    ta.oninput = () => { if (ta.value.trim()) st.note[w.word] = ta.value; else delete st.note[w.word]; save(); };
+    list.appendChild(el);
+  }
+  if (filter === 'all' && data.skipped) {
+    const sk = document.createElement('div'); sk.className = 'skipped';
+    sk.innerHTML = '<b>Not rendered (recommend removing from the bank):</b> ' +
+      Object.entries(data.skipped).map(([k, v]) => `<b>${k}</b> (${v})`).join('; ');
+    list.appendChild(sk);
+  }
+  const n = data.words.length;
+  document.getElementById('prog').textContent = `${done} picked · ${redo} redo · ${n - done - redo} undecided · ${n} words`;
+}
+
+function summary() {
+  const picks = [], redo = [], undecided = [];
+  for (const w of data.words) {
+    const s = wordState(w);
+    if (s === 'done') picks.push(st.pick[w.word]);
+    else if (s === 'redo') redo.push(w.word); else undecided.push(w.word);
+  }
+  const lines = ['CLIPART REVIEW short-o', 'PICK: ' + picks.join(' ')];
+  const rej = Object.keys(st.rej).filter(id => !Object.values(st.pick).includes(id));
+  if (rej.length) lines.push('REJECT: ' + rej.join(' '));
+  if (redo.length) lines.push('REDO: ' + redo.join(' '));
+  if (undecided.length) lines.push('UNDECIDED: ' + undecided.join(' '));
+  const drop = Object.keys(st.dropWord);
+  if (drop.length) lines.push('DO NOT ADD WORD: ' + drop.join(' '));
+  for (const [w, t] of Object.entries(st.note)) lines.push(`NOTE ${w}: ${t.replace(/\s+/g, ' ').trim()}`);
+  return lines.join('\n');
+}
+
+function toast(t) { const el = document.getElementById('toast'); el.textContent = t; el.classList.add('show'); setTimeout(() => el.classList.remove('show'), 2200); }
+
+document.getElementById('copy').onclick = async () => {
+  const s = summary();
+  try { await navigator.clipboard.writeText(s); toast('Copied. Paste it to Claude.'); }
+  catch { prompt('Copy this:', s); }
+};
+document.getElementById('issue').onclick = () => {
+  const u = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent('Clipart review: short o')}&body=${encodeURIComponent('```\n' + summary() + '\n```')}`;
+  window.open(u, '_blank');
+};
+document.getElementById('filters').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  filter = b.dataset.f;
+  document.querySelectorAll('#filters button').forEach(x => x.classList.toggle('on', x === b));
+  render();
+};
+document.getElementById('zoom').onclick = e => e.currentTarget.close();
+fetch('short-o/data.json', { cache: 'no-store' }).then(r => r.json()).then(d => { data = d; render(); })
+  .catch(() => document.getElementById('list').textContent = 'Could not load short-o/data.json');
+</script>
+</body>
+</html>
