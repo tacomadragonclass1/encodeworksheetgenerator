@@ -93,6 +93,11 @@ def main():
             finish(get("/view?" + q)).save(path, optimize=True)
             print(f"{fn}  {time.time()-t:.0f}s", flush=True)
         data["words"].append(entry)
+    ch = os.path.join(OUT, "choices-round1.txt")       # picks already made, shown in every browser
+    if os.path.exists(ch):
+        for line in open(ch):
+            if line.startswith("PICK:"):
+                data["picked"] = {i.rsplit("_", 1)[0]: i for i in line[5:].split()}
     with open(os.path.join(OUT, "data.json"), "w") as f:
         json.dump(data, f, indent=1)
 

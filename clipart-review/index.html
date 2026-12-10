@@ -192,7 +192,11 @@ document.getElementById('filters').onclick = e => {
   render();
 };
 document.getElementById('zoom').onclick = e => e.currentTarget.close();
-fetch('short-o/data.json', { cache: 'no-store' }).then(r => r.json()).then(d => { data = d; render(); })
+fetch('short-o/data.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
+    data = d;
+    // Earlier rounds' picks live in the repo; this browser's own choices win.
+    for (const [w, id] of Object.entries(d.picked || {})) if (!(w in st.pick)) st.pick[w] = id;
+    render(); })
   .catch(() => document.getElementById('list').textContent = 'Could not load short-o/data.json');
 </script>
 </body>

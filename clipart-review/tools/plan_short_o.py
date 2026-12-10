@@ -283,3 +283,49 @@ SKIPPED = {
 # Rendered twice and still wrong (Krea2 drew a plain smiling kid / hollow shape);
 # hidden from review. Every one of these words still has a good option left.
 DROP = {"dot_2", "blot_2", "sob_1", "glob_1", "slob_3", "floss_1"}
+
+# ---------------- Round 2 (after review 2026-12-10) ----------------
+# Rejected round-1 options are hidden; new options continue the numbering.
+DROP |= {"rot_1", "rot_2", "rot_3", "tot_1", "tot_2", "bog_1", "bog_2", "glob_2", "glob_3",
+         "romp_1", "romp_2", "romp_3", "shock_1", "shock_2", "shock_3", "nod_1", "nod_2",
+         "nod_3", "floss_2"}
+ROUND2 = {
+ "rot": [
+   ("A rotten old banana lying on its side, the peel covered in solid black spots and patches, the whole banana limp, wilted and drooping in the middle", "Your idea: a spotty, wilted banana is the rot every kid has seen in the fruit bowl.", False),
+   ("A single overripe banana, peel freckled all over with solid black spots, the stem end bent and floppy, two small wavy stink lines above it", "Same banana with stink lines added, in case the spots alone don't say 'rotten'.", False)],
+ "tot": [
+   ("Three tater tots on a small round plate: little golden cylinder-shaped potato nuggets with a bumpy crispy texture", "Your idea: three tater tots, the cafeteria food they all know.", False),
+   ("Three tater tots lined up in a neat row next to a small cup of ketchup", "Tater tots with ketchup, if the plate version looks like plain rocks.", False)],
+ "frost": [
+   ("One obvious single square window in a wooden frame, a simple six-pointed snowflake floating outside behind the glass, and fogged-up frost creeping in from the four corners of the glass", "Your idea: one window, a snowflake behind it, frost in the corners.", False),
+   ("A simple arched window with a big six-pointed snowflake behind the glass, frosty curled ice patches in each corner of the glass", "Same idea with a rounder window and bigger snowflake.", False)],
+ "shock": [
+   ("Pikachu from Pokemon standing and smiling, a bold zigzag lightning-bolt electric shock crackling off the tip of his tail", "Your idea: Pikachu with an electric shock coming off his tail.", False),
+   ("Pikachu from Pokemon in a cheerful pose, jagged electric sparks and zigzag lightning shooting out from his lightning-bolt-shaped tail", "Pikachu again, with more sparks so 'shock' reads instantly.", False)],
+ "nod": [
+   ("A cartoon child's head and shoulders, smiling, with exactly two bold curved arrows beside the head - one pointing up and one pointing down - and small wiggle motion lines under the chin", "Your idea: a nodding head, one up arrow, one down arrow, wiggle under the chin.", False),
+   ("A smiling cartoon child's head tilted slightly forward, one curved arrow above the forehead pointing up and one curved arrow below the chin pointing down, short wiggle lines just under the chin", "Same nod, with the arrows placed above and below the head instead of beside it.", False)],
+ "floss": [
+   ("A cartoon boy flossing his teeth: both hands hold a strand of dental floss that goes between two of his front teeth, mouth open wide in a big grin", "Your idea: a boy flossing with both hands, the floss between his teeth.", False),
+   ("Close-up of a cartoon boy's face and hands, each hand pinching one end of a thin string of dental floss, the floss slipped down between his top front teeth", "A closer view so the floss between the teeth is easy to see.", False)],
+ "bog": [
+   ("Shrek standing happily in his muddy swamp with cattails and a wooden outhouse behind him", "Shrek's swamp is the most famous bog kids know - 'Shrek lives in a bog'.", True),
+   ("A cartoon child with a surprised face sinking up to the knees in squishy bog mud, cattails around, bubbles in the mud", "Getting stuck in a bog, told from a child's point of view.", False),
+   ("An alligator's eyes and snout peeking out of a murky swamp with cattails, lily pads and a dead tree stump", "A swamp with an alligator peeking out says 'wet, mucky place'.", True)],
+ "glob": [
+   ("A spoon with a big wobbly glob of jello sliding off it, wobble lines around the jello", "A wobbly glob of jello falling off a spoon is funny and clear.", False),
+   ("A ketchup bottle squirting one big glob of ketchup onto a pile of french fries", "A glob of ketchup on fries - kids know the 'splort'.", False),
+   ("An open tub of slime with a big gooey glob oozing over the rim and dripping down the side", "Slime oozing out of its tub, since the hand version failed.", False)],
+ "romp": [
+   ("Bluey and Bingo from Bluey romping and tumbling playfully in the backyard grass, laughing", "Bluey and Bingo's rough-and-tumble play is exactly what a romp is.", True),
+   ("A laughing cartoon child and a happy dog rolling and wrestling together in the grass, motion lines", "A kid and dog rolling around shows rowdy play.", False),
+   ("Three laughing cartoon children chasing each other around a playground, one jumping, motion lines everywhere", "Kids running wild at recess is a romp.", False)],
+}
+PLAN = [(w, src, opts + ROUND2.get(w, [])) for w, src, opts in PLAN]
+
+DROP |= {"shock_4", "nod_5", "glob_4", "floss_4"}
+PLAN = [(w, src, opts + ([
+   ("A cartoon boy with his mouth open wide showing a clear row of big square white teeth, his two hands up at his mouth pulling a long thin line of dental floss tight, the floss line passing down between two of the top front teeth", "Your idea again, with the teeth drawn big so the floss between them shows.", False),
+   ("A big friendly cartoon tooth character with arms, holding a long thin strand of dental floss in both hands and flossing beside a second smiling tooth", "A backup: tooth characters flossing, like the dentist posters.", False),
+ ] if w == "floss" else [])) for w, src, opts in PLAN]
+DROP |= {"floss_5"}

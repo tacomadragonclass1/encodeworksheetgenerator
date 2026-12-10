@@ -1,0 +1,11 @@
+CLIPART REVIEW short-o
+PICK: cot_1 dot_1 got_1 jot_1 lot_2 not_1 blot_1 knot_1 plot_1 shot_3 slot_1 trot_1 pop_2 crop_2 drop_1 flop_1 plop_1 prop_2 cog_1 fog_1 hog_2 smog_1 bob_2 cob_2 job_2 mob_2 sob_3 knob_1 slob_1 gong_1 song_2 prong_2 strong_1 wrong_3 clock_2 cloth_1 flock_1 slop_1 cross_1 snob_2 bond_3 fond_2 lost_3 stomp_3 chomp_3 dock_1 lock_1 rock_1 sock_1 block_1 ox_2 pod_1 rod_1 cod_2 prod_3 boss_2 moss_2 toss_1 moth_1 broth_2 golf_1 doll_1 honk_1
+REJECT: rot_1 rot_2 rot_3 tot_1 tot_2 bog_1 bog_2 glob_2 glob_3 romp_1 romp_2 romp_3 shock_1 shock_2 shock_3 nod_1 nod_2 nod_3 floss_2
+REDO: rot tot bog glob romp shock nod floss
+UNDECIDED: frost soft
+NOTE rot: Let's do a banana with spots and wilted.
+NOTE tot: Let's do tater tots. 3 of them.
+NOTE frost: Let's just do a simple snowflake behind an obvious single window that's fogged up at the corners.
+NOTE shock: Pikachu, with an electric shock coming off his tail.
+NOTE nod: Let's do the nodding head with arrows going up and down, only two of them, one up one down, and a wiggle indicator under the chin.
+NOTE floss: Let's get a boy using dental floss with both hands and the floss going through the teeth.

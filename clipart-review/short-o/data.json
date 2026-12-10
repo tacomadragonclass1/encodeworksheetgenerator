@@ -112,16 +112,12 @@
    "source": "bank:-ot",
    "options": [
     {
-     "file": "img/rot_1.png",
-     "why": "Stink lines and flies make it obvious the apple has gone bad, which is rot."
+     "file": "img/rot_4.png",
+     "why": "Your idea: a spotty, wilted banana is the rot every kid has seen in the fruit bowl."
     },
     {
-     "file": "img/rot_2.png",
-     "why": "An old squished pumpkin after Halloween is a rot example kids have seen."
-    },
-    {
-     "file": "img/rot_3.png",
-     "why": "A crumbly log with mushrooms shows rot in nature."
+     "file": "img/rot_5.png",
+     "why": "Same banana with stink lines added, in case the spots alone don't say 'rotten'."
     }
    ]
   },
@@ -130,12 +126,12 @@
    "source": "bank:-ot",
    "options": [
     {
-     "file": "img/tot_1.png",
-     "why": "A tot is a very small child, so a toddler learning to walk."
+     "file": "img/tot_3.png",
+     "why": "Your idea: three tater tots, the cafeteria food they all know."
     },
     {
-     "file": "img/tot_2.png",
-     "why": "A toddler with a teddy is the cosiest way to show 'a little tot'."
+     "file": "img/tot_4.png",
+     "why": "Tater tots with ketchup, if the plate version looks like plain rocks."
     }
    ]
   },
@@ -336,12 +332,16 @@
    "source": "bank:-og",
    "options": [
     {
-     "file": "img/bog_1.png",
-     "why": "A bog is a wet swampy place, shown with cattails and a frog."
+     "file": "img/bog_3.png",
+     "why": "Shrek's swamp is the most famous bog kids know - 'Shrek lives in a bog'."
     },
     {
-     "file": "img/bog_2.png",
-     "why": "Getting stuck in the mud is what a bog is famous for."
+     "file": "img/bog_4.png",
+     "why": "Getting stuck in a bog, told from a child's point of view."
+    },
+    {
+     "file": "img/bog_5.png",
+     "why": "A swamp with an alligator peeking out says 'wet, mucky place'."
     }
    ]
   },
@@ -492,12 +492,12 @@
    "source": "bank:-ob",
    "options": [
     {
-     "file": "img/glob_2.png",
-     "why": "A glob of glue is classroom-familiar (and a lesson in 'too much glue')."
+     "file": "img/glob_5.png",
+     "why": "A glob of ketchup on fries - kids know the 'splort'."
     },
     {
-     "file": "img/glob_3.png",
-     "why": "A fat glob of toothpaste is an everyday glob."
+     "file": "img/glob_6.png",
+     "why": "Slime oozing out of its tub, since the hand version failed."
     }
    ]
   },
@@ -696,6 +696,14 @@
     {
      "file": "img/frost_3.png",
      "why": "Scraping frost off the car is a winter morning job."
+    },
+    {
+     "file": "img/frost_4.png",
+     "why": "Your idea: one window, a snowflake behind it, frost in the corners."
+    },
+    {
+     "file": "img/frost_5.png",
+     "why": "Same idea with a rounder window and bigger snowflake."
     }
    ]
   },
@@ -808,16 +816,16 @@
    "source": "bank:-mp",
    "options": [
     {
-     "file": "img/romp_1.png",
-     "why": "Romp means rough happy play, like puppies tumbling."
+     "file": "img/romp_4.png",
+     "why": "Bluey and Bingo's rough-and-tumble play is exactly what a romp is."
     },
     {
-     "file": "img/romp_2.png",
-     "why": "Playing wildly in leaves is a romp."
+     "file": "img/romp_5.png",
+     "why": "A kid and dog rolling around shows rowdy play."
     },
     {
-     "file": "img/romp_3.png",
-     "why": "Kittens playing rough is another romp."
+     "file": "img/romp_6.png",
+     "why": "Kids running wild at recess is a romp."
     }
    ]
   },
@@ -896,16 +904,8 @@
    "source": "new:-ock",
    "options": [
     {
-     "file": "img/shock_1.png",
-     "why": "Shock is a huge surprise, shown with a cartoon shocked face."
-    },
-    {
-     "file": "img/shock_2.png",
-     "why": "A static shock from a door knob - they all know the zap."
-    },
-    {
-     "file": "img/shock_3.png",
-     "why": "A puffed-up startled cat is a classic shock picture."
+     "file": "img/shock_5.png",
+     "why": "Pikachu again, with more sparks so 'shock' reads instantly."
     }
    ]
   },
@@ -928,16 +928,8 @@
    "source": "new:-od",
    "options": [
     {
-     "file": "img/nod_1.png",
-     "why": "Nodding yes, with arrows like your 'sat' picture."
-    },
-    {
-     "file": "img/nod_2.png",
-     "why": "'Nodding off' - a sleepy head dropping forward."
-    },
-    {
-     "file": "img/nod_3.png",
-     "why": "A nodding dog for a sillier version."
+     "file": "img/nod_4.png",
+     "why": "Your idea: a nodding head, one up arrow, one down arrow, wiggle under the chin."
     }
    ]
   },
@@ -1052,8 +1044,12 @@
    "source": "new:-oss",
    "options": [
     {
-     "file": "img/floss_2.png",
-     "why": "The floss itself, if you'd rather show the thing."
+     "file": "img/floss_3.png",
+     "why": "Your idea: a boy flossing with both hands, the floss between his teeth."
+    },
+    {
+     "file": "img/floss_6.png",
+     "why": "A backup: tooth characters flossing, like the dentist posters."
     }
    ]
   },
@@ -1145,5 +1141,70 @@
     }
    ]
   }
- ]
+ ],
+ "picked": {
+  "cot": "cot_1",
+  "dot": "dot_1",
+  "got": "got_1",
+  "jot": "jot_1",
+  "lot": "lot_2",
+  "not": "not_1",
+  "blot": "blot_1",
+  "knot": "knot_1",
+  "plot": "plot_1",
+  "shot": "shot_3",
+  "slot": "slot_1",
+  "trot": "trot_1",
+  "pop": "pop_2",
+  "crop": "crop_2",
+  "drop": "drop_1",
+  "flop": "flop_1",
+  "plop": "plop_1",
+  "prop": "prop_2",
+  "cog": "cog_1",
+  "fog": "fog_1",
+  "hog": "hog_2",
+  "smog": "smog_1",
+  "bob": "bob_2",
+  "cob": "cob_2",
+  "job": "job_2",
+  "mob": "mob_2",
+  "sob": "sob_3",
+  "knob": "knob_1",
+  "slob": "slob_1",
+  "gong": "gong_1",
+  "song": "song_2",
+  "prong": "prong_2",
+  "strong": "strong_1",
+  "wrong": "wrong_3",
+  "clock": "clock_2",
+  "cloth": "cloth_1",
+  "flock": "flock_1",
+  "slop": "slop_1",
+  "cross": "cross_1",
+  "snob": "snob_2",
+  "bond": "bond_3",
+  "fond": "fond_2",
+  "lost": "lost_3",
+  "stomp": "stomp_3",
+  "chomp": "chomp_3",
+  "dock": "dock_1",
+  "lock": "lock_1",
+  "rock": "rock_1",
+  "sock": "sock_1",
+  "block": "block_1",
+  "ox": "ox_2",
+  "pod": "pod_1",
+  "rod": "rod_1",
+  "cod": "cod_2",
+  "prod": "prod_3",
+  "boss": "boss_2",
+  "moss": "moss_2",
+  "toss": "toss_1",
+  "moth": "moth_1",
+  "broth": "broth_2",
+  "golf": "golf_1",
+  "doll": "doll_1",
+  "honk": "honk_1"
+ }
 }
