@@ -1,21 +1,24 @@
 #!/usr/bin/env python3
-"""Render the short-o plan on local Krea2 (ComfyUI :8188) into the review folder.
+"""Render a vowel's clipart plan (tools/plan_short_<v>.py) on local Krea2 (ComfyUI :8188) into the review folder.
 
 Uses PreviewImage (ComfyUI temp dir) instead of SaveImage so nothing lands in
 ~/ComfyUI/output, which a timer pushes to Google Drive.
 
-Output: clipart-review/short-o/img/<word>_<n>.png  (thresholded to pure black/white,
-auto-cropped, max 512px) and clipart-review/short-o/data.json.
+Usage: render.py <vowel> [word ...]   e.g. render.py e   or   render.py o not sock
+Output: clipart-review/short-<v>/img/<word>_<n>.png  (thresholded to pure black/white,
+auto-cropped, max 512px) and clipart-review/short-<v>/data.json.
 Re-running skips images that already exist (delete one to re-render it).
 """
-import json, os, random, sys, time, urllib.request, urllib.parse, io
+import json, os, random, sys, time, urllib.request, urllib.parse, io, importlib
 from PIL import Image, ImageOps
 
 sys.path.insert(0, os.path.dirname(__file__))
-from plan_short_o import PLAN, SKIPPED, DROP
+VOWEL = sys.argv[1]
+_plan = importlib.import_module(f"plan_short_{VOWEL}")
+PLAN, SKIPPED, DROP = _plan.PLAN, _plan.SKIPPED, _plan.DROP
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "..", "short-o")
+OUT = os.path.join(HERE, "..", f"short-{VOWEL}")
 IMG = os.path.join(OUT, "img")
 COMFY = "http://127.0.0.1:8188"
 
@@ -63,8 +66,8 @@ def finish(raw):
 
 def main():
     os.makedirs(IMG, exist_ok=True)
-    only = set(sys.argv[1:])
-    data = {"vowel": "o", "model": "Krea 2 Turbo (local, 8 steps)", "skipped": SKIPPED, "words": []}
+    only = set(sys.argv[2:])
+    data = {"vowel": VOWEL, "model": "Krea 2 Turbo (local, 8 steps)", "skipped": SKIPPED, "words": []}
     for word, src, opts in PLAN:
         entry = {"word": word, "source": src, "options": []}
         for n, (subj, why, scene) in enumerate(opts, 1):
@@ -80,7 +83,7 @@ def main():
                 style = style.replace("every enclosed shape left as blank white paper", "the named shape filled solid black, everything else blank white paper")
             prompt = subj + "." + style
             t = time.time()
-            pid = post("/prompt", {"prompt": graph(prompt, random.randrange(2**32)), "client_id": "cvc-o"})["prompt_id"]
+            pid = post("/prompt", {"prompt": graph(prompt, random.randrange(2**32)), "client_id": f"cvc-{VOWEL}"})["prompt_id"]
             while True:
                 time.sleep(2)
                 h = json.loads(get("/history/" + pid))
@@ -93,8 +96,10 @@ def main():
             finish(get("/view?" + q)).save(path, optimize=True)
             print(f"{fn}  {time.time()-t:.0f}s", flush=True)
         data["words"].append(entry)
-    ch = os.path.join(OUT, "choices-round1.txt")       # picks already made, shown in every browser
-    if os.path.exists(ch):
+    # Picks already made (latest choices file wins), shown in every browser.
+    chs = [os.path.join(OUT, f) for f in ("choices-final.txt", "choices-round2.txt", "choices-round1.txt")]
+    ch = next((c for c in chs if os.path.exists(c)), None)
+    if ch:
         for line in open(ch):
             if line.startswith("PICK:"):
                 data["picked"] = {i.rsplit("_", 1)[0]: i for i in line[5:].split()}

@@ -65,7 +65,8 @@
 </head>
 <body>
 <header><div class="bar">
-  <h1>Short o clipart review</h1>
+  <h1 id="title">Clipart review</h1>
+  <span class="filters" id="sets"></span>
   <span class="prog" id="prog"></span>
   <span class="filters" id="filters">
     <button data-f="all" class="on">All</button>
@@ -89,7 +90,11 @@
 <dialog id="zoom"><img alt=""></dialog>
 <div id="toast"></div>
 <script>
-const KEY = 'clipart-review-short-o-v1';
+const SETS = ['short-e', 'short-o'];          // newest first; the first is the default
+const SET = SETS.includes(new URLSearchParams(location.search).get('set')) ? new URLSearchParams(location.search).get('set') : SETS[0];
+const KEY = SET === 'short-o' ? 'clipart-review-short-o-v1' : `clipart-review-${SET}-v1`;
+document.getElementById('title').textContent = SET.replace('short-', 'Short ') + ' clipart review';
+document.getElementById('sets').innerHTML = SETS.map(s => `<button class="${s === SET ? 'on' : ''}" onclick="location.search='?set=${s}'">${s.replace('short-', 'short ')}</button>`).join('');
 const REPO = 'tacomadragonclass1/encodeworksheetgenerator';
 let data, st = { pick: {}, rej: {}, note: {}, dropWord: {} }, filter = 'all';
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY)) || {}); } catch {}
@@ -125,11 +130,11 @@ function render() {
       const id = optId(o.file), picked = st.pick[w.word] === id, rej = !!st.rej[id];
       const c = document.createElement('div');
       c.className = 'opt' + (picked ? ' pick' : rej ? ' rej' : '');
-      c.innerHTML = `<div class="imgwrap"><img loading="lazy" src="short-o/${o.file}" alt="${w.word} option"></div>
+      c.innerHTML = `<div class="imgwrap"><img loading="lazy" src="${SET}/${o.file}" alt="${w.word} option"></div>
         <p class="why">${o.why}</p>
         <div class="btns"><button class="p ${picked ? 'on' : ''}">Pick</button><button class="r ${rej ? 'on' : ''}">Reject</button></div>`;
       c.querySelector('img').onerror = () => c.querySelector('.imgwrap').textContent = 'not rendered yet';
-      c.querySelector('.imgwrap').onclick = () => { const d = document.getElementById('zoom'); d.querySelector('img').src = 'short-o/' + o.file; d.showModal(); };
+      c.querySelector('.imgwrap').onclick = () => { const d = document.getElementById('zoom'); d.querySelector('img').src = SET + '/' + o.file; d.showModal(); };
       c.querySelector('.p').onclick = () => {
         if (picked) delete st.pick[w.word]; else { st.pick[w.word] = id; delete st.rej[id]; }
         save(); render();
@@ -163,7 +168,7 @@ function summary() {
     if (s === 'done') picks.push(st.pick[w.word]);
     else if (s === 'redo') redo.push(w.word); else undecided.push(w.word);
   }
-  const lines = ['CLIPART REVIEW short-o', 'PICK: ' + picks.join(' ')];
+  const lines = ['CLIPART REVIEW ' + SET, 'PICK: ' + picks.join(' ')];
   const rej = Object.keys(st.rej).filter(id => !Object.values(st.pick).includes(id));
   if (rej.length) lines.push('REJECT: ' + rej.join(' '));
   if (redo.length) lines.push('REDO: ' + redo.join(' '));
@@ -182,7 +187,7 @@ document.getElementById('copy').onclick = async () => {
   catch { prompt('Copy this:', s); }
 };
 document.getElementById('issue').onclick = () => {
-  const u = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent('Clipart review: short o')}&body=${encodeURIComponent('```\n' + summary() + '\n```')}`;
+  const u = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent('Clipart review: ' + SET)}&body=${encodeURIComponent('```\n' + summary() + '\n```')}`;
   window.open(u, '_blank');
 };
 document.getElementById('filters').onclick = e => {
@@ -192,12 +197,12 @@ document.getElementById('filters').onclick = e => {
   render();
 };
 document.getElementById('zoom').onclick = e => e.currentTarget.close();
-fetch('short-o/data.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
+fetch(SET + '/data.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
     data = d;
     // Earlier rounds' picks live in the repo; this browser's own choices win.
     for (const [w, id] of Object.entries(d.picked || {})) if (!(w in st.pick)) st.pick[w] = id;
     render(); })
-  .catch(() => document.getElementById('list').textContent = 'Could not load short-o/data.json');
+  .catch(() => document.getElementById('list').textContent = 'Could not load ' + SET + '/data.json');
 </script>
 </body>
 </html>
