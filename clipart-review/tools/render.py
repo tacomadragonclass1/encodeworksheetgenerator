@@ -81,6 +81,8 @@ def main():
             style = STYLE.format(iso=SCENE if scene else ISO)
             if "solid black" in subj:   # dots/blots must stay filled
                 style = style.replace("every enclosed shape left as blank white paper", "the named shape filled solid black, everything else blank white paper")
+            if '"' in subj:   # the user asked for these exact printed letters
+                style = style.replace("No lettering, words, numbers or text anywhere in the drawing.", "The quoted letters are the only text in the drawing.")
             prompt = subj + "." + style
             t = time.time()
             pid = post("/prompt", {"prompt": graph(prompt, random.randrange(2**32)), "client_id": f"cvc-{VOWEL}"})["prompt_id"]

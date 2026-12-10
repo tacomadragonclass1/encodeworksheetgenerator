@@ -311,3 +311,29 @@ PLAN = [(w, src, opts + ([
    ("Two cartoon toy cars that just bumped into each other, the front bumper of one car crumpled and crinkled, small crash stars around the bump", "A little fender-bender: the crumpled bumper is the dent.", False),
    ("A metal bucket with one side badly smashed in, crinkled zigzag fold lines across the smashed side, a baseball lying next to it", "A ball hit the bucket and left a dent.", False),
  ] if w == "dent" else [])) for w, src, opts in PLAN]
+
+# ---- round 2 (after the user's round-1 picks, choices-round1.txt) ----
+# Decided without new art: shown in the "not drawn" box, removed from the page.
+SKIPPED.update({
+  "trend": "dropped from the word list (user's call)",
+  "sent": "will use the same picture as send",
+  "spent": "kept as a word, no picture",
+  "went": "kept as a word, no picture",
+  "yelp": "no picture",
+  "kept": "no picture",
+})
+ROUND2 = {
+ "met": [
+   ("Two cartoon children facing each other reaching out and shaking hands, meeting for the first time, shy friendly smiles, side view, their clasped hands in the middle of the picture", "'Nice to meet you!' - a handshake when you first meet.", False),
+   ("Two cartoon children standing face to face, each stretching one hand out toward the other for a handshake, the two hands about to touch in the middle, curious friendly faces", "The moment two kids meet and reach out to shake hands.", False)],
+ "end": [
+   ("An open storybook lying flat, showing its last page; on the right-hand page the big bold printed letters \"THE E\" are visible and a child's thumb covers the rest of the word", "The last page of a story says THE END - the thumb hides the ND so kids sound it out.", False),
+   ("An open storybook lying flat on its last page; the right-hand page shows the big bold printed letters \"THE E\" followed by a solid black ink blot hiding the rest of the word", "THE END with the ND blotted out - kids finish the word.", False),
+   ("An open storybook lying flat on its last page; the right-hand page shows two printed words, \"THE\" and then a capital \"E\" with a space between them, and just to the right of that second E a cartoon hand rests flat on the page hiding the rest of the word", "A hand covers the ND of THE END - kids guess the hidden letters.", False)],
+ "stem": [
+   ("A single tall daisy flower with a long stem and two leaves, and a big bold arrow beside it pointing straight at the middle of the stem", "The arrow points at the stem.", False),
+   ("A single tulip with a long thick stem and one leaf, a bold curved arrow coming from the side pointing at the stem", "Flower with an arrow showing which part is the stem.", False)],
+}
+PLAN = [(w, src, opts + ROUND2.get(w, [])) for w, src, opts in PLAN if w not in SKIPPED]
+DROP |= {f"{w}_{n}" for w, n in [("met", 1), ("met", 2), ("end", 1), ("end", 2), ("end", 3), ("stem", 1), ("stem", 2)]}
+DROP |= {"end_6"}   # Krea2 will not draw the E next to a covering hand

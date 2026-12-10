@@ -4,7 +4,13 @@
  "skipped": {
   "fend": "too obscure for K-1; recommend removing from -end",
   "rend": "too obscure for K-1; recommend removing from -end",
-  "lent": "religious / obscure; recommend removing from -nt"
+  "lent": "religious / obscure; recommend removing from -nt",
+  "trend": "dropped from the word list (user's call)",
+  "sent": "will use the same picture as send",
+  "spent": "kept as a word, no picture",
+  "went": "kept as a word, no picture",
+  "yelp": "no picture",
+  "kept": "no picture"
  },
  "words": [
   {
@@ -66,12 +72,12 @@
    "source": "bank:-et",
    "options": [
     {
-     "file": "img/met_1.png",
-     "why": "'We met today' - two kids saying hi for the first time."
+     "file": "img/met_3.png",
+     "why": "'Nice to meet you!' - a handshake when you first meet."
     },
     {
-     "file": "img/met_2.png",
-     "why": "Meeting a new puppy, nose to nose."
+     "file": "img/met_4.png",
+     "why": "The moment two kids meet and reach out to shake hands."
     }
    ]
   },
@@ -496,38 +502,16 @@
    ]
   },
   {
-   "word": "trend",
-   "source": "bank:-end",
-   "options": [
-    {
-     "file": "img/trend_1.png",
-     "why": "A trend is when everyone does the same thing - matching sunglasses."
-    },
-    {
-     "file": "img/trend_2.png",
-     "why": "A trend line going up - if you ever teach graphs."
-    },
-    {
-     "file": "img/trend_3.png",
-     "why": "Everyone doing the same dance is a trend."
-    }
-   ]
-  },
-  {
    "word": "end",
    "source": "bank:-nd",
    "options": [
     {
-     "file": "img/end_1.png",
-     "why": "The end of the race - the finish line."
+     "file": "img/end_4.png",
+     "why": "The last page of a story says THE END - the thumb hides the ND so kids sound it out."
     },
     {
-     "file": "img/end_2.png",
-     "why": "The end of the train - the caboose."
-    },
-    {
-     "file": "img/end_3.png",
-     "why": "Finishing a book - the end of the story."
+     "file": "img/end_5.png",
+     "why": "THE END with the ND blotted out - kids finish the word."
     }
    ]
   },
@@ -712,34 +696,6 @@
    ]
   },
   {
-   "word": "sent",
-   "source": "bank:-nt",
-   "options": [
-    {
-     "file": "img/sent_1.png",
-     "why": "The letter has been sent - off goes the mail truck."
-    },
-    {
-     "file": "img/sent_2.png",
-     "why": "A letter sent flying to Grandma's house."
-    }
-   ]
-  },
-  {
-   "word": "spent",
-   "source": "bank:-nt",
-   "options": [
-    {
-     "file": "img/spent_1.png",
-     "why": "Spent means all tired out."
-    },
-    {
-     "file": "img/spent_2.png",
-     "why": "All the money spent."
-    }
-   ]
-  },
-  {
    "word": "vent",
    "source": "bank:-nt",
    "options": [
@@ -750,24 +706,6 @@
     {
      "file": "img/vent_2.png",
      "why": "Air blowing from a vent, shown with a ribbon."
-    }
-   ]
-  },
-  {
-   "word": "went",
-   "source": "bank:-nt",
-   "options": [
-    {
-     "file": "img/went_1.png",
-     "why": "Went is the past of 'go' - they went away."
-    },
-    {
-     "file": "img/went_2.png",
-     "why": "'She went outside.'"
-    },
-    {
-     "file": "img/went_3.png",
-     "why": "'He went down the slide.'"
     }
    ]
   },
@@ -1068,20 +1006,6 @@
    ]
   },
   {
-   "word": "yelp",
-   "source": "new:-elp",
-   "options": [
-    {
-     "file": "img/yelp_1.png",
-     "why": "A yelp is a sudden little cry."
-    },
-    {
-     "file": "img/yelp_2.png",
-     "why": "A crab pinch makes the dog yelp."
-    }
-   ]
-  },
-  {
    "word": "hem",
    "source": "new:-em",
    "options": [
@@ -1100,12 +1024,12 @@
    "source": "new:-em",
    "options": [
     {
-     "file": "img/stem_1.png",
-     "why": "The stem holds up the flower."
+     "file": "img/stem_3.png",
+     "why": "The arrow points at the stem."
     },
     {
-     "file": "img/stem_2.png",
-     "why": "Cherry stems."
+     "file": "img/stem_4.png",
+     "why": "Flower with an arrow showing which part is the stem."
     }
    ]
   },
@@ -1130,20 +1054,6 @@
     {
      "file": "img/wept_1.png",
      "why": "Wept means cried."
-    }
-   ]
-  },
-  {
-   "word": "kept",
-   "source": "new:-ept",
-   "options": [
-    {
-     "file": "img/kept_1.png",
-     "why": "'She kept the ladybug' (for a little while!)."
-    },
-    {
-     "file": "img/kept_2.png",
-     "why": "Keeping your treasures in a box."
     }
    ]
   },
@@ -1271,5 +1181,80 @@
     }
    ]
   }
- ]
+ ],
+ "picked": {
+  "bet": "bet_1",
+  "get": "get_1",
+  "let": "let_1",
+  "set": "set_3",
+  "den": "den_1",
+  "when": "when_1",
+  "then": "then_1",
+  "led": "led_3",
+  "red": "red_2",
+  "wed": "wed_1",
+  "bled": "bled_1",
+  "fled": "fled_2",
+  "keg": "keg_2",
+  "peg": "peg_1",
+  "best": "best_3",
+  "pest": "pest_1",
+  "rest": "rest_2",
+  "test": "test_1",
+  "vest": "vest_1",
+  "west": "west_1",
+  "zest": "zest_1",
+  "chest": "chest_1",
+  "crest": "crest_1",
+  "lend": "lend_2",
+  "mend": "mend_1",
+  "send": "send_1",
+  "tend": "tend_1",
+  "blend": "blend_1",
+  "spend": "spend_1",
+  "dress": "dress_1",
+  "fresh": "fresh_1",
+  "press": "press_1",
+  "sketch": "sketch_2",
+  "smell": "smell_1",
+  "step": "step_1",
+  "stretch": "stretch_1",
+  "elk": "elk_1",
+  "bent": "bent_2",
+  "cent": "cent_1",
+  "dent": "dent_4",
+  "rent": "rent_1",
+  "vent": "vent_1",
+  "quest": "quest_2",
+  "bell": "bell_2",
+  "fell": "fell_3",
+  "sell": "sell_1",
+  "tell": "tell_1",
+  "well": "well_1",
+  "yell": "yell_1",
+  "shell": "shell_2",
+  "spell": "spell_1",
+  "mess": "mess_1",
+  "less": "less_1",
+  "chess": "chess_1",
+  "deck": "deck_2",
+  "peck": "peck_1",
+  "check": "check_1",
+  "speck": "speck_2",
+  "belt": "belt_1",
+  "melt": "melt_1",
+  "felt": "felt_2",
+  "help": "help_1",
+  "hem": "hem_1",
+  "slept": "slept_1",
+  "wept": "wept_1",
+  "bench": "bench_1",
+  "elf": "elf_2",
+  "shelf": "shelf_1",
+  "left": "left_1",
+  "next": "next_1",
+  "egg": "egg_1",
+  "yes": "yes_1",
+  "yet": "yet_3"
+ }
 }

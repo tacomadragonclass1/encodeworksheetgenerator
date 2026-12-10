@@ -1,0 +1,13 @@
+CLIPART REVIEW short-e
+PICK: bet_1 get_1 let_1 set_3 den_1 when_1 then_1 led_3 red_2 wed_1 bled_1 fled_2 keg_2 peg_1 best_3 pest_1 rest_2 test_1 vest_1 west_1 zest_1 chest_1 crest_1 lend_2 mend_1 send_1 tend_1 blend_1 spend_1 dress_1 fresh_1 press_1 sketch_2 smell_1 step_1 stretch_1 elk_1 bent_2 cent_1 dent_4 rent_1 vent_1 quest_2 bell_2 fell_3 sell_1 tell_1 well_1 yell_1 shell_2 spell_1 mess_1 less_1 chess_1 deck_2 peck_1 check_1 speck_2 belt_1 melt_1 felt_2 help_1 hem_1 slept_1 wept_1 bench_1 elf_2 shelf_1 left_1 next_1 egg_1 yes_1 yet_3
+REJECT: trend_1 trend_2 trend_3 end_1 end_2 end_3 spent_1 spent_2 went_1 went_2 went_3 yelp_1 yelp_2 stem_1 stem_2 kept_1 kept_2 met_1 met_2 sent_1 sent_2
+REDO: met trend end sent spent went yelp stem kept
+NOTE met: Two children extending their hands to shake hands meeting for the first time.
+NOTE trend: drop the word "trend" from the list
+NOTE end: An open book on the last page with the letters THE and then a capital E with the ND obscured.
+NOTE sent: Use the same picture as send.
+NOTE spent: no image replacement
+NOTE went: no image replacement.
+NOTE yelp: no image replacement
+NOTE stem: Redo the flower with an arrow pointing at the stem.
+NOTE kept: no image replacement
