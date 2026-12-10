@@ -1,4 +1,4 @@
-// AUTO-GENERATED — run scripts/extract_assets.py to regenerate
+// Hand-maintained since 2026-12 (the source .docx files are gone; do NOT run extract_assets.py)
 export const phonicsData = {
   "patterns": [
     {
@@ -1503,6 +1503,58 @@ export const phonicsData = {
       ]
     },
     {
+      "id": "cvc-short-o-families-od",
+      "displayName": "Short O Families  -od",
+      "category": "CVC",
+      "family": "Short O Families",
+      "templateType": "cvc",
+      "rime": "-od",
+      "words": [
+        {
+          "word": "nod",
+          "hasClipart": false
+        },
+        {
+          "word": "pod",
+          "hasClipart": false
+        },
+        {
+          "word": "rod",
+          "hasClipart": false
+        },
+        {
+          "word": "cod",
+          "hasClipart": false
+        },
+        {
+          "word": "prod",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-o-families-ox",
+      "displayName": "Short O Families  -ox",
+      "category": "CVC",
+      "family": "Short O Families",
+      "templateType": "cvc",
+      "rime": "-ox",
+      "words": [
+        {
+          "word": "ox",
+          "hasClipart": false
+        },
+        {
+          "word": "box",
+          "hasClipart": false
+        },
+        {
+          "word": "fox",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
       "id": "cvc-short-o-families-ong",
       "displayName": "Short O Families  -ong",
       "category": "Ending Blends",
@@ -1541,6 +1593,156 @@ export const phonicsData = {
         },
         {
           "word": "wrong",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-o-families-ock",
+      "displayName": "Short O Families  -ock",
+      "category": "Ending Blends",
+      "family": "Short O Families",
+      "templateType": "blends",
+      "rime": "-ock",
+      "words": [
+        {
+          "word": "dock",
+          "hasClipart": false
+        },
+        {
+          "word": "lock",
+          "hasClipart": false
+        },
+        {
+          "word": "rock",
+          "hasClipart": false
+        },
+        {
+          "word": "sock",
+          "hasClipart": false
+        },
+        {
+          "word": "block",
+          "hasClipart": false
+        },
+        {
+          "word": "shock",
+          "hasClipart": false
+        },
+        {
+          "word": "clock",
+          "hasClipart": false
+        },
+        {
+          "word": "flock",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-o-families-oss",
+      "displayName": "Short O Families  -oss",
+      "category": "Ending Blends",
+      "family": "Short O Families",
+      "templateType": "blends",
+      "rime": "-oss",
+      "words": [
+        {
+          "word": "boss",
+          "hasClipart": false
+        },
+        {
+          "word": "moss",
+          "hasClipart": false
+        },
+        {
+          "word": "toss",
+          "hasClipart": false
+        },
+        {
+          "word": "floss",
+          "hasClipart": false
+        },
+        {
+          "word": "cross",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-o-families-oth",
+      "displayName": "Short O Families  -oth",
+      "category": "Ending Blends",
+      "family": "Short O Families",
+      "templateType": "blends",
+      "rime": "-oth",
+      "words": [
+        {
+          "word": "moth",
+          "hasClipart": false
+        },
+        {
+          "word": "broth",
+          "hasClipart": false
+        },
+        {
+          "word": "cloth",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-o-families-oft",
+      "displayName": "Short O Families  -oft",
+      "category": "Ending Blends",
+      "family": "Short O Families",
+      "templateType": "blends",
+      "rime": "-oft",
+      "words": [
+        {
+          "word": "soft",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-o-families-olf",
+      "displayName": "Short O Families  -olf",
+      "category": "Ending Blends",
+      "family": "Short O Families",
+      "templateType": "blends",
+      "rime": "-olf",
+      "words": [
+        {
+          "word": "golf",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-o-families-oll",
+      "displayName": "Short O Families  -oll",
+      "category": "Ending Blends",
+      "family": "Short O Families",
+      "templateType": "blends",
+      "rime": "-oll",
+      "words": [
+        {
+          "word": "doll",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-o-families-onk",
+      "displayName": "Short O Families  -onk",
+      "category": "Ending Blends",
+      "family": "Short O Families",
+      "templateType": "blends",
+      "rime": "-onk",
+      "words": [
+        {
+          "word": "honk",
           "hasClipart": false
         }
       ]
@@ -2820,6 +3022,10 @@ export const phonicsData = {
         {
           "word": "fly",
           "hasClipart": false
+        },
+        {
+          "word": "floss",
+          "hasClipart": false
         }
       ]
     },
@@ -3386,6 +3592,10 @@ export const phonicsData = {
         },
         {
           "word": "prune",
+          "hasClipart": false
+        },
+        {
+          "word": "prod",
           "hasClipart": false
         }
       ]
@@ -4343,6 +4553,10 @@ export const phonicsData = {
         },
         {
           "word": "yank",
+          "hasClipart": false
+        },
+        {
+          "word": "honk",
           "hasClipart": false
         }
       ]
