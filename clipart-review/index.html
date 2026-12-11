@@ -90,7 +90,7 @@
 <dialog id="zoom"><img alt=""></dialog>
 <div id="toast"></div>
 <script>
-const SETS = ['short-e', 'short-o'];          // newest first; the first is the default
+const SETS = ['short-a', 'short-e', 'short-o'];          // newest first; the first is the default
 const SET = SETS.includes(new URLSearchParams(location.search).get('set')) ? new URLSearchParams(location.search).get('set') : SETS[0];
 const KEY = SET === 'short-o' ? 'clipart-review-short-o-v1' : `clipart-review-${SET}-v1`;
 document.getElementById('title').textContent = SET.replace('short-', 'Short ') + ' clipart review';

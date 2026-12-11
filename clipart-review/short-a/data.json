@@ -1,0 +1,1640 @@
+{
+ "vowel": "a",
+ "model": "Krea 2 Turbo (local, 8 steps)",
+ "skipped": {
+  "sham": "not a K-1 word; recommend removing from -am",
+  "tang": "obscure; recommend removing from -ang / -ng",
+  "dank": "obscure; recommend removing from -ank",
+  "spank": "flagged in AUDIT.md; recommend removing from -ank",
+  "vamp": "not a K-1 word; recommend removing from -mp",
+  "tramp": "can be a slur; recommend removing from -mp"
+ },
+ "words": [
+  {
+   "word": "ban",
+   "source": "bank:-an",
+   "options": [
+    {
+     "file": "img/ban_1.png",
+     "why": "A 'no' sign over a thing means it is banned."
+    },
+    {
+     "file": "img/ban_2.png",
+     "why": "'No dogs on the sofa' - dogs are banned."
+    }
+   ]
+  },
+  {
+   "word": "tan",
+   "source": "bank:-an",
+   "options": [
+    {
+     "file": "img/tan_1.png",
+     "why": "Getting a tan at the beach."
+    },
+    {
+     "file": "img/tan_2.png",
+     "why": "Sun, towel and lotion say 'tan' to kids."
+    }
+   ]
+  },
+  {
+   "word": "plan",
+   "source": "bank:-an",
+   "options": [
+    {
+     "file": "img/plan_1.png",
+     "why": "Making a plan - a map with the path drawn out."
+    },
+    {
+     "file": "img/plan_2.png",
+     "why": "Planning a treehouse together."
+    }
+   ]
+  },
+  {
+   "word": "than",
+   "source": "bank:-an",
+   "options": [
+    {
+     "file": "img/than_1.png",
+     "why": "'The giraffe is taller than the mouse' - a comparison picture."
+    },
+    {
+     "file": "img/than_2.png",
+     "why": "'The elephant is heavier than the cat.'"
+    }
+   ]
+  },
+  {
+   "word": "lap",
+   "source": "bank:-ap",
+   "options": [
+    {
+     "file": "img/lap_1.png",
+     "why": "A cat asleep on Grandma's lap."
+    },
+    {
+     "file": "img/lap_2.png",
+     "why": "A puppy in a child's lap."
+    }
+   ]
+  },
+  {
+   "word": "rap",
+   "source": "bank:-ap",
+   "options": [
+    {
+     "file": "img/rap_1.png",
+     "why": "A rap is a quick knock on the door."
+    },
+    {
+     "file": "img/rap_2.png",
+     "why": "Rapping a song into a microphone."
+    }
+   ]
+  },
+  {
+   "word": "sap",
+   "source": "bank:-ap",
+   "options": [
+    {
+     "file": "img/sap_1.png",
+     "why": "Collecting maple sap from a tree."
+    },
+    {
+     "file": "img/sap_2.png",
+     "why": "Sap is the sticky stuff that oozes out of trees."
+    }
+   ]
+  },
+  {
+   "word": "yap",
+   "source": "bank:-ap",
+   "options": [
+    {
+     "file": "img/yap_1.png",
+     "why": "A little dog that yaps."
+    },
+    {
+     "file": "img/yap_2.png",
+     "why": "A small dog yapping at the mail carrier."
+    }
+   ]
+  },
+  {
+   "word": "gag",
+   "source": "bank:-ag",
+   "options": [
+    {
+     "file": "img/gag_1.png",
+     "why": "A gag is a joke or prank - a joke toy surprise."
+    },
+    {
+     "file": "img/gag_2.png",
+     "why": "Joke glasses are a classic gag."
+    }
+   ]
+  },
+  {
+   "word": "lag",
+   "source": "bank:-ag",
+   "options": [
+    {
+     "file": "img/lag_1.png",
+     "why": "The last duckling lags behind."
+    },
+    {
+     "file": "img/lag_2.png",
+     "why": "Lagging behind in a race."
+    }
+   ]
+  },
+  {
+   "word": "nag",
+   "source": "bank:-ag",
+   "options": [
+    {
+     "file": "img/nag_1.png",
+     "why": "'Can I have it? Can I? Can I?' - nagging."
+    },
+    {
+     "file": "img/nag_2.png",
+     "why": "A cat that nags for dinner."
+    }
+   ]
+  },
+  {
+   "word": "sag",
+   "source": "bank:-ag",
+   "options": [
+    {
+     "file": "img/sag_1.png",
+     "why": "A hammock sagging under a heavy bear."
+    },
+    {
+     "file": "img/sag_2.png",
+     "why": "A shelf that sags in the middle."
+    }
+   ]
+  },
+  {
+   "word": "drag",
+   "source": "bank:-ag",
+   "options": [
+    {
+     "file": "img/drag_1.png",
+     "why": "Dragging a heavy sack."
+    },
+    {
+     "file": "img/drag_2.png",
+     "why": "A puppy dragging a blanket."
+    },
+    {
+     "file": "img/drag_3.png",
+     "why": "Dragging a sled up the hill."
+    }
+   ]
+  },
+  {
+   "word": "dam",
+   "source": "bank:-am",
+   "options": [
+    {
+     "file": "img/dam_1.png",
+     "why": "A beaver dam - the dam kids know best."
+    },
+    {
+     "file": "img/dam_2.png",
+     "why": "A big dam holding back water."
+    }
+   ]
+  },
+  {
+   "word": "ram",
+   "source": "bank:-am",
+   "options": [
+    {
+     "file": "img/ram_1.png",
+     "why": "A ram is a sheep with curly horns."
+    },
+    {
+     "file": "img/ram_2.png",
+     "why": "Rams butt heads."
+    }
+   ]
+  },
+  {
+   "word": "gram",
+   "source": "bank:-am",
+   "options": [
+    {
+     "file": "img/gram_1.png",
+     "why": "A gram is very light - one paperclip."
+    },
+    {
+     "file": "img/gram_2.png",
+     "why": "'Gram' is another name for Grandma."
+    }
+   ]
+  },
+  {
+   "word": "cab",
+   "source": "bank:-ab",
+   "options": [
+    {
+     "file": "img/cab_1.png",
+     "why": "A taxi cab."
+    },
+    {
+     "file": "img/cab_2.png",
+     "why": "Hailing a cab."
+    }
+   ]
+  },
+  {
+   "word": "jab",
+   "source": "bank:-ab",
+   "options": [
+    {
+     "file": "img/jab_1.png",
+     "why": "A boxing jab - a quick straight punch."
+    },
+    {
+     "file": "img/jab_2.png",
+     "why": "Jabbing a meatball with a fork."
+    }
+   ]
+  },
+  {
+   "word": "lab",
+   "source": "bank:-ab",
+   "options": [
+    {
+     "file": "img/lab_1.png",
+     "why": "A science lab."
+    },
+    {
+     "file": "img/lab_2.png",
+     "why": "A Lab is a Labrador dog."
+    }
+   ]
+  },
+  {
+   "word": "tab",
+   "source": "bank:-ab",
+   "options": [
+    {
+     "file": "img/tab_1.png",
+     "why": "The tab on a soda can."
+    },
+    {
+     "file": "img/tab_2.png",
+     "why": "Pull-tab books - kids love the tabs."
+    }
+   ]
+  },
+  {
+   "word": "grab",
+   "source": "bank:-ab",
+   "options": [
+    {
+     "file": "img/grab_1.png",
+     "why": "Grabbing a cookie from the jar."
+    },
+    {
+     "file": "img/grab_2.png",
+     "why": "The claw machine grabs a toy."
+    },
+    {
+     "file": "img/grab_3.png",
+     "why": "A crab grabs!"
+    }
+   ]
+  },
+  {
+   "word": "scab",
+   "source": "bank:-ab",
+   "options": [
+    {
+     "file": "img/scab_1.png",
+     "why": "A scab on a knee."
+    },
+    {
+     "file": "img/scab_2.png",
+     "why": "A scab on an elbow."
+    }
+   ]
+  },
+  {
+   "word": "hack",
+   "source": "bank:-ack",
+   "options": [
+    {
+     "file": "img/hack_1.png",
+     "why": "To hack is to chop roughly."
+    },
+    {
+     "file": "img/hack_2.png",
+     "why": "Hacking through the jungle."
+    }
+   ]
+  },
+  {
+   "word": "jack",
+   "source": "bank:-ack",
+   "options": [
+    {
+     "file": "img/jack_1.png",
+     "why": "A jack-in-the-box."
+    },
+    {
+     "file": "img/jack_2.png",
+     "why": "A car jack lifts the car."
+    },
+    {
+     "file": "img/jack_3.png",
+     "why": "Playing jacks."
+    }
+   ]
+  },
+  {
+   "word": "lack",
+   "source": "bank:-ack",
+   "options": [
+    {
+     "file": "img/lack_1.png",
+     "why": "Lacking food - the bowl is empty."
+    },
+    {
+     "file": "img/lack_2.png",
+     "why": "An empty crayon box - a lack of crayons."
+    }
+   ]
+  },
+  {
+   "word": "pack",
+   "source": "bank:-ack",
+   "options": [
+    {
+     "file": "img/pack_1.png",
+     "why": "Packing a suitcase for a trip."
+    },
+    {
+     "file": "img/pack_2.png",
+     "why": "A wolf pack."
+    },
+    {
+     "file": "img/pack_3.png",
+     "why": "A backpack (a pack)."
+    }
+   ]
+  },
+  {
+   "word": "rack",
+   "source": "bank:-ack",
+   "options": [
+    {
+     "file": "img/rack_1.png",
+     "why": "A coat rack."
+    },
+    {
+     "file": "img/rack_2.png",
+     "why": "A bike rack at school."
+    },
+    {
+     "file": "img/rack_3.png",
+     "why": "Cookies on a cooling rack."
+    }
+   ]
+  },
+  {
+   "word": "tack",
+   "source": "bank:-ack",
+   "options": [
+    {
+     "file": "img/tack_1.png",
+     "why": "A tack holds papers on the board."
+    },
+    {
+     "file": "img/tack_2.png",
+     "why": "Tacking a drawing up on the board."
+    }
+   ]
+  },
+  {
+   "word": "black",
+   "source": "bank:-ack",
+   "options": [
+    {
+     "file": "img/black_1.png",
+     "why": "Black next to white makes 'black' clear."
+    },
+    {
+     "file": "img/black_2.png",
+     "why": "Coloring a spider black."
+    },
+    {
+     "file": "img/black_3.png",
+     "why": "A black crayon and its scribble."
+    }
+   ]
+  },
+  {
+   "word": "crack",
+   "source": "bank:-ack",
+   "options": [
+    {
+     "file": "img/crack_1.png",
+     "why": "A cracked egg with a chick coming out."
+    },
+    {
+     "file": "img/crack_2.png",
+     "why": "A cracked glass."
+    },
+    {
+     "file": "img/crack_3.png",
+     "why": "A crack in the sidewalk."
+    }
+   ]
+  },
+  {
+   "word": "stack",
+   "source": "bank:-ack",
+   "options": [
+    {
+     "file": "img/stack_1.png",
+     "why": "A stack of pancakes."
+    },
+    {
+     "file": "img/stack_2.png",
+     "why": "Stacking blocks."
+    },
+    {
+     "file": "img/stack_3.png",
+     "why": "A stack of books."
+    }
+   ]
+  },
+  {
+   "word": "track",
+   "source": "bank:-ack",
+   "options": [
+    {
+     "file": "img/track_1.png",
+     "why": "A train track."
+    },
+    {
+     "file": "img/track_2.png",
+     "why": "Animal tracks in the snow."
+    },
+    {
+     "file": "img/track_3.png",
+     "why": "A running track."
+    }
+   ]
+  },
+  {
+   "word": "bang",
+   "source": "bank:-ang",
+   "options": [
+    {
+     "file": "img/bang_1.png",
+     "why": "Bang the drum!"
+    },
+    {
+     "file": "img/bang_2.png",
+     "why": "Banging pots and pans."
+    }
+   ]
+  },
+  {
+   "word": "fang",
+   "source": "bank:-ang",
+   "options": [
+    {
+     "file": "img/fang_1.png",
+     "why": "Snake fangs."
+    },
+    {
+     "file": "img/fang_2.png",
+     "why": "A bat with little fangs."
+    }
+   ]
+  },
+  {
+   "word": "gang",
+   "source": "bank:-ang",
+   "options": [
+    {
+     "file": "img/gang_1.png",
+     "why": "'The whole gang' - a group of friends."
+    },
+    {
+     "file": "img/gang_2.png",
+     "why": "A little gang of animal friends."
+    }
+   ]
+  },
+  {
+   "word": "rang",
+   "source": "bank:-ang",
+   "options": [
+    {
+     "file": "img/rang_1.png",
+     "why": "The phone rang."
+    },
+    {
+     "file": "img/rang_2.png",
+     "why": "She rang the doorbell."
+    }
+   ]
+  },
+  {
+   "word": "sang",
+   "source": "bank:-ang",
+   "options": [
+    {
+     "file": "img/sang_1.png",
+     "why": "He sang a song."
+    },
+    {
+     "file": "img/sang_2.png",
+     "why": "The bird sang."
+    }
+   ]
+  },
+  {
+   "word": "rank",
+   "source": "bank:-ank",
+   "options": [
+    {
+     "file": "img/rank_1.png",
+     "why": "Ranks: first, second, third."
+    },
+    {
+     "file": "img/rank_2.png",
+     "why": "Soldiers in a rank."
+    }
+   ]
+  },
+  {
+   "word": "sank",
+   "source": "bank:-ank",
+   "options": [
+    {
+     "file": "img/sank_1.png",
+     "why": "The boat sank."
+    },
+    {
+     "file": "img/sank_2.png",
+     "why": "The rock sank to the bottom."
+    }
+   ]
+  },
+  {
+   "word": "yank",
+   "source": "bank:-ank",
+   "options": [
+    {
+     "file": "img/yank_1.png",
+     "why": "Yanking a carrot out of the ground."
+    },
+    {
+     "file": "img/yank_2.png",
+     "why": "A dog yanking a rope toy."
+    }
+   ]
+  },
+  {
+   "word": "blank",
+   "source": "bank:-ank",
+   "options": [
+    {
+     "file": "img/blank_1.png",
+     "why": "A blank page."
+    },
+    {
+     "file": "img/blank_2.png",
+     "why": "A blank frame."
+    }
+   ]
+  },
+  {
+   "word": "crank",
+   "source": "bank:-ank",
+   "options": [
+    {
+     "file": "img/crank_1.png",
+     "why": "Turning the crank on a toy."
+    },
+    {
+     "file": "img/crank_2.png",
+     "why": "Cranking a pencil sharpener."
+    }
+   ]
+  },
+  {
+   "word": "plank",
+   "source": "bank:-ank",
+   "options": [
+    {
+     "file": "img/plank_1.png",
+     "why": "Walking the plank!"
+    },
+    {
+     "file": "img/plank_2.png",
+     "why": "The plank exercise."
+    },
+    {
+     "file": "img/plank_3.png",
+     "why": "A plank of wood."
+    }
+   ]
+  },
+  {
+   "word": "clank",
+   "source": "bank:-nk",
+   "options": [
+    {
+     "file": "img/clank_1.png",
+     "why": "Clank! A metal lid hits the floor."
+    },
+    {
+     "file": "img/clank_2.png",
+     "why": "Clanking armor."
+    }
+   ]
+  },
+  {
+   "word": "clash",
+   "source": "bank:cl-",
+   "options": [
+    {
+     "file": "img/clash_1.png",
+     "why": "Clash! Cymbals crash together."
+    },
+    {
+     "file": "img/clash_2.png",
+     "why": "Swords clash."
+    }
+   ]
+  },
+  {
+   "word": "class",
+   "source": "bank:cl-",
+   "options": [
+    {
+     "file": "img/class_1.png",
+     "why": "A class on the carpet - just like theirs."
+    },
+    {
+     "file": "img/class_2.png",
+     "why": "A class with hands up."
+    }
+   ]
+  },
+  {
+   "word": "flap",
+   "source": "bank:fl-",
+   "options": [
+    {
+     "file": "img/flap_1.png",
+     "why": "A bird flaps its wings."
+    },
+    {
+     "file": "img/flap_2.png",
+     "why": "Flapping arms like a bird."
+    },
+    {
+     "file": "img/flap_3.png",
+     "why": "A cat flap."
+    }
+   ]
+  },
+  {
+   "word": "flash",
+   "source": "bank:fl-",
+   "options": [
+    {
+     "file": "img/flash_1.png",
+     "why": "The camera flash."
+    },
+    {
+     "file": "img/flash_2.png",
+     "why": "A flash of lightning."
+    },
+    {
+     "file": "img/flash_3.png",
+     "why": "A flashlight."
+    }
+   ]
+  },
+  {
+   "word": "slab",
+   "source": "bank:sl-",
+   "options": [
+    {
+     "file": "img/slab_1.png",
+     "why": "A stone slab."
+    },
+    {
+     "file": "img/slab_2.png",
+     "why": "A slab of chocolate."
+    }
+   ]
+  },
+  {
+   "word": "slam",
+   "source": "bank:sl-",
+   "options": [
+    {
+     "file": "img/slam_1.png",
+     "why": "Slam! A door slams."
+    },
+    {
+     "file": "img/slam_2.png",
+     "why": "A slam dunk."
+    }
+   ]
+  },
+  {
+   "word": "slap",
+   "source": "bank:sl-",
+   "options": [
+    {
+     "file": "img/slap_1.png",
+     "why": "Slap a high five!"
+    },
+    {
+     "file": "img/slap_2.png",
+     "why": "A seal slaps its flippers."
+    }
+   ]
+  },
+  {
+   "word": "slash",
+   "source": "bank:sl-",
+   "options": [
+    {
+     "file": "img/slash_1.png",
+     "why": "Slash! A sword swoosh."
+    },
+    {
+     "file": "img/slash_2.png",
+     "why": "A ninja slash cuts the melon."
+    }
+   ]
+  },
+  {
+   "word": "brag",
+   "source": "bank:br-",
+   "options": [
+    {
+     "file": "img/brag_1.png",
+     "why": "Bragging about a trophy."
+    },
+    {
+     "file": "img/brag_2.png",
+     "why": "Bragging - 'look how strong I am!'"
+    }
+   ]
+  },
+  {
+   "word": "brand",
+   "source": "bank:br-",
+   "options": [
+    {
+     "file": "img/brand_1.png",
+     "why": "Brand new!"
+    },
+    {
+     "file": "img/brand_2.png",
+     "why": "A ranch brand."
+    }
+   ]
+  },
+  {
+   "word": "craft",
+   "source": "bank:cr-",
+   "options": [
+    {
+     "file": "img/craft_1.png",
+     "why": "Craft time."
+    },
+    {
+     "file": "img/craft_2.png",
+     "why": "A paper-plate craft."
+    }
+   ]
+  },
+  {
+   "word": "cram",
+   "source": "bank:cr-",
+   "options": [
+    {
+     "file": "img/cram_1.png",
+     "why": "Cramming toys in the box."
+    },
+    {
+     "file": "img/cram_2.png",
+     "why": "A hamster crams its cheeks."
+    }
+   ]
+  },
+  {
+   "word": "crash",
+   "source": "bank:cr-",
+   "options": [
+    {
+     "file": "img/crash_1.png",
+     "why": "A toy car crash."
+    },
+    {
+     "file": "img/crash_2.png",
+     "why": "Crash! The tower falls."
+    },
+    {
+     "file": "img/crash_3.png",
+     "why": "Waves crash."
+    }
+   ]
+  },
+  {
+   "word": "grand",
+   "source": "bank:gr-",
+   "options": [
+    {
+     "file": "img/grand_1.png",
+     "why": "A grand piano."
+    },
+    {
+     "file": "img/grand_2.png",
+     "why": "A grand castle."
+    }
+   ]
+  },
+  {
+   "word": "grasp",
+   "source": "bank:gr-",
+   "options": [
+    {
+     "file": "img/grasp_1.png",
+     "why": "A baby grasps a finger."
+    },
+    {
+     "file": "img/grasp_2.png",
+     "why": "Grasping a balloon string."
+    }
+   ]
+  },
+  {
+   "word": "grass",
+   "source": "bank:gr-",
+   "options": [
+    {
+     "file": "img/grass_1.png",
+     "why": "Grass."
+    },
+    {
+     "file": "img/grass_2.png",
+     "why": "Lying in the grass."
+    },
+    {
+     "file": "img/grass_3.png",
+     "why": "A cow eats grass."
+    }
+   ]
+  },
+  {
+   "word": "scan",
+   "source": "bank:sc-",
+   "options": [
+    {
+     "file": "img/scan_1.png",
+     "why": "Scanning at the checkout."
+    },
+    {
+     "file": "img/scan_2.png",
+     "why": "Scanning with binoculars."
+    }
+   ]
+  },
+  {
+   "word": "smash",
+   "source": "bank:sm-",
+   "options": [
+    {
+     "file": "img/smash_1.png",
+     "why": "Smash! The hammer cracks a nut."
+    },
+    {
+     "file": "img/smash_2.png",
+     "why": "Smashing the pinata."
+    },
+    {
+     "file": "img/smash_3.png",
+     "why": "A tennis smash."
+    }
+   ]
+  },
+  {
+   "word": "snag",
+   "source": "bank:sn-",
+   "options": [
+    {
+     "file": "img/snag_1.png",
+     "why": "A snag - a sweater caught on a nail."
+    },
+    {
+     "file": "img/snag_2.png",
+     "why": "A kite snagged in a tree."
+    }
+   ]
+  },
+  {
+   "word": "span",
+   "source": "bank:sp-",
+   "options": [
+    {
+     "file": "img/span_1.png",
+     "why": "A bridge spans the river."
+    },
+    {
+     "file": "img/span_2.png",
+     "why": "The wingspan of a bird."
+    }
+   ]
+  },
+  {
+   "word": "stag",
+   "source": "bank:st-",
+   "options": [
+    {
+     "file": "img/stag_1.png",
+     "why": "A stag is a male deer."
+    },
+    {
+     "file": "img/stag_2.png",
+     "why": "A stag beetle."
+    }
+   ]
+  },
+  {
+   "word": "swam",
+   "source": "bank:sw-",
+   "options": [
+    {
+     "file": "img/swam_1.png",
+     "why": "She swam in the pool."
+    },
+    {
+     "file": "img/swam_2.png",
+     "why": "The fish swam."
+    }
+   ]
+  },
+  {
+   "word": "swap",
+   "source": "bank:sw-",
+   "options": [
+    {
+     "file": "img/swap_1.png",
+     "why": "Swapping toys."
+    },
+    {
+     "file": "img/swap_2.png",
+     "why": "Swapping lunches."
+    }
+   ]
+  },
+  {
+   "word": "strap",
+   "source": "bank:str-",
+   "options": [
+    {
+     "file": "img/strap_1.png",
+     "why": "A helmet strap."
+    },
+    {
+     "file": "img/strap_2.png",
+     "why": "Backpack straps."
+    }
+   ]
+  },
+  {
+   "word": "scram",
+   "source": "bank:scr-",
+   "options": [
+    {
+     "file": "img/scram_1.png",
+     "why": "Scram! The cat chases the mouse away."
+    },
+    {
+     "file": "img/scram_2.png",
+     "why": "Scram, crows!"
+    }
+   ]
+  },
+  {
+   "word": "scrap",
+   "source": "bank:scr-",
+   "options": [
+    {
+     "file": "img/scrap_1.png",
+     "why": "Scraps of paper."
+    },
+    {
+     "file": "img/scrap_2.png",
+     "why": "A dog gets a scrap."
+    }
+   ]
+  },
+  {
+   "word": "scratch",
+   "source": "bank:scr-",
+   "options": [
+    {
+     "file": "img/scratch_1.png",
+     "why": "A dog scratches an itch."
+    },
+    {
+     "file": "img/scratch_2.png",
+     "why": "A cat at a scratching post."
+    },
+    {
+     "file": "img/scratch_3.png",
+     "why": "Scratching your head."
+    }
+   ]
+  },
+  {
+   "word": "and",
+   "source": "bank:-nd",
+   "options": [
+    {
+     "file": "img/and_1.png",
+     "why": "Peanut butter AND jelly - things that go together."
+    },
+    {
+     "file": "img/and_2.png",
+     "why": "A cat and a dog."
+    }
+   ]
+  },
+  {
+   "word": "band",
+   "source": "bank:-nd",
+   "options": [
+    {
+     "file": "img/band_1.png",
+     "why": "A marching band."
+    },
+    {
+     "file": "img/band_2.png",
+     "why": "A rubber band."
+    }
+   ]
+  },
+  {
+   "word": "land",
+   "source": "bank:-nd",
+   "options": [
+    {
+     "file": "img/land_1.png",
+     "why": "The plane lands."
+    },
+    {
+     "file": "img/land_2.png",
+     "why": "Land in the sea."
+    }
+   ]
+  },
+  {
+   "word": "chant",
+   "source": "bank:-nt",
+   "options": [
+    {
+     "file": "img/chant_1.png",
+     "why": "Fans chanting."
+    },
+    {
+     "file": "img/chant_2.png",
+     "why": "Chanting a rhyme."
+    }
+   ]
+  },
+  {
+   "word": "grant",
+   "source": "bank:-nt",
+   "options": [
+    {
+     "file": "img/grant_1.png",
+     "why": "Granting a wish."
+    },
+    {
+     "file": "img/grant_2.png",
+     "why": "The genie grants wishes."
+    }
+   ]
+  },
+  {
+   "word": "pant",
+   "source": "bank:-nt",
+   "options": [
+    {
+     "file": "img/pant_1.png",
+     "why": "A dog pants."
+    },
+    {
+     "file": "img/pant_2.png",
+     "why": "Panting after running."
+    }
+   ]
+  },
+  {
+   "word": "rant",
+   "source": "bank:-nt",
+   "options": [
+    {
+     "file": "img/rant_1.png",
+     "why": "A rant - shouting and grumbling."
+    },
+    {
+     "file": "img/rant_2.png",
+     "why": "Ranting about it."
+    }
+   ]
+  },
+  {
+   "word": "slant",
+   "source": "bank:-nt",
+   "options": [
+    {
+     "file": "img/slant_1.png",
+     "why": "A slant."
+    },
+    {
+     "file": "img/slant_2.png",
+     "why": "A slanted tower."
+    }
+   ]
+  },
+  {
+   "word": "amp",
+   "source": "bank:-mp",
+   "options": [
+    {
+     "file": "img/amp_1.png",
+     "why": "A guitar amp."
+    },
+    {
+     "file": "img/amp_2.png",
+     "why": "Playing through an amp."
+    }
+   ]
+  },
+  {
+   "word": "clamp",
+   "source": "bank:-mp",
+   "options": [
+    {
+     "file": "img/clamp_1.png",
+     "why": "A clamp."
+    },
+    {
+     "file": "img/clamp_2.png",
+     "why": "A crab clamps on."
+    }
+   ]
+  },
+  {
+   "word": "cramp",
+   "source": "bank:-mp",
+   "options": [
+    {
+     "file": "img/cramp_1.png",
+     "why": "A leg cramp."
+    },
+    {
+     "file": "img/cramp_2.png",
+     "why": "A stomach cramp."
+    }
+   ]
+  },
+  {
+   "word": "damp",
+   "source": "bank:-mp",
+   "options": [
+    {
+     "file": "img/damp_1.png",
+     "why": "A damp towel."
+    },
+    {
+     "file": "img/damp_2.png",
+     "why": "A damp dog."
+    }
+   ]
+  },
+  {
+   "word": "swamp",
+   "source": "bank:-mp",
+   "options": [
+    {
+     "file": "img/swamp_1.png",
+     "why": "A swamp."
+    },
+    {
+     "file": "img/swamp_2.png",
+     "why": "A frog in the swamp."
+    }
+   ]
+  },
+  {
+   "word": "blast",
+   "source": "bank:-st",
+   "options": [
+    {
+     "file": "img/blast_1.png",
+     "why": "Blast off!"
+    },
+    {
+     "file": "img/blast_2.png",
+     "why": "A confetti blast."
+    }
+   ]
+  },
+  {
+   "word": "fast",
+   "source": "bank:-st",
+   "options": [
+    {
+     "file": "img/fast_1.png",
+     "why": "A cheetah is fast."
+    },
+    {
+     "file": "img/fast_2.png",
+     "why": "Running fast."
+    },
+    {
+     "file": "img/fast_3.png",
+     "why": "A fast race car."
+    }
+   ]
+  },
+  {
+   "word": "last",
+   "source": "bank:-st",
+   "options": [
+    {
+     "file": "img/last_1.png",
+     "why": "The last duckling."
+    },
+    {
+     "file": "img/last_2.png",
+     "why": "The last cookie."
+    }
+   ]
+  },
+  {
+   "word": "mast",
+   "source": "bank:-st",
+   "options": [
+    {
+     "file": "img/mast_1.png",
+     "why": "The mast holds up the sail."
+    },
+    {
+     "file": "img/mast_2.png",
+     "why": "A pirate ship's mast."
+    }
+   ]
+  },
+  {
+   "word": "past",
+   "source": "bank:-st",
+   "options": [
+    {
+     "file": "img/past_1.png",
+     "why": "Driving past."
+    },
+    {
+     "file": "img/past_2.png",
+     "why": "Long ago in the past."
+    }
+   ]
+  },
+  {
+   "word": "bad",
+   "source": "new:-ad",
+   "options": [
+    {
+     "file": "img/bad_1.png",
+     "why": "A bad puppy."
+    },
+    {
+     "file": "img/bad_2.png",
+     "why": "A bad apple."
+    }
+   ]
+  },
+  {
+   "word": "dad",
+   "source": "new:-ad",
+   "options": [
+    {
+     "file": "img/dad_1.png",
+     "why": "A dad and kid."
+    },
+    {
+     "file": "img/dad_2.png",
+     "why": "Dad pushing the swing."
+    }
+   ]
+  },
+  {
+   "word": "had",
+   "source": "new:-ad",
+   "options": [
+    {
+     "file": "img/had_1.png",
+     "why": "'I had ice cream.'"
+    },
+    {
+     "file": "img/had_2.png",
+     "why": "'I had a balloon.'"
+    }
+   ]
+  },
+  {
+   "word": "mad",
+   "source": "new:-ad",
+   "options": [
+    {
+     "file": "img/mad_1.png",
+     "why": "A mad face."
+    },
+    {
+     "file": "img/mad_2.png",
+     "why": "A mad cat."
+    }
+   ]
+  },
+  {
+   "word": "pad",
+   "source": "new:-ad",
+   "options": [
+    {
+     "file": "img/pad_1.png",
+     "why": "A lily pad."
+    },
+    {
+     "file": "img/pad_2.png",
+     "why": "A notepad."
+    },
+    {
+     "file": "img/pad_3.png",
+     "why": "Paw pads."
+    }
+   ]
+  },
+  {
+   "word": "sad",
+   "source": "new:-ad",
+   "options": [
+    {
+     "file": "img/sad_1.png",
+     "why": "A sad face."
+    },
+    {
+     "file": "img/sad_2.png",
+     "why": "A sad puppy."
+    }
+   ]
+  },
+  {
+   "word": "glad",
+   "source": "new:-ad",
+   "options": [
+    {
+     "file": "img/glad_1.png",
+     "why": "Glad to get a gift."
+    },
+    {
+     "file": "img/glad_2.png",
+     "why": "Glad and happy."
+    }
+   ]
+  },
+  {
+   "word": "wax",
+   "source": "new:-ax",
+   "options": [
+    {
+     "file": "img/wax_1.png",
+     "why": "Candle wax."
+    },
+    {
+     "file": "img/wax_2.png",
+     "why": "Wax crayons."
+    }
+   ]
+  },
+  {
+   "word": "tax",
+   "source": "new:-ax",
+   "options": [
+    {
+     "file": "img/tax_1.png",
+     "why": "A king collects tax."
+    },
+    {
+     "file": "img/tax_2.png",
+     "why": "Tax on a receipt."
+    }
+   ]
+  },
+  {
+   "word": "cash",
+   "source": "new:-ash",
+   "options": [
+    {
+     "file": "img/cash_1.png",
+     "why": "Cash money."
+    },
+    {
+     "file": "img/cash_2.png",
+     "why": "A cash register."
+    }
+   ]
+  },
+  {
+   "word": "dash",
+   "source": "new:-ash",
+   "options": [
+    {
+     "file": "img/dash_1.png",
+     "why": "Dashing to the bus."
+    },
+    {
+     "file": "img/dash_2.png",
+     "why": "A rabbit dashes."
+    }
+   ]
+  },
+  {
+   "word": "mash",
+   "source": "new:-ash",
+   "options": [
+    {
+     "file": "img/mash_1.png",
+     "why": "Mashed potatoes."
+    },
+    {
+     "file": "img/mash_2.png",
+     "why": "Mashing a banana."
+    }
+   ]
+  },
+  {
+   "word": "rash",
+   "source": "new:-ash",
+   "options": [
+    {
+     "file": "img/rash_1.png",
+     "why": "An itchy rash."
+    },
+    {
+     "file": "img/rash_2.png",
+     "why": "A rash and cream."
+    }
+   ]
+  },
+  {
+   "word": "splash",
+   "source": "new:-ash",
+   "options": [
+    {
+     "file": "img/splash_1.png",
+     "why": "Splash in a puddle."
+    },
+    {
+     "file": "img/splash_2.png",
+     "why": "A whale tail splash."
+    }
+   ]
+  },
+  {
+   "word": "trash",
+   "source": "bank:tr-",
+   "options": [
+    {
+     "file": "img/trash_1.png",
+     "why": "Trash."
+    },
+    {
+     "file": "img/trash_2.png",
+     "why": "Throw away your trash."
+    }
+   ]
+  },
+  {
+   "word": "pass",
+   "source": "new:-ass",
+   "options": [
+    {
+     "file": "img/pass_1.png",
+     "why": "Passing the ball."
+    },
+    {
+     "file": "img/pass_2.png",
+     "why": "Pass the bowl."
+    }
+   ]
+  },
+  {
+   "word": "glass",
+   "source": "new:-ass",
+   "options": [
+    {
+     "file": "img/glass_1.png",
+     "why": "A glass."
+    },
+    {
+     "file": "img/glass_2.png",
+     "why": "A glass of water."
+    }
+   ]
+  },
+  {
+   "word": "math",
+   "source": "new:-ath",
+   "options": [
+    {
+     "file": "img/math_1.png",
+     "why": "Doing math."
+    },
+    {
+     "file": "img/math_2.png",
+     "why": "Math beads."
+    }
+   ]
+  },
+  {
+   "word": "path",
+   "source": "new:-ath",
+   "options": [
+    {
+     "file": "img/path_1.png",
+     "why": "A garden path."
+    },
+    {
+     "file": "img/path_2.png",
+     "why": "A path through the woods."
+    }
+   ]
+  },
+  {
+   "word": "mask",
+   "source": "new:-ask",
+   "options": [
+    {
+     "file": "img/mask_1.png",
+     "why": "A superhero mask."
+    },
+    {
+     "file": "img/mask_2.png",
+     "why": "A lion mask."
+    }
+   ]
+  },
+  {
+   "word": "task",
+   "source": "new:-ask",
+   "options": [
+    {
+     "file": "img/task_1.png",
+     "why": "Doing a task."
+    },
+    {
+     "file": "img/task_2.png",
+     "why": "A task list."
+    }
+   ]
+  },
+  {
+   "word": "raft",
+   "source": "new:-aft",
+   "options": [
+    {
+     "file": "img/raft_1.png",
+     "why": "A log raft."
+    },
+    {
+     "file": "img/raft_2.png",
+     "why": "Rafting."
+    }
+   ]
+  }
+ ]
+}
