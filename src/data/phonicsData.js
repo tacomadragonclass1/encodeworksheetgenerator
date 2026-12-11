@@ -517,6 +517,10 @@ export const phonicsData = {
           "word": "wet",
           "hasClipart": true,
           "image": "word_wet.png"
+        },
+        {
+          "word": "yet",
+          "hasClipart": false
         }
       ]
     },
@@ -635,6 +639,60 @@ export const phonicsData = {
         {
           "word": "peg",
           "hasClipart": false
+        },
+        {
+          "word": "egg",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-eb",
+      "displayName": "Short E Families  -eb",
+      "category": "CVC",
+      "family": "Short E Families",
+      "templateType": "cvc",
+      "rime": "-eb",
+      "words": [
+        {
+          "word": "web",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-em",
+      "displayName": "Short E Families  -em",
+      "category": "CVC",
+      "family": "Short E Families",
+      "templateType": "cvc",
+      "rime": "-em",
+      "words": [
+        {
+          "word": "hem",
+          "hasClipart": false
+        },
+        {
+          "word": "gem",
+          "hasClipart": false
+        },
+        {
+          "word": "stem",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-es",
+      "displayName": "Short E Families  -es",
+      "category": "CVC",
+      "family": "Short E Families",
+      "templateType": "cvc",
+      "rime": "-es",
+      "words": [
+        {
+          "word": "yes",
+          "hasClipart": false
         }
       ]
     },
@@ -733,9 +791,221 @@ export const phonicsData = {
         {
           "word": "spend",
           "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-ell",
+      "displayName": "Short E Families  -ell",
+      "category": "Ending Blends",
+      "family": "Short E Families",
+      "templateType": "blends",
+      "rime": "-ell",
+      "words": [
+        {
+          "word": "bell",
+          "hasClipart": false
         },
         {
-          "word": "trend",
+          "word": "fell",
+          "hasClipart": false
+        },
+        {
+          "word": "sell",
+          "hasClipart": false
+        },
+        {
+          "word": "tell",
+          "hasClipart": false
+        },
+        {
+          "word": "well",
+          "hasClipart": false
+        },
+        {
+          "word": "yell",
+          "hasClipart": false
+        },
+        {
+          "word": "shell",
+          "hasClipart": false
+        },
+        {
+          "word": "spell",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-ess",
+      "displayName": "Short E Families  -ess",
+      "category": "Ending Blends",
+      "family": "Short E Families",
+      "templateType": "blends",
+      "rime": "-ess",
+      "words": [
+        {
+          "word": "mess",
+          "hasClipart": false
+        },
+        {
+          "word": "less",
+          "hasClipart": false
+        },
+        {
+          "word": "chess",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-eck",
+      "displayName": "Short E Families  -eck",
+      "category": "Ending Blends",
+      "family": "Short E Families",
+      "templateType": "blends",
+      "rime": "-eck",
+      "words": [
+        {
+          "word": "neck",
+          "hasClipart": false
+        },
+        {
+          "word": "deck",
+          "hasClipart": false
+        },
+        {
+          "word": "peck",
+          "hasClipart": false
+        },
+        {
+          "word": "check",
+          "hasClipart": false
+        },
+        {
+          "word": "speck",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-elt",
+      "displayName": "Short E Families  -elt",
+      "category": "Ending Blends",
+      "family": "Short E Families",
+      "templateType": "blends",
+      "rime": "-elt",
+      "words": [
+        {
+          "word": "belt",
+          "hasClipart": false
+        },
+        {
+          "word": "melt",
+          "hasClipart": false
+        },
+        {
+          "word": "felt",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-elp",
+      "displayName": "Short E Families  -elp",
+      "category": "Ending Blends",
+      "family": "Short E Families",
+      "templateType": "blends",
+      "rime": "-elp",
+      "words": [
+        {
+          "word": "help",
+          "hasClipart": false
+        },
+        {
+          "word": "yelp",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-ept",
+      "displayName": "Short E Families  -ept",
+      "category": "Ending Blends",
+      "family": "Short E Families",
+      "templateType": "blends",
+      "rime": "-ept",
+      "words": [
+        {
+          "word": "slept",
+          "hasClipart": false
+        },
+        {
+          "word": "wept",
+          "hasClipart": false
+        },
+        {
+          "word": "kept",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-ench",
+      "displayName": "Short E Families  -ench",
+      "category": "Ending Blends",
+      "family": "Short E Families",
+      "templateType": "blends",
+      "rime": "-ench",
+      "words": [
+        {
+          "word": "bench",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-elf",
+      "displayName": "Short E Families  -elf",
+      "category": "Ending Blends",
+      "family": "Short E Families",
+      "templateType": "blends",
+      "rime": "-elf",
+      "words": [
+        {
+          "word": "elf",
+          "hasClipart": false
+        },
+        {
+          "word": "shelf",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-eft",
+      "displayName": "Short E Families  -eft",
+      "category": "Ending Blends",
+      "family": "Short E Families",
+      "templateType": "blends",
+      "rime": "-eft",
+      "words": [
+        {
+          "word": "left",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-e-families-ext",
+      "displayName": "Short E Families  -ext",
+      "category": "Ending Blends",
+      "family": "Short E Families",
+      "templateType": "blends",
+      "rime": "-ext",
+      "words": [
+        {
+          "word": "next",
           "hasClipart": false
         }
       ]
@@ -3166,6 +3436,10 @@ export const phonicsData = {
         {
           "word": "slump",
           "hasClipart": false
+        },
+        {
+          "word": "slept",
+          "hasClipart": false
         }
       ]
     },
@@ -3962,6 +4236,14 @@ export const phonicsData = {
         {
           "word": "spy",
           "hasClipart": false
+        },
+        {
+          "word": "spell",
+          "hasClipart": false
+        },
+        {
+          "word": "speck",
+          "hasClipart": false
         }
       ]
     },
@@ -4054,6 +4336,10 @@ export const phonicsData = {
           "word": "stunt",
           "hasClipart": true,
           "image": "word_stunt.png"
+        },
+        {
+          "word": "stem",
+          "hasClipart": false
         }
       ]
     },
@@ -4315,10 +4601,6 @@ export const phonicsData = {
         },
         {
           "word": "tend",
-          "hasClipart": false
-        },
-        {
-          "word": "trend",
           "hasClipart": false
         },
         {

@@ -1,0 +1,8 @@
+CLIPART REVIEW short-e
+PICK: bet_1 get_1 let_1 met_4 set_3 den_1 when_1 then_1 led_3 red_2 wed_1 bled_1 fled_2 keg_2 peg_1 best_3 pest_1 rest_2 test_1 vest_1 west_1 zest_1 chest_1 crest_1 lend_2 mend_1 send_1 tend_1 blend_1 spend_1 end_5 dress_1 fresh_1 press_1 sketch_2 smell_1 step_1 stretch_1 elk_1 bent_2 cent_1 dent_4 rent_1 vent_1 quest_2 bell_2 fell_3 sell_1 tell_1 well_1 yell_1 shell_2 spell_1 mess_1 less_1 chess_1 deck_2 peck_1 check_1 speck_2 belt_1 melt_1 felt_2 help_1 hem_1 stem_3 slept_1 wept_1 bench_1 elf_2 shelf_1 left_1 next_1 egg_1 yes_1 yet_3
+NOTE trend: drop the word "trend" from the list
+NOTE sent: Use the same picture as send.
+NOTE spent: no image replacement
+NOTE went: no image replacement.
+NOTE yelp: no image replacement
+NOTE kept: no image replacement
