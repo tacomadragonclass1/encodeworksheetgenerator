@@ -46,6 +46,13 @@ insertAfter('cvc-short-u-families-ump', [
   fam('-unch', 'Ending Blends', ['lunch', 'bunch', 'punch', 'crunch', 'munch']),
 ]);
 
+// 2b. app.js reads pictures per entry (or from overrides), so a new family entry for a word
+// whose picture lives only on its old entry (drum in dr-, plus in pl-, brush in br-) borrows it.
+const pic = {};
+for (const p of P) for (const x of p.words) if (x.hasClipart && x.image) pic[x.word] = x.image;
+for (const p of P) for (const x of p.words)
+  if (!x.hasClipart && !ov[x.word] && pic[x.word]) Object.assign(x, { hasClipart: true, image: pic[x.word] });
+
 // 3. words dropped in review (user's call, 2026-12-11)
 const DROPPED = ['drug', 'thug', 'suck', 'drunk', 'gun', 'glut', 'rump', 'slum', 'punk', 'funk'];
 for (const p of P) p.words = p.words.filter(x => !DROPPED.includes(x.word));

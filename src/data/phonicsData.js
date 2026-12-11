@@ -2235,10 +2235,6 @@ export const phonicsData = {
           "hasClipart": false
         },
         {
-          "word": "glut",
-          "hasClipart": false
-        },
-        {
           "word": "shut",
           "hasClipart": false
         },
@@ -2265,10 +2261,6 @@ export const phonicsData = {
           "word": "fun",
           "hasClipart": true,
           "image": "word_fun.png"
-        },
-        {
-          "word": "gun",
-          "hasClipart": false
         },
         {
           "word": "nun",
@@ -2342,10 +2334,6 @@ export const phonicsData = {
           "hasClipart": false
         },
         {
-          "word": "drug",
-          "hasClipart": false
-        },
-        {
           "word": "plug",
           "hasClipart": false
         },
@@ -2360,10 +2348,6 @@ export const phonicsData = {
         },
         {
           "word": "snug",
-          "hasClipart": false
-        },
-        {
-          "word": "thug",
           "hasClipart": false
         }
       ]
@@ -2404,6 +2388,112 @@ export const phonicsData = {
       ]
     },
     {
+      "id": "cvc-short-u-families-ub",
+      "displayName": "Short U Families  -ub",
+      "category": "CVC",
+      "family": "Short U Families",
+      "templateType": "cvc",
+      "rime": "-ub",
+      "words": [
+        {
+          "word": "cub",
+          "hasClipart": false
+        },
+        {
+          "word": "rub",
+          "hasClipart": false
+        },
+        {
+          "word": "sub",
+          "hasClipart": false
+        },
+        {
+          "word": "tub",
+          "hasClipart": false
+        },
+        {
+          "word": "club",
+          "hasClipart": false
+        },
+        {
+          "word": "scrub",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-u-families-um",
+      "displayName": "Short U Families  -um",
+      "category": "CVC",
+      "family": "Short U Families",
+      "templateType": "cvc",
+      "rime": "-um",
+      "words": [
+        {
+          "word": "gum",
+          "hasClipart": false
+        },
+        {
+          "word": "hum",
+          "hasClipart": false
+        },
+        {
+          "word": "sum",
+          "hasClipart": false
+        },
+        {
+          "word": "yum",
+          "hasClipart": false
+        },
+        {
+          "word": "drum",
+          "hasClipart": true,
+          "image": "word_drum.png"
+        },
+        {
+          "word": "plum",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-u-families-up",
+      "displayName": "Short U Families  -up",
+      "category": "CVC",
+      "family": "Short U Families",
+      "templateType": "cvc",
+      "rime": "-up",
+      "words": [
+        {
+          "word": "cup",
+          "hasClipart": false
+        },
+        {
+          "word": "pup",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-u-families-us",
+      "displayName": "Short U Families  -us",
+      "category": "CVC",
+      "family": "Short U Families",
+      "templateType": "cvc",
+      "rime": "-us",
+      "words": [
+        {
+          "word": "bus",
+          "hasClipart": false
+        },
+        {
+          "word": "plus",
+          "hasClipart": true,
+          "image": "word_plus.png"
+        }
+      ]
+    },
+    {
       "id": "cvc-short-u-families-uck",
       "displayName": "Short U Families  -uck",
       "category": "Ending Blends",
@@ -2430,10 +2520,6 @@ export const phonicsData = {
         },
         {
           "word": "puck",
-          "hasClipart": false
-        },
-        {
-          "word": "suck",
           "hasClipart": false
         },
         {
@@ -2476,10 +2562,6 @@ export const phonicsData = {
           "hasClipart": false
         },
         {
-          "word": "funk",
-          "hasClipart": false
-        },
-        {
           "word": "hunk",
           "hasClipart": false
         },
@@ -2488,19 +2570,11 @@ export const phonicsData = {
           "hasClipart": false
         },
         {
-          "word": "punk",
-          "hasClipart": false
-        },
-        {
           "word": "sunk",
           "hasClipart": false
         },
         {
           "word": "chunk",
-          "hasClipart": false
-        },
-        {
-          "word": "drunk",
           "hasClipart": false
         },
         {
@@ -2551,10 +2625,6 @@ export const phonicsData = {
           "image": "word_pump.png"
         },
         {
-          "word": "rump",
-          "hasClipart": false
-        },
-        {
           "word": "clump",
           "hasClipart": false
         },
@@ -2574,6 +2644,141 @@ export const phonicsData = {
           "word": "stump",
           "hasClipart": true,
           "image": "word_stump.png"
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-u-families-uff",
+      "displayName": "Short U Families  -uff",
+      "category": "Ending Blends",
+      "family": "Short U Families",
+      "templateType": "blends",
+      "rime": "-uff",
+      "words": [
+        {
+          "word": "cuff",
+          "hasClipart": false
+        },
+        {
+          "word": "puff",
+          "hasClipart": false
+        },
+        {
+          "word": "fluff",
+          "hasClipart": false
+        },
+        {
+          "word": "gruff",
+          "hasClipart": false
+        },
+        {
+          "word": "scruff",
+          "hasClipart": false
+        },
+        {
+          "word": "stuff",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-u-families-ush",
+      "displayName": "Short U Families  -ush",
+      "category": "Ending Blends",
+      "family": "Short U Families",
+      "templateType": "blends",
+      "rime": "-ush",
+      "words": [
+        {
+          "word": "hush",
+          "hasClipart": false
+        },
+        {
+          "word": "mush",
+          "hasClipart": false
+        },
+        {
+          "word": "rush",
+          "hasClipart": false
+        },
+        {
+          "word": "blush",
+          "hasClipart": false
+        },
+        {
+          "word": "brush",
+          "hasClipart": true,
+          "image": "word_brush.png"
+        },
+        {
+          "word": "crush",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-u-families-ull",
+      "displayName": "Short U Families  -ull",
+      "category": "Ending Blends",
+      "family": "Short U Families",
+      "templateType": "blends",
+      "rime": "-ull",
+      "words": [
+        {
+          "word": "dull",
+          "hasClipart": false
+        },
+        {
+          "word": "gull",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-u-families-uzz",
+      "displayName": "Short U Families  -uzz",
+      "category": "Ending Blends",
+      "family": "Short U Families",
+      "templateType": "blends",
+      "rime": "-uzz",
+      "words": [
+        {
+          "word": "buzz",
+          "hasClipart": false
+        },
+        {
+          "word": "fuzz",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-u-families-unch",
+      "displayName": "Short U Families  -unch",
+      "category": "Ending Blends",
+      "family": "Short U Families",
+      "templateType": "blends",
+      "rime": "-unch",
+      "words": [
+        {
+          "word": "lunch",
+          "hasClipart": false
+        },
+        {
+          "word": "bunch",
+          "hasClipart": false
+        },
+        {
+          "word": "punch",
+          "hasClipart": false
+        },
+        {
+          "word": "crunch",
+          "hasClipart": false
+        },
+        {
+          "word": "munch",
+          "hasClipart": false
         }
       ]
     },
@@ -3606,10 +3811,6 @@ export const phonicsData = {
           "word": "slug",
           "hasClipart": true,
           "image": "word_slug.png"
-        },
-        {
-          "word": "slum",
-          "hasClipart": false
         },
         {
           "word": "slump",
@@ -4927,10 +5128,6 @@ export const phonicsData = {
           "hasClipart": false
         },
         {
-          "word": "funk",
-          "hasClipart": false
-        },
-        {
           "word": "hunk",
           "hasClipart": false
         },
@@ -5240,10 +5437,6 @@ export const phonicsData = {
         },
         {
           "word": "romp",
-          "hasClipart": false
-        },
-        {
-          "word": "rump",
           "hasClipart": false
         },
         {
