@@ -1,0 +1,1476 @@
+{
+ "vowel": "i",
+ "model": "Krea 2 Turbo (local, 8 steps)",
+ "skipped": {
+  "din": "too obscure for K-1; removed from the word bank (user's call)",
+  "kin": "too obscure for K-1; removed from the word bank (user's call)",
+  "sin": "religious; removed from the word bank (user's call)",
+  "kill": "flagged in AUDIT.md; removed from the word bank (user's call)",
+  "brink": "too obscure for K-1; removed from the word bank (user's call)",
+  "stint": "too obscure for K-1; removed from the word bank (user's call)"
+ },
+ "words": [
+  {
+   "word": "bit",
+   "source": "bank:-it",
+   "options": [
+    {
+     "file": "img/bit_1.png",
+     "why": "Someone bit the apple."
+    },
+    {
+     "file": "img/bit_2.png",
+     "why": "The puppy bit the slipper."
+    }
+   ]
+  },
+  {
+   "word": "lit",
+   "source": "bank:-it",
+   "options": [
+    {
+     "file": "img/lit_1.png",
+     "why": "The candles are lit."
+    },
+    {
+     "file": "img/lit_2.png",
+     "why": "A lit lamp."
+    }
+   ]
+  },
+  {
+   "word": "wit",
+   "source": "bank:-it",
+   "options": [
+    {
+     "file": "img/wit_1.png",
+     "why": "A clever, witty fox."
+    },
+    {
+     "file": "img/wit_2.png",
+     "why": "Quick wit - a bright idea."
+    }
+   ]
+  },
+  {
+   "word": "grit",
+   "source": "bank:-it",
+   "options": [
+    {
+     "file": "img/grit_1.png",
+     "why": "Grit means not giving up."
+    },
+    {
+     "file": "img/grit_2.png",
+     "why": "Grit is tiny bits of sand and stone."
+    }
+   ]
+  },
+  {
+   "word": "knit",
+   "source": "bank:-it",
+   "options": [
+    {
+     "file": "img/knit_1.png",
+     "why": "Grandma knits a scarf."
+    },
+    {
+     "file": "img/knit_2.png",
+     "why": "Knitting needles and yarn."
+    }
+   ]
+  },
+  {
+   "word": "split",
+   "source": "bank:-it",
+   "options": [
+    {
+     "file": "img/split_1.png",
+     "why": "A banana split!"
+    },
+    {
+     "file": "img/split_2.png",
+     "why": "A split log."
+    },
+    {
+     "file": "img/split_3.png",
+     "why": "Doing the splits."
+    }
+   ]
+  },
+  {
+   "word": "bin",
+   "source": "bank:-in",
+   "options": [
+    {
+     "file": "img/bin_1.png",
+     "why": "A recycling bin."
+    },
+    {
+     "file": "img/bin_2.png",
+     "why": "A toy bin."
+    }
+   ]
+  },
+  {
+   "word": "tin",
+   "source": "bank:-in",
+   "options": [
+    {
+     "file": "img/tin_1.png",
+     "why": "A cookie tin."
+    },
+    {
+     "file": "img/tin_2.png",
+     "why": "A tin can."
+    }
+   ]
+  },
+  {
+   "word": "grin",
+   "source": "bank:-in",
+   "options": [
+    {
+     "file": "img/grin_1.png",
+     "why": "A big grin."
+    },
+    {
+     "file": "img/grin_2.png",
+     "why": "A grinning cat."
+    }
+   ]
+  },
+  {
+   "word": "shin",
+   "source": "bank:-in",
+   "options": [
+    {
+     "file": "img/shin_1.png",
+     "why": "Your shin is the front of your leg."
+    },
+    {
+     "file": "img/shin_2.png",
+     "why": "Shin guards protect your shins."
+    }
+   ]
+  },
+  {
+   "word": "thin",
+   "source": "bank:-in",
+   "options": [
+    {
+     "file": "img/thin_1.png",
+     "why": "Thin vs fat."
+    },
+    {
+     "file": "img/thin_2.png",
+     "why": "A thin snake."
+    }
+   ]
+  },
+  {
+   "word": "fig",
+   "source": "bank:-ig",
+   "options": [
+    {
+     "file": "img/fig_1.png",
+     "why": "A fig."
+    },
+    {
+     "file": "img/fig_2.png",
+     "why": "Figs on a branch."
+    }
+   ]
+  },
+  {
+   "word": "jig",
+   "source": "bank:-ig",
+   "options": [
+    {
+     "file": "img/jig_1.png",
+     "why": "Dancing a jig."
+    },
+    {
+     "file": "img/jig_2.png",
+     "why": "A leprechaun's jig."
+    }
+   ]
+  },
+  {
+   "word": "rig",
+   "source": "bank:-ig",
+   "options": [
+    {
+     "file": "img/rig_1.png",
+     "why": "An oil rig."
+    },
+    {
+     "file": "img/rig_2.png",
+     "why": "A big rig truck."
+    }
+   ]
+  },
+  {
+   "word": "twig",
+   "source": "bank:-ig",
+   "options": [
+    {
+     "file": "img/twig_1.png",
+     "why": "A twig."
+    },
+    {
+     "file": "img/twig_2.png",
+     "why": "A bird with a twig."
+    }
+   ]
+  },
+  {
+   "word": "nip",
+   "source": "bank:-ip",
+   "options": [
+    {
+     "file": "img/nip_1.png",
+     "why": "A crab nips a toe."
+    },
+    {
+     "file": "img/nip_2.png",
+     "why": "A puppy nips."
+    }
+   ]
+  },
+  {
+   "word": "drip",
+   "source": "bank:-ip",
+   "options": [
+    {
+     "file": "img/drip_1.png",
+     "why": "A drip from the faucet."
+    },
+    {
+     "file": "img/drip_2.png",
+     "why": "Ice cream drips."
+    }
+   ]
+  },
+  {
+   "word": "grip",
+   "source": "bank:-ip",
+   "options": [
+    {
+     "file": "img/grip_1.png",
+     "why": "Grip the bars!"
+    },
+    {
+     "file": "img/grip_2.png",
+     "why": "A tight grip."
+    }
+   ]
+  },
+  {
+   "word": "ship",
+   "source": "bank:-ip",
+   "options": [
+    {
+     "file": "img/ship_1.png",
+     "why": "A ship."
+    },
+    {
+     "file": "img/ship_2.png",
+     "why": "A pirate ship."
+    }
+   ]
+  },
+  {
+   "word": "whip",
+   "source": "bank:-ip",
+   "options": [
+    {
+     "file": "img/whip_1.png",
+     "why": "Whipping cream."
+    },
+    {
+     "file": "img/whip_2.png",
+     "why": "Whipped cream."
+    }
+   ]
+  },
+  {
+   "word": "bid",
+   "source": "bank:-id",
+   "options": [
+    {
+     "file": "img/bid_1.png",
+     "why": "Making a bid."
+    },
+    {
+     "file": "img/bid_2.png",
+     "why": "Bidding on a teddy bear."
+    }
+   ]
+  },
+  {
+   "word": "did",
+   "source": "bank:-id",
+   "options": [
+    {
+     "file": "img/did_1.png",
+     "why": "'I did it!'"
+    },
+    {
+     "file": "img/did_2.png",
+     "why": "'I did it!' at the top."
+    }
+   ]
+  },
+  {
+   "word": "hid",
+   "source": "bank:-id",
+   "options": [
+    {
+     "file": "img/hid_1.png",
+     "why": "She hid behind the curtain."
+    },
+    {
+     "file": "img/hid_2.png",
+     "why": "The cat hid in the box."
+    }
+   ]
+  },
+  {
+   "word": "kid",
+   "source": "bank:-id",
+   "options": [
+    {
+     "file": "img/kid_1.png",
+     "why": "A kid."
+    },
+    {
+     "file": "img/kid_2.png",
+     "why": "A kid is also a baby goat."
+    }
+   ]
+  },
+  {
+   "word": "rid",
+   "source": "bank:-id",
+   "options": [
+    {
+     "file": "img/rid_1.png",
+     "why": "Getting rid of junk."
+    },
+    {
+     "file": "img/rid_2.png",
+     "why": "Getting rid of the dust."
+    }
+   ]
+  },
+  {
+   "word": "grid",
+   "source": "bank:-id",
+   "options": [
+    {
+     "file": "img/grid_1.png",
+     "why": "A tic-tac-toe grid."
+    },
+    {
+     "file": "img/grid_2.png",
+     "why": "A grid."
+    }
+   ]
+  },
+  {
+   "word": "skid",
+   "source": "bank:-id",
+   "options": [
+    {
+     "file": "img/skid_1.png",
+     "why": "Skidding on a bike."
+    },
+    {
+     "file": "img/skid_2.png",
+     "why": "A car skids."
+    }
+   ]
+  },
+  {
+   "word": "slid",
+   "source": "bank:-id",
+   "options": [
+    {
+     "file": "img/slid_1.png",
+     "why": "She slid down the slide."
+    },
+    {
+     "file": "img/slid_2.png",
+     "why": "He slid across the floor."
+    }
+   ]
+  },
+  {
+   "word": "bill",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/bill_1.png",
+     "why": "A duck's bill."
+    },
+    {
+     "file": "img/bill_2.png",
+     "why": "A toucan's big bill."
+    }
+   ]
+  },
+  {
+   "word": "dill",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/dill_1.png",
+     "why": "A dill pickle."
+    },
+    {
+     "file": "img/dill_2.png",
+     "why": "Dill herb."
+    }
+   ]
+  },
+  {
+   "word": "fill",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/fill_1.png",
+     "why": "Filling a glass."
+    },
+    {
+     "file": "img/fill_2.png",
+     "why": "Filling a bucket."
+    }
+   ]
+  },
+  {
+   "word": "hill",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/hill_1.png",
+     "why": "A hill."
+    },
+    {
+     "file": "img/hill_2.png",
+     "why": "Rolling down the hill."
+    }
+   ]
+  },
+  {
+   "word": "mill",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/mill_1.png",
+     "why": "A windmill."
+    },
+    {
+     "file": "img/mill_2.png",
+     "why": "A water mill."
+    }
+   ]
+  },
+  {
+   "word": "pill",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/pill_1.png",
+     "why": "A pill."
+    },
+    {
+     "file": "img/pill_2.png",
+     "why": "Taking a pill from the nurse."
+    }
+   ]
+  },
+  {
+   "word": "will",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/will_1.png",
+     "why": "'I will do it myself!'"
+    },
+    {
+     "file": "img/will_2.png",
+     "why": "'I will go down the big slide.'"
+    }
+   ]
+  },
+  {
+   "word": "chill",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/chill_1.png",
+     "why": "A chill - shivering cold."
+    },
+    {
+     "file": "img/chill_2.png",
+     "why": "Chill out."
+    }
+   ]
+  },
+  {
+   "word": "drill",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/drill_1.png",
+     "why": "A drill."
+    },
+    {
+     "file": "img/drill_2.png",
+     "why": "Drilling a hole."
+    }
+   ]
+  },
+  {
+   "word": "grill",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/grill_1.png",
+     "why": "A grill."
+    },
+    {
+     "file": "img/grill_2.png",
+     "why": "Grilling burgers."
+    }
+   ]
+  },
+  {
+   "word": "skill",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/skill_1.png",
+     "why": "Juggling is a skill."
+    },
+    {
+     "file": "img/skill_2.png",
+     "why": "A new skill."
+    }
+   ]
+  },
+  {
+   "word": "still",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/still_1.png",
+     "why": "Freeze! Stand still."
+    },
+    {
+     "file": "img/still_2.png",
+     "why": "A still lake."
+    }
+   ]
+  },
+  {
+   "word": "thrill",
+   "source": "bank:-ill",
+   "options": [
+    {
+     "file": "img/thrill_1.png",
+     "why": "A thrill ride!"
+    },
+    {
+     "file": "img/thrill_2.png",
+     "why": "The thrill of a zip line."
+    }
+   ]
+  },
+  {
+   "word": "bring",
+   "source": "bank:-ing",
+   "options": [
+    {
+     "file": "img/bring_1.png",
+     "why": "The dog brings the paper."
+    },
+    {
+     "file": "img/bring_2.png",
+     "why": "Bringing an apple to the teacher."
+    }
+   ]
+  },
+  {
+   "word": "cling",
+   "source": "bank:-ing",
+   "options": [
+    {
+     "file": "img/cling_1.png",
+     "why": "A koala clings."
+    },
+    {
+     "file": "img/cling_2.png",
+     "why": "A clinging monkey."
+    }
+   ]
+  },
+  {
+   "word": "fling",
+   "source": "bank:-ing",
+   "options": [
+    {
+     "file": "img/fling_1.png",
+     "why": "Flinging a frisbee."
+    },
+    {
+     "file": "img/fling_2.png",
+     "why": "A catapult flings a ball."
+    }
+   ]
+  },
+  {
+   "word": "sling",
+   "source": "bank:-ing",
+   "options": [
+    {
+     "file": "img/sling_1.png",
+     "why": "An arm in a sling."
+    },
+    {
+     "file": "img/sling_2.png",
+     "why": "A slingshot."
+    }
+   ]
+  },
+  {
+   "word": "spring",
+   "source": "bank:-ing",
+   "options": [
+    {
+     "file": "img/spring_1.png",
+     "why": "A spring."
+    },
+    {
+     "file": "img/spring_2.png",
+     "why": "Springtime."
+    },
+    {
+     "file": "img/spring_3.png",
+     "why": "Springing up."
+    }
+   ]
+  },
+  {
+   "word": "sting",
+   "source": "bank:-ing",
+   "options": [
+    {
+     "file": "img/sting_1.png",
+     "why": "A bee's sting."
+    },
+    {
+     "file": "img/sting_2.png",
+     "why": "A bee sting - ouch!"
+    }
+   ]
+  },
+  {
+   "word": "string",
+   "source": "bank:-ing",
+   "options": [
+    {
+     "file": "img/string_1.png",
+     "why": "A ball of string."
+    },
+    {
+     "file": "img/string_2.png",
+     "why": "A kitten with a string."
+    }
+   ]
+  },
+  {
+   "word": "thing",
+   "source": "bank:-ing",
+   "options": [
+    {
+     "file": "img/thing_1.png",
+     "why": "What is that thing?"
+    },
+    {
+     "file": "img/thing_2.png",
+     "why": "What is this thing?"
+    }
+   ]
+  },
+  {
+   "word": "link",
+   "source": "bank:-ink",
+   "options": [
+    {
+     "file": "img/link_1.png",
+     "why": "A chain link."
+    },
+    {
+     "file": "img/link_2.png",
+     "why": "Paper chain links."
+    }
+   ]
+  },
+  {
+   "word": "mink",
+   "source": "bank:-ink",
+   "options": [
+    {
+     "file": "img/mink_1.png",
+     "why": "A mink."
+    },
+    {
+     "file": "img/mink_2.png",
+     "why": "A mink by the river."
+    }
+   ]
+  },
+  {
+   "word": "pink",
+   "source": "bank:-ink",
+   "options": [
+    {
+     "file": "img/pink_1.png",
+     "why": "Flamingos are pink."
+    },
+    {
+     "file": "img/pink_2.png",
+     "why": "Coloring a pig pink."
+    }
+   ]
+  },
+  {
+   "word": "rink",
+   "source": "bank:-ink",
+   "options": [
+    {
+     "file": "img/rink_1.png",
+     "why": "An ice rink."
+    },
+    {
+     "file": "img/rink_2.png",
+     "why": "Skating at the rink."
+    }
+   ]
+  },
+  {
+   "word": "wink",
+   "source": "bank:-ink",
+   "options": [
+    {
+     "file": "img/wink_1.png",
+     "why": "A wink."
+    },
+    {
+     "file": "img/wink_2.png",
+     "why": "A winking owl."
+    }
+   ]
+  },
+  {
+   "word": "blink",
+   "source": "bank:-ink",
+   "options": [
+    {
+     "file": "img/blink_1.png",
+     "why": "Blink!"
+    },
+    {
+     "file": "img/blink_2.png",
+     "why": "Open, closed - a blink."
+    }
+   ]
+  },
+  {
+   "word": "drink",
+   "source": "bank:-ink",
+   "options": [
+    {
+     "file": "img/drink_1.png",
+     "why": "Drinking milk."
+    },
+    {
+     "file": "img/drink_2.png",
+     "why": "A drink."
+    }
+   ]
+  },
+  {
+   "word": "shrink",
+   "source": "bank:-ink",
+   "options": [
+    {
+     "file": "img/shrink_1.png",
+     "why": "Shrink - getting smaller."
+    },
+    {
+     "file": "img/shrink_2.png",
+     "why": "The balloon shrinks."
+    }
+   ]
+  },
+  {
+   "word": "stink",
+   "source": "bank:-ink",
+   "options": [
+    {
+     "file": "img/stink_1.png",
+     "why": "Phew! It stinks."
+    },
+    {
+     "file": "img/stink_2.png",
+     "why": "A stinky skunk."
+    }
+   ]
+  },
+  {
+   "word": "think",
+   "source": "bank:-ink",
+   "options": [
+    {
+     "file": "img/think_1.png",
+     "why": "Thinking."
+    },
+    {
+     "file": "img/think_2.png",
+     "why": "A thinking owl."
+    }
+   ]
+  },
+  {
+   "word": "click",
+   "source": "bank:cl-",
+   "options": [
+    {
+     "file": "img/click_1.png",
+     "why": "Click the mouse."
+    },
+    {
+     "file": "img/click_2.png",
+     "why": "Click! Buckle up."
+    }
+   ]
+  },
+  {
+   "word": "cliff",
+   "source": "bank:cl-",
+   "options": [
+    {
+     "file": "img/cliff_1.png",
+     "why": "A cliff."
+    },
+    {
+     "file": "img/cliff_2.png",
+     "why": "A goat on a cliff."
+    }
+   ]
+  },
+  {
+   "word": "clip",
+   "source": "bank:cl-",
+   "options": [
+    {
+     "file": "img/clip_1.png",
+     "why": "A paper clip."
+    },
+    {
+     "file": "img/clip_2.png",
+     "why": "A hair clip."
+    },
+    {
+     "file": "img/clip_3.png",
+     "why": "A clip on the line."
+    }
+   ]
+  },
+  {
+   "word": "slim",
+   "source": "bank:sl-",
+   "options": [
+    {
+     "file": "img/slim_1.png",
+     "why": "Slim vs wide."
+    },
+    {
+     "file": "img/slim_2.png",
+     "why": "A slim dog."
+    }
+   ]
+  },
+  {
+   "word": "slit",
+   "source": "bank:sl-",
+   "options": [
+    {
+     "file": "img/slit_1.png",
+     "why": "The coin slit."
+    },
+    {
+     "file": "img/slit_2.png",
+     "why": "A mail slit."
+    }
+   ]
+  },
+  {
+   "word": "brick",
+   "source": "bank:br-",
+   "options": [
+    {
+     "file": "img/brick_1.png",
+     "why": "A brick."
+    },
+    {
+     "file": "img/brick_2.png",
+     "why": "A brick wall."
+    }
+   ]
+  },
+  {
+   "word": "grim",
+   "source": "bank:gr-",
+   "options": [
+    {
+     "file": "img/grim_1.png",
+     "why": "A grim face."
+    },
+    {
+     "file": "img/grim_2.png",
+     "why": "A grim moment."
+    }
+   ]
+  },
+  {
+   "word": "trick",
+   "source": "bank:tr-",
+   "options": [
+    {
+     "file": "img/trick_1.png",
+     "why": "A magic trick."
+    },
+    {
+     "file": "img/trick_2.png",
+     "why": "A dog trick."
+    }
+   ]
+  },
+  {
+   "word": "trim",
+   "source": "bank:tr-",
+   "options": [
+    {
+     "file": "img/trim_1.png",
+     "why": "A hair trim."
+    },
+    {
+     "file": "img/trim_2.png",
+     "why": "Trimming a bush."
+    }
+   ]
+  },
+  {
+   "word": "skin",
+   "source": "bank:sk-",
+   "options": [
+    {
+     "file": "img/skin_1.png",
+     "why": "Banana skin."
+    },
+    {
+     "file": "img/skin_2.png",
+     "why": "Skin needs sunscreen."
+    }
+   ]
+  },
+  {
+   "word": "stick",
+   "source": "bank:st-",
+   "options": [
+    {
+     "file": "img/stick_1.png",
+     "why": "A dog with a stick."
+    },
+    {
+     "file": "img/stick_2.png",
+     "why": "A stick."
+    }
+   ]
+  },
+  {
+   "word": "strip",
+   "source": "bank:str-",
+   "options": [
+    {
+     "file": "img/strip_1.png",
+     "why": "A strip of paper."
+    },
+    {
+     "file": "img/strip_2.png",
+     "why": "A comic strip."
+    }
+   ]
+  },
+  {
+   "word": "drift",
+   "source": "bank:dr-",
+   "options": [
+    {
+     "file": "img/drift_1.png",
+     "why": "A boat drifts."
+    },
+    {
+     "file": "img/drift_2.png",
+     "why": "A snow drift."
+    }
+   ]
+  },
+  {
+   "word": "hint",
+   "source": "bank:-nt",
+   "options": [
+    {
+     "file": "img/hint_1.png",
+     "why": "Whispering a hint."
+    },
+    {
+     "file": "img/hint_2.png",
+     "why": "A hint card."
+    }
+   ]
+  },
+  {
+   "word": "lint",
+   "source": "bank:-nt",
+   "options": [
+    {
+     "file": "img/lint_1.png",
+     "why": "A lint roller."
+    },
+    {
+     "file": "img/lint_2.png",
+     "why": "Dryer lint."
+    }
+   ]
+  },
+  {
+   "word": "mint",
+   "source": "bank:-nt",
+   "options": [
+    {
+     "file": "img/mint_1.png",
+     "why": "A mint."
+    },
+    {
+     "file": "img/mint_2.png",
+     "why": "Mint leaves."
+    }
+   ]
+  },
+  {
+   "word": "imp",
+   "source": "bank:-mp",
+   "options": [
+    {
+     "file": "img/imp_1.png",
+     "why": "An imp."
+    },
+    {
+     "file": "img/imp_2.png",
+     "why": "A cheeky imp."
+    }
+   ]
+  },
+  {
+   "word": "limp",
+   "source": "bank:-mp",
+   "options": [
+    {
+     "file": "img/limp_1.png",
+     "why": "Limping on a sore foot."
+    },
+    {
+     "file": "img/limp_2.png",
+     "why": "A limping dog."
+    }
+   ]
+  },
+  {
+   "word": "shrimp",
+   "source": "bank:-mp",
+   "options": [
+    {
+     "file": "img/shrimp_1.png",
+     "why": "A shrimp."
+    },
+    {
+     "file": "img/shrimp_2.png",
+     "why": "A plate of shrimp."
+    }
+   ]
+  },
+  {
+   "word": "fist",
+   "source": "bank:-st",
+   "options": [
+    {
+     "file": "img/fist_1.png",
+     "why": "A fist."
+    },
+    {
+     "file": "img/fist_2.png",
+     "why": "A fist bump."
+    }
+   ]
+  },
+  {
+   "word": "list",
+   "source": "bank:-st",
+   "options": [
+    {
+     "file": "img/list_1.png",
+     "why": "A list."
+    },
+    {
+     "file": "img/list_2.png",
+     "why": "Checking a list."
+    }
+   ]
+  },
+  {
+   "word": "mist",
+   "source": "bank:-st",
+   "options": [
+    {
+     "file": "img/mist_1.png",
+     "why": "Misting a plant."
+    },
+    {
+     "file": "img/mist_2.png",
+     "why": "Morning mist."
+    }
+   ]
+  },
+  {
+   "word": "twist",
+   "source": "bank:-st",
+   "options": [
+    {
+     "file": "img/twist_1.png",
+     "why": "Twist the lid."
+    },
+    {
+     "file": "img/twist_2.png",
+     "why": "A twisty pretzel."
+    }
+   ]
+  },
+  {
+   "word": "wrist",
+   "source": "bank:-st",
+   "options": [
+    {
+     "file": "img/wrist_1.png",
+     "why": "Your wrist."
+    },
+    {
+     "file": "img/wrist_2.png",
+     "why": "The wrist."
+    }
+   ]
+  },
+  {
+   "word": "silk",
+   "source": "bank:-lk",
+   "options": [
+    {
+     "file": "img/silk_1.png",
+     "why": "Silkworms make silk."
+    },
+    {
+     "file": "img/silk_2.png",
+     "why": "A silk scarf."
+    }
+   ]
+  },
+  {
+   "word": "bib",
+   "source": "new:-ib",
+   "options": [
+    {
+     "file": "img/bib_1.png",
+     "why": "A baby's bib."
+    },
+    {
+     "file": "img/bib_2.png",
+     "why": "A bib."
+    }
+   ]
+  },
+  {
+   "word": "rib",
+   "source": "new:-ib",
+   "options": [
+    {
+     "file": "img/rib_1.png",
+     "why": "Ribs to eat."
+    },
+    {
+     "file": "img/rib_2.png",
+     "why": "Your ribs."
+    }
+   ]
+  },
+  {
+   "word": "crib",
+   "source": "new:-ib",
+   "options": [
+    {
+     "file": "img/crib_1.png",
+     "why": "A crib."
+    },
+    {
+     "file": "img/crib_2.png",
+     "why": "A baby crib."
+    }
+   ]
+  },
+  {
+   "word": "dim",
+   "source": "new:-im",
+   "options": [
+    {
+     "file": "img/dim_1.png",
+     "why": "A dim light."
+    },
+    {
+     "file": "img/dim_2.png",
+     "why": "Bright vs dim."
+    }
+   ]
+  },
+  {
+   "word": "rim",
+   "source": "new:-im",
+   "options": [
+    {
+     "file": "img/rim_1.png",
+     "why": "The hoop's rim."
+    },
+    {
+     "file": "img/rim_2.png",
+     "why": "The rim of a cup."
+    }
+   ]
+  },
+  {
+   "word": "six",
+   "source": "new:-ix",
+   "options": [
+    {
+     "file": "img/six_1.png",
+     "why": "Six apples."
+    },
+    {
+     "file": "img/six_2.png",
+     "why": "Six on a die."
+    }
+   ]
+  },
+  {
+   "word": "kick",
+   "source": "new:-ick",
+   "options": [
+    {
+     "file": "img/kick_1.png",
+     "why": "Kick the ball!"
+    },
+    {
+     "file": "img/kick_2.png",
+     "why": "A karate kick."
+    }
+   ]
+  },
+  {
+   "word": "lick",
+   "source": "new:-ick",
+   "options": [
+    {
+     "file": "img/lick_1.png",
+     "why": "Licking ice cream."
+    },
+    {
+     "file": "img/lick_2.png",
+     "why": "A puppy lick."
+    }
+   ]
+  },
+  {
+   "word": "pick",
+   "source": "new:-ick",
+   "options": [
+    {
+     "file": "img/pick_1.png",
+     "why": "Picking strawberries."
+    },
+    {
+     "file": "img/pick_2.png",
+     "why": "Pick up your toys."
+    }
+   ]
+  },
+  {
+   "word": "sick",
+   "source": "new:-ick",
+   "options": [
+    {
+     "file": "img/sick_1.png",
+     "why": "Sick in bed."
+    },
+    {
+     "file": "img/sick_2.png",
+     "why": "A sick teddy."
+    }
+   ]
+  },
+  {
+   "word": "tick",
+   "source": "new:-ick",
+   "options": [
+    {
+     "file": "img/tick_1.png",
+     "why": "Tick tock goes the clock."
+    },
+    {
+     "file": "img/tick_2.png",
+     "why": "A tick mark."
+    }
+   ]
+  },
+  {
+   "word": "chick",
+   "source": "new:-ick",
+   "options": [
+    {
+     "file": "img/chick_1.png",
+     "why": "A chick hatches."
+    },
+    {
+     "file": "img/chick_2.png",
+     "why": "A chick."
+    }
+   ]
+  },
+  {
+   "word": "dish",
+   "source": "new:-ish",
+   "options": [
+    {
+     "file": "img/dish_1.png",
+     "why": "A dish of spaghetti."
+    },
+    {
+     "file": "img/dish_2.png",
+     "why": "Washing a dish."
+    }
+   ]
+  },
+  {
+   "word": "wish",
+   "source": "new:-ish",
+   "options": [
+    {
+     "file": "img/wish_1.png",
+     "why": "Make a wish!"
+    },
+    {
+     "file": "img/wish_2.png",
+     "why": "A dandelion wish."
+    },
+    {
+     "file": "img/wish_3.png",
+     "why": "Wish on a star."
+    }
+   ]
+  },
+  {
+   "word": "gift",
+   "source": "new:-ift",
+   "options": [
+    {
+     "file": "img/gift_1.png",
+     "why": "A gift."
+    },
+    {
+     "file": "img/gift_2.png",
+     "why": "Giving a gift."
+    }
+   ]
+  },
+  {
+   "word": "lift",
+   "source": "new:-ift",
+   "options": [
+    {
+     "file": "img/lift_1.png",
+     "why": "Dad lifts me up."
+    },
+    {
+     "file": "img/lift_2.png",
+     "why": "A forklift lifts boxes."
+    },
+    {
+     "file": "img/lift_3.png",
+     "why": "Lifting a big box."
+    }
+   ]
+  },
+  {
+   "word": "hiss",
+   "source": "new:-iss",
+   "options": [
+    {
+     "file": "img/hiss_1.png",
+     "why": "Sss - a snake hisses."
+    },
+    {
+     "file": "img/hiss_2.png",
+     "why": "A hissing cat."
+    }
+   ]
+  },
+  {
+   "word": "kiss",
+   "source": "new:-iss",
+   "options": [
+    {
+     "file": "img/kiss_1.png",
+     "why": "A kiss on the cheek."
+    },
+    {
+     "file": "img/kiss_2.png",
+     "why": "Blowing a kiss."
+    }
+   ]
+  },
+  {
+   "word": "miss",
+   "source": "new:-iss",
+   "options": [
+    {
+     "file": "img/miss_1.png",
+     "why": "A miss!"
+    },
+    {
+     "file": "img/miss_2.png",
+     "why": "Missing the ball."
+    }
+   ]
+  }
+ ]
+}
