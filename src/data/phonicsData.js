@@ -264,10 +264,6 @@ export const phonicsData = {
         {
           "word": "gram",
           "hasClipart": false
-        },
-        {
-          "word": "sham",
-          "hasClipart": false
         }
       ]
     },
@@ -310,6 +306,62 @@ export const phonicsData = {
         },
         {
           "word": "scab",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-a-families-ad",
+      "displayName": "Short A Families  -ad",
+      "category": "CVC",
+      "family": "Short A Families",
+      "templateType": "cvc",
+      "rime": "-ad",
+      "words": [
+        {
+          "word": "bad",
+          "hasClipart": false
+        },
+        {
+          "word": "dad",
+          "hasClipart": false
+        },
+        {
+          "word": "had",
+          "hasClipart": false
+        },
+        {
+          "word": "mad",
+          "hasClipart": false
+        },
+        {
+          "word": "pad",
+          "hasClipart": false
+        },
+        {
+          "word": "sad",
+          "hasClipart": false
+        },
+        {
+          "word": "glad",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-a-families-ax",
+      "displayName": "Short A Families  -ax",
+      "category": "CVC",
+      "family": "Short A Families",
+      "templateType": "cvc",
+      "rime": "-ax",
+      "words": [
+        {
+          "word": "wax",
+          "hasClipart": false
+        },
+        {
+          "word": "tax",
           "hasClipart": false
         }
       ]
@@ -406,10 +458,6 @@ export const phonicsData = {
         {
           "word": "sang",
           "hasClipart": false
-        },
-        {
-          "word": "tang",
-          "hasClipart": false
         }
       ]
     },
@@ -425,10 +473,6 @@ export const phonicsData = {
           "word": "bank",
           "hasClipart": true,
           "image": "word_bank.png"
-        },
-        {
-          "word": "dank",
-          "hasClipart": false
         },
         {
           "word": "rank",
@@ -458,9 +502,143 @@ export const phonicsData = {
         {
           "word": "plank",
           "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-a-families-ash",
+      "displayName": "Short A Families  -ash",
+      "category": "Ending Blends",
+      "family": "Short A Families",
+      "templateType": "blends",
+      "rime": "-ash",
+      "words": [
+        {
+          "word": "cash",
+          "hasClipart": false
         },
         {
-          "word": "spank",
+          "word": "dash",
+          "hasClipart": false
+        },
+        {
+          "word": "mash",
+          "hasClipart": false
+        },
+        {
+          "word": "rash",
+          "hasClipart": false
+        },
+        {
+          "word": "clash",
+          "hasClipart": false
+        },
+        {
+          "word": "crash",
+          "hasClipart": false
+        },
+        {
+          "word": "flash",
+          "hasClipart": false
+        },
+        {
+          "word": "slash",
+          "hasClipart": false
+        },
+        {
+          "word": "smash",
+          "hasClipart": false
+        },
+        {
+          "word": "splash",
+          "hasClipart": false
+        },
+        {
+          "word": "trash",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-a-families-ass",
+      "displayName": "Short A Families  -ass",
+      "category": "Ending Blends",
+      "family": "Short A Families",
+      "templateType": "blends",
+      "rime": "-ass",
+      "words": [
+        {
+          "word": "pass",
+          "hasClipart": false
+        },
+        {
+          "word": "class",
+          "hasClipart": false
+        },
+        {
+          "word": "glass",
+          "hasClipart": false
+        },
+        {
+          "word": "grass",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-a-families-ath",
+      "displayName": "Short A Families  -ath",
+      "category": "Ending Blends",
+      "family": "Short A Families",
+      "templateType": "blends",
+      "rime": "-ath",
+      "words": [
+        {
+          "word": "bath",
+          "hasClipart": false
+        },
+        {
+          "word": "math",
+          "hasClipart": false
+        },
+        {
+          "word": "path",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-a-families-ask",
+      "displayName": "Short A Families  -ask",
+      "category": "Ending Blends",
+      "family": "Short A Families",
+      "templateType": "blends",
+      "rime": "-ask",
+      "words": [
+        {
+          "word": "mask",
+          "hasClipart": false
+        },
+        {
+          "word": "task",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-a-families-aft",
+      "displayName": "Short A Families  -aft",
+      "category": "Ending Blends",
+      "family": "Short A Families",
+      "templateType": "blends",
+      "rime": "-aft",
+      "words": [
+        {
+          "word": "raft",
+          "hasClipart": false
+        },
+        {
+          "word": "craft",
           "hasClipart": false
         }
       ]
@@ -4689,10 +4867,6 @@ export const phonicsData = {
           "image": "word_swing.png"
         },
         {
-          "word": "tang",
-          "hasClipart": false
-        },
-        {
           "word": "thing",
           "hasClipart": false
         },
@@ -5096,14 +5270,6 @@ export const phonicsData = {
         },
         {
           "word": "swamp",
-          "hasClipart": false
-        },
-        {
-          "word": "tramp",
-          "hasClipart": false
-        },
-        {
-          "word": "vamp",
           "hasClipart": false
         }
       ]
