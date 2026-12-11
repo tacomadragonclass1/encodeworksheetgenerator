@@ -327,3 +327,44 @@ SKIPPED = {
   "funk": "slang / obscure; removed from the word bank (user's call)",
 }
 DROP = set()
+
+# ---- round 2 (after the user's round-1 picks, short-u/choices-round1.txt) ----
+NOPIC = "but pun shrug stud thud hunk chunk lump clump plump slump crush trust scruff blunt runt just must bulk hulk fluff blush dull gull fuzz bunch crunch".split()
+SKIPPED.update({w: "kept as a word, no picture (user's call)" for w in NOPIC})
+K = "A cartoon child"
+ROUND2 = {
+ "rut": [
+   ("A wooden wagon wheel stuck deep in a muddy rut on a dirt road, a farmer with a sad unhappy frowning face pushing the wagon, a big bold arrow pointing at the rut", "The wheel in the rut, an arrow at the rut, and a sad farmer.", False),
+   ("A sad frowning farmer standing beside his wagon whose back wheel is sunk in a deep muddy rut, a big bold arrow pointing down at the rut", "Sad farmer, arrow at the rut.", False),
+   ("A farmer with a sad droopy face pushing hard on a wagon with one wheel stuck in a long deep rut in the mud, a big bold arrow pointing at the rut beside the wheel", "Pushing the stuck wagon; arrow at the rut.", False)],
+ "shut": [
+   (f"{K} pushing an open door shut with both hands, a big bold curved arrow pointing left from the edge of the door toward the door frame, showing the door swinging closed", "Same picture, arrow turned the other way: toward the frame.", False),
+   (f"{K} closing a door, the door almost shut, a bold arrow pointing left toward the door frame showing which way the door is moving", "Arrow shows the door moving shut.", False),
+   (f"{K} pushing a door closed, a big curved arrow pointing from the open door edge back toward the frame on the left", "Curved arrow toward the frame.", False)],
+ "club": [
+   ("A cartoon caveman with a friendly face holding a big wooden club over his shoulder, a big bold arrow pointing at the club", "The caveman with an arrow at the club.", False),
+   ("A friendly cartoon caveman in a spotted fur outfit holding up a big knobby wooden club in one hand, a bold arrow pointing at the club", "Arrow at the club, held up.", False),
+   ("A friendly cartoon caveman leaning on a big wooden club, a big bold arrow pointing at the club", "Leaning on the club; arrow at the club.", False)],
+ "stub": [
+   ("A cartoon person in a t-shirt and shorts hopping on one foot right next to the corner of a wooden table, holding their other knee up high with both hands, mouth open yelling ouch, a big swollen sore toe with bold comic throb lines and little stars bursting off the toe", "Stubbed toe on the table corner, knee up, throbbing toe.", False),
+   ("A barefoot cartoon person who just stubbed a big swollen toe on the leg of a table, standing on one leg clutching the raised knee, wincing yelling face, a big jagged comic pain burst and throb lines coming off the huge sore toe", "Big sore toe with a comic pain burst.", False),
+   ("A cartoon man hopping on one foot beside a table corner, lifting his knee to his chest, eyes squeezed shut and mouth wide open in an ouch, his big toe huge and swollen with bold throb lines and small stars around it", "Hopping, knee up, huge throbbing toe.", False)],
+ "rust": [
+   ("A friendly old cartoon tow truck with big eyes on its windshield and a big buck-toothed grin, like Mater from Cars, big rust patches filled solid black along the bottom of its doors and fenders, a big bold arrow pointing at the rust", "A Mater-style rusty tow truck, arrow at the rust.", False),
+   ("A goofy grinning old cartoon tow truck with eyes in the windshield and a tow hook, one missing headlight, the bottom of the truck covered in ragged rust patches filled solid black with holes", "Mater-style truck, rust along the bottom.", False),
+   ("A happy rusty old cartoon tow truck with a face, eyes in the windshield and buck teeth, like Mater from Cars, rust spots filled solid black all along the lower half of the truck", "Rusty bottom half.", False)],
+ "cub": [
+   ("A big grown-up lion with a full mane standing next to a small baby lion cub, a big bold arrow pointing at the cub", "Lion and cub - arrow at the baby.", False),
+   ("A mother lion lying down with a tiny lion cub playing beside her paws, a big bold arrow pointing at the cub", "Mama lion with the cub, arrow at the cub.", False),
+   ("A big lion with a mane sitting proudly with a small lion cub sitting next to it, a big bold arrow pointing at the small cub", "Big lion, small cub, arrow.", False)],
+}
+PLAN = [(w, src, opts + ROUND2.get(w, [])) for w, src, opts in PLAN if w not in SKIPPED]
+DROP |= {f"{w}_{n}" for w, k in [("rut", 2), ("shut", 3), ("club", 2), ("stub", 2), ("rust", 2), ("cub", 2)] for n in range(1, k + 1)}
+
+# stub_3..5 came out as smiling kids (Krea2 dropped the pain) -> lead with the pain and the toe
+STUB3 = [
+   ("Ouch! A screaming cartoon man in pain, mouth wide open yelling, eyes squeezed shut, hopping on one bare foot and clutching his other foot up near his chest with both hands, his big toe huge, red and swollen with bold throb lines and little stars bursting off it, the corner of a table right next to his foot", "Pain first: yelling, hopping, huge throbbing toe.", False),
+   ("A big close-up of a cartoon bare foot whose big toe has just hit the corner of a wooden table leg, the toe huge and swollen, a jagged comic pain burst star at the toe, bold throb lines and little stars around it", "Close-up: the toe hitting the table corner.", False),
+   ("Ow ow ow! A cartoon kid crying out in pain with tears flying, hopping on one leg while holding the other knee up high, the bare big toe huge and swollen with throb lines and stars, a table corner just behind the foot", "Crying, hopping, knee up, throbbing toe.", False)]
+PLAN = [(w, src, opts + (STUB3 if w == "stub" else [])) for w, src, opts in PLAN]
+DROP |= {"stub_3", "stub_4", "stub_5"}

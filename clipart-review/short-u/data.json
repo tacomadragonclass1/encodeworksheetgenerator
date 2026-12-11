@@ -11,23 +11,36 @@
   "rump": "rude-adjacent; removed from the word bank (user's call)",
   "slum": "not a K-1 word; removed from the word bank (user's call)",
   "punk": "slang; removed from the word bank (user's call)",
-  "funk": "slang / obscure; removed from the word bank (user's call)"
+  "funk": "slang / obscure; removed from the word bank (user's call)",
+  "but": "kept as a word, no picture (user's call)",
+  "pun": "kept as a word, no picture (user's call)",
+  "shrug": "kept as a word, no picture (user's call)",
+  "stud": "kept as a word, no picture (user's call)",
+  "thud": "kept as a word, no picture (user's call)",
+  "hunk": "kept as a word, no picture (user's call)",
+  "chunk": "kept as a word, no picture (user's call)",
+  "lump": "kept as a word, no picture (user's call)",
+  "clump": "kept as a word, no picture (user's call)",
+  "plump": "kept as a word, no picture (user's call)",
+  "slump": "kept as a word, no picture (user's call)",
+  "crush": "kept as a word, no picture (user's call)",
+  "trust": "kept as a word, no picture (user's call)",
+  "scruff": "kept as a word, no picture (user's call)",
+  "blunt": "kept as a word, no picture (user's call)",
+  "runt": "kept as a word, no picture (user's call)",
+  "just": "kept as a word, no picture (user's call)",
+  "must": "kept as a word, no picture (user's call)",
+  "bulk": "kept as a word, no picture (user's call)",
+  "hulk": "kept as a word, no picture (user's call)",
+  "fluff": "kept as a word, no picture (user's call)",
+  "blush": "kept as a word, no picture (user's call)",
+  "dull": "kept as a word, no picture (user's call)",
+  "gull": "kept as a word, no picture (user's call)",
+  "fuzz": "kept as a word, no picture (user's call)",
+  "bunch": "kept as a word, no picture (user's call)",
+  "crunch": "kept as a word, no picture (user's call)"
  },
  "words": [
-  {
-   "word": "but",
-   "source": "bank:-ut",
-   "options": [
-    {
-     "file": "img/but_1.png",
-     "why": "'I wanted a cookie, but...' - a wish that gets stopped."
-    },
-    {
-     "file": "img/but_2.png",
-     "why": "'I want to play, but it is raining.'"
-    }
-   ]
-  },
   {
    "word": "gut",
    "source": "bank:-ut",
@@ -61,12 +74,16 @@
    "source": "bank:-ut",
    "options": [
     {
-     "file": "img/rut_1.png",
-     "why": "Ruts are deep wheel tracks in mud."
+     "file": "img/rut_3.png",
+     "why": "The wheel in the rut, an arrow at the rut, and a sad farmer."
     },
     {
-     "file": "img/rut_2.png",
-     "why": "A wheel stuck in a rut."
+     "file": "img/rut_4.png",
+     "why": "Sad farmer, arrow at the rut."
+    },
+    {
+     "file": "img/rut_5.png",
+     "why": "Pushing the stuck wagon; arrow at the rut."
     }
    ]
   },
@@ -75,16 +92,16 @@
    "source": "bank:-ut",
    "options": [
     {
-     "file": "img/shut_1.png",
-     "why": "Shutting the door."
+     "file": "img/shut_4.png",
+     "why": "Same picture, arrow turned the other way: toward the frame."
     },
     {
-     "file": "img/shut_2.png",
-     "why": "Eyes shut tight."
+     "file": "img/shut_5.png",
+     "why": "Arrow shows the door moving shut."
     },
     {
-     "file": "img/shut_3.png",
-     "why": "Shut in its shell."
+     "file": "img/shut_6.png",
+     "why": "Curved arrow toward the frame."
     }
    ]
   },
@@ -117,20 +134,6 @@
     {
      "file": "img/nun_2.png",
      "why": "A friendly nun."
-    }
-   ]
-  },
-  {
-   "word": "pun",
-   "source": "bank:-un",
-   "options": [
-    {
-     "file": "img/pun_1.png",
-     "why": "A cheesy joke - puns are silly word jokes."
-    },
-    {
-     "file": "img/pun_2.png",
-     "why": "Kids laughing at a silly joke."
     }
    ]
   },
@@ -237,20 +240,6 @@
    ]
   },
   {
-   "word": "shrug",
-   "source": "bank:-ug",
-   "options": [
-    {
-     "file": "img/shrug_1.png",
-     "why": "A shrug - 'I don't know.'"
-    },
-    {
-     "file": "img/shrug_2.png",
-     "why": "A shrugging puppy."
-    }
-   ]
-  },
-  {
    "word": "snug",
    "source": "bank:-ug",
    "options": [
@@ -307,34 +296,6 @@
     {
      "file": "img/spud_2.png",
      "why": "Spuds in a basket."
-    }
-   ]
-  },
-  {
-   "word": "stud",
-   "source": "bank:-ud",
-   "options": [
-    {
-     "file": "img/stud_1.png",
-     "why": "Studs on a soccer boot."
-    },
-    {
-     "file": "img/stud_2.png",
-     "why": "A stud earring."
-    }
-   ]
-  },
-  {
-   "word": "thud",
-   "source": "bank:-ud",
-   "options": [
-    {
-     "file": "img/thud_1.png",
-     "why": "Thud! A heavy book lands."
-    },
-    {
-     "file": "img/thud_2.png",
-     "why": "A melon lands with a thud."
     }
    ]
   },
@@ -491,20 +452,6 @@
    ]
   },
   {
-   "word": "hunk",
-   "source": "bank:-unk",
-   "options": [
-    {
-     "file": "img/hunk_1.png",
-     "why": "A hunk of cheese."
-    },
-    {
-     "file": "img/hunk_2.png",
-     "why": "A hunk of bread."
-    }
-   ]
-  },
-  {
    "word": "junk",
    "source": "bank:-unk",
    "options": [
@@ -529,20 +476,6 @@
     {
      "file": "img/sunk_2.png",
      "why": "The duck has sunk."
-    }
-   ]
-  },
-  {
-   "word": "chunk",
-   "source": "bank:-unk",
-   "options": [
-    {
-     "file": "img/chunk_1.png",
-     "why": "A chunk of chocolate."
-    },
-    {
-     "file": "img/chunk_2.png",
-     "why": "A chunk of ice."
     }
    ]
   },
@@ -575,34 +508,6 @@
    ]
   },
   {
-   "word": "lump",
-   "source": "bank:-ump",
-   "options": [
-    {
-     "file": "img/lump_1.png",
-     "why": "A lump."
-    },
-    {
-     "file": "img/lump_2.png",
-     "why": "A lump of clay."
-    }
-   ]
-  },
-  {
-   "word": "clump",
-   "source": "bank:-ump",
-   "options": [
-    {
-     "file": "img/clump_1.png",
-     "why": "A clump of flowers."
-    },
-    {
-     "file": "img/clump_2.png",
-     "why": "A clump of dirt."
-    }
-   ]
-  },
-  {
    "word": "grump",
    "source": "bank:-ump",
    "options": [
@@ -617,48 +522,20 @@
    ]
   },
   {
-   "word": "plump",
-   "source": "bank:-ump",
-   "options": [
-    {
-     "file": "img/plump_1.png",
-     "why": "A plump hen."
-    },
-    {
-     "file": "img/plump_2.png",
-     "why": "A plump peach."
-    },
-    {
-     "file": "img/plump_3.png",
-     "why": "A plump pig."
-    }
-   ]
-  },
-  {
-   "word": "slump",
-   "source": "bank:-ump",
-   "options": [
-    {
-     "file": "img/slump_1.png",
-     "why": "Slumped in a chair."
-    },
-    {
-     "file": "img/slump_2.png",
-     "why": "A slumping snowman."
-    }
-   ]
-  },
-  {
    "word": "club",
    "source": "bank:cl-",
    "options": [
     {
-     "file": "img/club_1.png",
-     "why": "A caveman's club."
+     "file": "img/club_3.png",
+     "why": "The caveman with an arrow at the club."
     },
     {
-     "file": "img/club_2.png",
-     "why": "A kids' club."
+     "file": "img/club_4.png",
+     "why": "Arrow at the club, held up."
+    },
+    {
+     "file": "img/club_5.png",
+     "why": "Leaning on the club; arrow at the club."
     }
    ]
   },
@@ -691,20 +568,6 @@
    ]
   },
   {
-   "word": "crush",
-   "source": "bank:cr-",
-   "options": [
-    {
-     "file": "img/crush_1.png",
-     "why": "Crushing a can."
-    },
-    {
-     "file": "img/crush_2.png",
-     "why": "Crushing a cup."
-    }
-   ]
-  },
-  {
    "word": "gruff",
    "source": "bank:gr-",
    "options": [
@@ -715,20 +578,6 @@
     {
      "file": "img/gruff_2.png",
      "why": "A gruff bear."
-    }
-   ]
-  },
-  {
-   "word": "trust",
-   "source": "bank:tr-",
-   "options": [
-    {
-     "file": "img/trust_1.png",
-     "why": "A trust fall."
-    },
-    {
-     "file": "img/trust_2.png",
-     "why": "Friends you trust."
     }
    ]
   },
@@ -751,12 +600,16 @@
    "source": "bank:st-",
    "options": [
     {
-     "file": "img/stub_1.png",
-     "why": "Stubbing a toe."
+     "file": "img/stub_6.png",
+     "why": "Pain first: yelling, hopping, huge throbbing toe."
     },
     {
-     "file": "img/stub_2.png",
-     "why": "A pencil stub."
+     "file": "img/stub_7.png",
+     "why": "Close-up: the toe hitting the table corner."
+    },
+    {
+     "file": "img/stub_8.png",
+     "why": "Crying, hopping, knee up, throbbing toe."
     }
    ]
   },
@@ -817,20 +670,6 @@
    ]
   },
   {
-   "word": "scruff",
-   "source": "bank:scr-",
-   "options": [
-    {
-     "file": "img/scruff_1.png",
-     "why": "Carried by the scruff."
-    },
-    {
-     "file": "img/scruff_2.png",
-     "why": "A scruffy dog."
-    }
-   ]
-  },
-  {
    "word": "fund",
    "source": "bank:-nd",
    "options": [
@@ -841,20 +680,6 @@
     {
      "file": "img/fund_2.png",
      "why": "Saving into a fund."
-    }
-   ]
-  },
-  {
-   "word": "blunt",
-   "source": "bank:-nt",
-   "options": [
-    {
-     "file": "img/blunt_1.png",
-     "why": "Blunt vs sharp."
-    },
-    {
-     "file": "img/blunt_2.png",
-     "why": "Blunt safety scissors."
     }
    ]
   },
@@ -883,20 +708,6 @@
     {
      "file": "img/hunt_2.png",
      "why": "Bug hunt."
-    }
-   ]
-  },
-  {
-   "word": "runt",
-   "source": "bank:-nt",
-   "options": [
-    {
-     "file": "img/runt_1.png",
-     "why": "The runt of the litter."
-    },
-    {
-     "file": "img/runt_2.png",
-     "why": "The runt piglet."
     }
    ]
   },
@@ -961,72 +772,20 @@
    ]
   },
   {
-   "word": "just",
-   "source": "bank:-st",
-   "options": [
-    {
-     "file": "img/just_1.png",
-     "why": "Just made it!"
-    },
-    {
-     "file": "img/just_2.png",
-     "why": "Just in time!"
-    }
-   ]
-  },
-  {
-   "word": "must",
-   "source": "bank:-st",
-   "options": [
-    {
-     "file": "img/must_1.png",
-     "why": "You must brush your teeth."
-    },
-    {
-     "file": "img/must_2.png",
-     "why": "You must buckle up."
-    }
-   ]
-  },
-  {
    "word": "rust",
    "source": "bank:-st",
    "options": [
     {
-     "file": "img/rust_1.png",
-     "why": "A rusty bike."
+     "file": "img/rust_3.png",
+     "why": "A Mater-style rusty tow truck, arrow at the rust."
     },
     {
-     "file": "img/rust_2.png",
-     "why": "Rust on a can."
-    }
-   ]
-  },
-  {
-   "word": "bulk",
-   "source": "bank:-lk",
-   "options": [
-    {
-     "file": "img/bulk_1.png",
-     "why": "Buying in bulk."
+     "file": "img/rust_4.png",
+     "why": "Mater-style truck, rust along the bottom."
     },
     {
-     "file": "img/bulk_2.png",
-     "why": "Bulk bins."
-    }
-   ]
-  },
-  {
-   "word": "hulk",
-   "source": "bank:-lk",
-   "options": [
-    {
-     "file": "img/hulk_1.png",
-     "why": "The Hulk."
-    },
-    {
-     "file": "img/hulk_2.png",
-     "why": "A big hulk."
+     "file": "img/rust_5.png",
+     "why": "Rusty bottom half."
     }
    ]
   },
@@ -1049,12 +808,16 @@
    "source": "new:-ub",
    "options": [
     {
-     "file": "img/cub_1.png",
-     "why": "A lion cub."
+     "file": "img/cub_3.png",
+     "why": "Lion and cub - arrow at the baby."
     },
     {
-     "file": "img/cub_2.png",
-     "why": "A bear cub."
+     "file": "img/cub_4.png",
+     "why": "Mama lion with the cub, arrow at the cub."
+    },
+    {
+     "file": "img/cub_5.png",
+     "why": "Big lion, small cub, arrow."
     }
    ]
   },
@@ -1157,20 +920,6 @@
    ]
   },
   {
-   "word": "fluff",
-   "source": "new:-uff",
-   "options": [
-    {
-     "file": "img/fluff_1.png",
-     "why": "Fluffy chick."
-    },
-    {
-     "file": "img/fluff_2.png",
-     "why": "Cotton candy fluff."
-    }
-   ]
-  },
-  {
    "word": "hush",
    "source": "new:-ush",
    "options": [
@@ -1213,48 +962,6 @@
    ]
   },
   {
-   "word": "blush",
-   "source": "new:-ush",
-   "options": [
-    {
-     "file": "img/blush_1.png",
-     "why": "Blushing."
-    },
-    {
-     "file": "img/blush_2.png",
-     "why": "A blushing kitten."
-    }
-   ]
-  },
-  {
-   "word": "dull",
-   "source": "new:-ull",
-   "options": [
-    {
-     "file": "img/dull_1.png",
-     "why": "A dull day - boring."
-    },
-    {
-     "file": "img/dull_2.png",
-     "why": "A dull pencil."
-    }
-   ]
-  },
-  {
-   "word": "gull",
-   "source": "new:-ull",
-   "options": [
-    {
-     "file": "img/gull_1.png",
-     "why": "A gull."
-    },
-    {
-     "file": "img/gull_2.png",
-     "why": "A flying gull."
-    }
-   ]
-  },
-  {
    "word": "buzz",
    "source": "new:-uzz",
    "options": [
@@ -1265,20 +972,6 @@
     {
      "file": "img/buzz_2.png",
      "why": "The alarm buzzes."
-    }
-   ]
-  },
-  {
-   "word": "fuzz",
-   "source": "new:-uzz",
-   "options": [
-    {
-     "file": "img/fuzz_1.png",
-     "why": "Peach fuzz."
-    },
-    {
-     "file": "img/fuzz_2.png",
-     "why": "A fuzzy caterpillar."
     }
    ]
   },
@@ -1297,24 +990,6 @@
    ]
   },
   {
-   "word": "bunch",
-   "source": "new:-unch",
-   "options": [
-    {
-     "file": "img/bunch_1.png",
-     "why": "A bunch of bananas."
-    },
-    {
-     "file": "img/bunch_2.png",
-     "why": "A bunch of grapes."
-    },
-    {
-     "file": "img/bunch_3.png",
-     "why": "A bunch of balloons."
-    }
-   ]
-  },
-  {
    "word": "punch",
    "source": "new:-unch",
    "options": [
@@ -1325,20 +1000,6 @@
     {
      "file": "img/punch_2.png",
      "why": "A hole punch."
-    }
-   ]
-  },
-  {
-   "word": "crunch",
-   "source": "new:-unch",
-   "options": [
-    {
-     "file": "img/crunch_1.png",
-     "why": "Crunch! A crunchy apple."
-    },
-    {
-     "file": "img/crunch_2.png",
-     "why": "Crunchy leaves."
     }
    ]
   },
@@ -1356,5 +1017,68 @@
     }
    ]
   }
- ]
+ ],
+ "picked": {
+  "gut": "gut_2",
+  "jut": "jut_1",
+  "strut": "strut_2",
+  "nun": "nun_1",
+  "spun": "spun_2",
+  "stun": "stun_2",
+  "jug": "jug_1",
+  "lug": "lug_1",
+  "mug": "mug_2",
+  "tug": "tug_1",
+  "plug": "plug_1",
+  "snug": "snug_3",
+  "bud": "bud_2",
+  "dud": "dud_1",
+  "spud": "spud_2",
+  "buck": "buck_2",
+  "luck": "luck_2",
+  "muck": "muck_1",
+  "puck": "puck_1",
+  "tuck": "tuck_1",
+  "cluck": "cluck_1",
+  "pluck": "pluck_2",
+  "stuck": "stuck_1",
+  "bunk": "bunk_2",
+  "dunk": "dunk_2",
+  "junk": "junk_2",
+  "sunk": "sunk_1",
+  "bump": "bump_1",
+  "dump": "dump_2",
+  "grump": "grump_1",
+  "club": "club_1",
+  "plum": "plum_2",
+  "crumb": "crumb_1",
+  "gruff": "gruff_1",
+  "smug": "smug_1",
+  "stuff": "stuff_2",
+  "struck": "struck_1",
+  "strum": "strum_2",
+  "scrub": "scrub_1",
+  "fund": "fund_2",
+  "grunt": "grunt_1",
+  "hunt": "hunt_1",
+  "bust": "bust_1",
+  "crust": "crust_1",
+  "dust": "dust_1",
+  "gust": "gust_2",
+  "sulk": "sulk_1",
+  "rub": "rub_2",
+  "sub": "sub_2",
+  "tub": "tub_1",
+  "sum": "sum_2",
+  "pup": "pup_1",
+  "cuff": "cuff_2",
+  "puff": "puff_1",
+  "hush": "hush_1",
+  "mush": "mush_1",
+  "rush": "rush_1",
+  "buzz": "buzz_1",
+  "lunch": "lunch_2",
+  "punch": "punch_1",
+  "munch": "munch_1"
+ }
 }
