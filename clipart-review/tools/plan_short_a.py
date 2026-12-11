@@ -377,11 +377,74 @@ PLAN = [
 ]
 
 SKIPPED = {
-  "sham": "not a K-1 word; recommend removing from -am",
-  "tang": "obscure; recommend removing from -ang / -ng",
-  "dank": "obscure; recommend removing from -ank",
-  "spank": "flagged in AUDIT.md; recommend removing from -ank",
-  "vamp": "not a K-1 word; recommend removing from -mp",
-  "tramp": "can be a slur; recommend removing from -mp",
+  "sham": "removed from the word bank (user's call)",
+  "tang": "removed from the word bank (user's call)",
+  "dank": "removed from the word bank (user's call)",
+  "spank": "removed from the word bank (user's call)",
+  "vamp": "removed from the word bank (user's call)",
+  "tramp": "removed from the word bank (user's call)",
 }
 DROP = set()
+
+# ---- round 2 (after the user's round-1 picks, short-a/choices-round1.txt) ----
+# "do not include image": kept as words with no picture, shown in the "not drawn" box.
+NOPIC = "than scab lack clank clash slab brand cram grand grasp snag span stag scram scrap and chant grant pant rant amp cramp damp swamp past had tax mash".split()
+SKIPPED.update({w: "kept as a word, no picture (user's call)" for w in NOPIC})
+K = "A cartoon child"
+ROUND2 = {
+ "sap": [
+   ("A big obvious tree with a thick trunk, rough bark and a full leafy top, a small metal spout tapped into the trunk with thick drops of sap dripping out of the spout into a metal bucket hanging under it", "A whole tree, with the sap clearly dripping into the bucket.", False),
+   ("A tall maple tree with a leafy crown and a wide trunk, a metal bucket hanging on a spout in the trunk, big drops of sticky sap falling from the spout into the bucket, a bold arrow pointing at the dripping sap", "Tree, spout, bucket, and an arrow at the sap.", False),
+   ("A cartoon child with a curious delighted face looking into a bucket hanging on a big leafy tree, thick drops of sap dripping from a spout in the trunk into the bucket", "A child watching the sap drip into the bucket.", False)],
+ "lag": [
+   ("A mother duck followed closely by three ducklings in a tight line on the left side of the picture, and one last tiny duckling all alone far away on the right edge of the picture, lagging far behind with a tired face, a long empty gap between them", "Same ducks, but the last one is much further behind.", False),
+   ("A mother duck and three ducklings walking in a tight group at the far left, a long dotted line across the empty middle of the picture, and one small duckling way back at the far right, tired and slow", "The dotted line shows how far behind the last duckling is.", False)],
+ "fang": [
+   ("A cartoon snake with its mouth wide open showing two super large long sharp fangs, the fangs huge compared to its head, coiled body", "A snake with super large fangs.", False),
+   ("A close-up cartoon snake head with its jaws open wide, two giant curved pointed fangs as long as its head, a forked tongue", "A close-up so the fangs fill the picture.", False),
+   ("A cartoon snake rearing up with its mouth stretched open, two enormous long white fangs hanging down from the top jaw", "Giant fangs on a rearing snake.", False)],
+ "slap": [
+   ("A cartoon child with a big friendly smile kindly slapping a friend on the back with an open hand, the friend smiling proudly, small motion lines at the hand", "A friendly 'good job' slap on the back.", False),
+   ("Two cartoon children side by side, one giving the other a friendly pat-slap on the back with an open palm, both laughing, small impact lines on the back", "A kind slap on the back between friends.", False),
+   ("A cartoon child congratulating a teammate holding a trophy with a kind slap on the back, open hand on the back, both grinning", "A 'well done!' slap on the back.", False)],
+ "slash": [
+   ("A cartoon ninja swinging a sword in a big slash, a wide bold curved swoosh arc trailing behind the sword blade, a watermelon split cleanly into two halves flying apart", "Same ninja, with a big swoosh arc so the slash is clear.", False),
+   ("A cartoon ninja in mid-jump slashing a sword downward through a watermelon, a thick curved motion streak following the blade, the two melon halves separating", "The sword's path is drawn as a thick streak.", False),
+   ("A cartoon ninja finishing a sword slash, sword stretched out to the side, a long bold crescent swoosh line through the air, a watermelon in two halves falling, small pieces flying", "The slash just happened - melon falling in halves.", False)],
+ "crash": [
+   ("Two cartoon toy cars crashing head-on into each other, a big spiky cartoon crash burst star between them, little stars, motion lines behind both cars and bits flying", "Cars crashing with a big cartoon crash burst.", False),
+   ("Two cartoon cars smashing into each other from opposite sides, a big jagged explosion-shaped crash cloud where they meet, small stars and spinning bolts flying off, speed lines behind each car", "A cartoon crash cloud with flying bits.", False),
+   ("Two cartoon race cars bumping nose to nose, both hoods crumpled, a large spiky crash star burst and little circling stars above them", "Crumpled hoods plus the crash star.", False)],
+ "grass": [
+   ("A cow eating grass in a field, a patch of tall grass in front of its mouth, a big bold arrow pointing at the grass", "The cow with an arrow pointing at the grass.", True),
+   ("A cow grazing with its head down to a patch of tall grass, a big bold arrow pointing down at the grass", "Arrow points at the grass, not the cow.", False),
+   ("A cow munching a mouthful of grass with blades sticking out of its mouth, a tuft of tall grass on the ground with a big bold arrow pointing at it", "Grass in the mouth and on the ground, arrow at the grass.", False)],
+ "mad": [
+   ("A furious cartoon girl with arms folded tightly across her chest, a really really mad face: eyebrows slanted sharply down in a deep V, narrowed glaring eyes, gritted teeth in a big frown, steam puffing out of her ears, stomping one foot", "Folded arms, and the face is really, really mad.", False),
+   ("A very angry cartoon girl with arms crossed, scowling hard with thick angry eyebrows pulled down into a V, eyes squinted, mouth in a tight jagged frown, cheeks puffed, little angry steam clouds above her head", "A scowling, cross-armed girl.", False),
+   ("A cartoon girl absolutely furious with arms folded, face scrunched in rage, eyebrows slammed down, teeth clenched and bared, a small dark scribble storm cloud over her head", "Rage face plus a scribble cloud.", False)],
+ "wax": [
+   ("A lit candle with thick drips of melted wax running down its side and a small puddle of wax at its base, a big bold arrow pointing at the dripping wax", "Candle with an arrow at the wax.", False),
+   ("A tall lit candle on a plate, wax drips running down the side, a big bold arrow pointing at the wax drips", "Arrow points at the wax drips.", False),
+   ("A short lit candle with lots of melted wax dripping down and pooling on a holder, two bold arrows pointing at the dripping wax", "Lots of wax, two arrows.", False)],
+ "rash": [
+   ("A cartoon child in a short-sleeved t-shirt scratching the bare skin of their forearm, a rash of many small round bumps drawn on the skin of the arm, itchy lines, uncomfortable face", "The bumps are on the bare arm, not the shirt.", False),
+   ("A close-up cartoon bare forearm and hand with a patch of tiny round bumps on the skin, another hand scratching it, itchy squiggle lines", "A close-up of a rash on bare skin.", False),
+   ("A cartoon child in shorts and a tank top with an itchy face scratching a bare leg covered in a rash of small bumps on the skin, itchy lines", "Rash on a bare leg.", False)],
+ "math": [
+   ("A cartoon child with a thinking face and exactly two arms, one hand held up counting on its fingers and the other hand resting on the chin, a big plus sign and equals sign floating beside the head", "Same idea, with regular arms (two).", False),
+   ("A cartoon child with exactly two arms sitting at a desk with a thinking face, holding a pencil over a worksheet, a plus sign, a minus sign and an equals sign floating above the head", "Doing math at a desk - two arms.", False),
+   ("A cartoon child with exactly two normal arms standing beside a chalkboard, pointing at the chalkboard which shows \"2+2=4\"", "A math problem on the board.", False)],
+}
+PLAN = [(w, src, opts + ROUND2.get(w, [])) for w, src, opts in PLAN if w not in SKIPPED]
+# old options hidden for redo words (slash_2 stays: it was picked)
+DROP |= {f"{w}_{n}" for w, k in [("sap", 2), ("lag", 2), ("fang", 2), ("slap", 2), ("crash", 3), ("grass", 3), ("mad", 2), ("wax", 2), ("rash", 2), ("math", 2)] for n in range(1, k + 1)}
+DROP |= {"slash_1"}
+
+# rash_3..5 lost their bumps (thin outlines vanish at threshold) -> solid black dots on bare skin
+RASH3 = [
+   ("A cartoon child in a short-sleeved t-shirt with an itchy uncomfortable face scratching a bare forearm that is covered in a patch of many small solid black dots on the skin, itchy squiggle lines", "The rash is drawn as black dots on the bare arm.", False),
+   ("A big close-up of a bare cartoon forearm with a patch of many small solid black dots on the skin, a hand scratching it, itchy squiggle lines", "Close-up of the rash dots on bare skin.", False),
+   ("A cartoon child in shorts with an itchy face scratching a bare lower leg covered in a patch of many small solid black dots on the skin, itchy lines", "Rash dots on a bare leg.", False)]
+PLAN = [(w, src, opts + (RASH3 if w == "rash" else [])) for w, src, opts in PLAN]
+DROP |= {"rash_3", "rash_4", "rash_5"}

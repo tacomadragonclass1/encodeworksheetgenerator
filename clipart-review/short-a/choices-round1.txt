@@ -1,0 +1,44 @@
+CLIPART REVIEW short-a
+PICK: ban_1 tan_1 plan_2 lap_1 rap_2 yap_2 gag_2 nag_1 sag_2 drag_3 dam_1 ram_2 gram_1 cab_1 jab_1 lab_1 tab_1 grab_2 hack_2 jack_1 pack_1 rack_2 tack_1 black_3 crack_1 stack_2 track_2 bang_1 gang_1 rang_1 sang_1 rank_1 sank_1 yank_2 blank_1 crank_2 plank_1 class_2 flap_1 flash_1 slam_2 slash_2 brag_1 craft_1 scan_1 smash_1 swam_1 swap_1 strap_2 scratch_2 band_1 land_2 slant_1 clamp_1 blast_1 fast_2 last_1 mast_1 bad_1 dad_1 pad_2 sad_1 glad_2 cash_2 dash_1 splash_1 trash_2 pass_1 glass_1 path_2 mask_1 task_1 raft_1
+REJECT: than_1 than_2
+REDO: than
+UNDECIDED: sap lag scab lack fang clank clash slab slap brand cram crash grand grasp grass snag span stag scram scrap and chant grant pant rant amp cramp damp swamp past had mad wax tax mash rash math
+NOTE than: do not include image for this word.
+NOTE sap: Get a more obvious tree with the sap coming out in the bucket.
+NOTE lag: The ducks behind is a good one, but make the last one further behind.
+NOTE scab: do not include image for this word.
+NOTE lack: do not include image for this word.
+NOTE fang: redo snake with super large fangs.
+NOTE clank: do not include image for this word.
+NOTE clash: do not include image for this word.
+NOTE slab: do not include image for this word.
+NOTE slap: Make it a kid slapping someone on the back kindly
+NOTE slash: redo the ninja make the sword slashing clearer.
+NOTE brand: do not include image for this word.
+NOTE cram: do not include image for this word.
+NOTE crash: redo the cars crashing into each other with obvious cartoon crash indicators.
+NOTE grand: do not include image for this word.
+NOTE grasp: do not include image for this word.
+NOTE grass: redo cow image but add an arrow pointing to the grass.
+NOTE snag: do not include image for this word.
+NOTE span: do not include image for this word.
+NOTE stag: do not include image for this word.
+NOTE scram: do not include image for this word.
+NOTE scrap: do not include image for this word.
+NOTE and: do not include image for this word.
+NOTE chant: do not include image for this word.
+NOTE grant: do not include image for this word.
+NOTE pant: do not include image for this word.
+NOTE rant: do not include image for this word.
+NOTE amp: do not include image for this word.
+NOTE cramp: do not include image for this word.
+NOTE damp: do not include image for this word.
+NOTE swamp: do not include image for this word.
+NOTE past: do not include image for this word.
+NOTE had: do not include image for this word.
+NOTE mad: That is not a mad face. Folded arms girl, but get the face really really mad.
+NOTE wax: add arrow to the the candle pointing at the wax.
+NOTE tax: do not include image for this word.
+NOTE mash: do not include image for this word.
+NOTE rash: Get a the rash on the skin not the shirt.
+NOTE math: Red do the kid with the math symbols but you got multiple arms on the current image. It needs to be regular arms.
