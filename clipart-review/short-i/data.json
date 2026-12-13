@@ -7,7 +7,18 @@
   "sin": "religious; removed from the word bank (user's call)",
   "kill": "flagged in AUDIT.md; removed from the word bank (user's call)",
   "brink": "too obscure for K-1; removed from the word bank (user's call)",
-  "stint": "too obscure for K-1; removed from the word bank (user's call)"
+  "stint": "too obscure for K-1; removed from the word bank (user's call)",
+  "split": "kept as a word, no picture (user's call)",
+  "nip": "kept as a word, no picture (user's call)",
+  "did": "kept as a word, no picture (user's call)",
+  "dill": "kept as a word, no picture (user's call)",
+  "will": "kept as a word, no picture (user's call)",
+  "skill": "kept as a word, no picture (user's call)",
+  "sting": "kept as a word, no picture (user's call)",
+  "thing": "kept as a word, no picture (user's call)",
+  "mink": "kept as a word, no picture (user's call)",
+  "silk": "kept as a word, no picture (user's call)",
+  "hiss": "kept as a word, no picture (user's call)"
  },
  "words": [
   {
@@ -15,12 +26,16 @@
    "source": "bank:-it",
    "options": [
     {
-     "file": "img/bit_1.png",
-     "why": "Someone bit the apple."
+     "file": "img/bit_3.png",
+     "why": "Dog biting the mailman's leg."
     },
     {
-     "file": "img/bit_2.png",
-     "why": "The puppy bit the slipper."
+     "file": "img/bit_4.png",
+     "why": "Small dog clamped on his pant leg."
+    },
+    {
+     "file": "img/bit_5.png",
+     "why": "Running mailman, dog biting."
     }
    ]
   },
@@ -71,30 +86,16 @@
    "source": "bank:-it",
    "options": [
     {
-     "file": "img/knit_1.png",
-     "why": "Grandma knits a scarf."
+     "file": "img/knit_3.png",
+     "why": "Grandma knitting in a rocking chair."
     },
     {
-     "file": "img/knit_2.png",
-     "why": "Knitting needles and yarn."
-    }
-   ]
-  },
-  {
-   "word": "split",
-   "source": "bank:-it",
-   "options": [
-    {
-     "file": "img/split_1.png",
-     "why": "A banana split!"
+     "file": "img/knit_4.png",
+     "why": "Glasses, rocking chair, scarf on her lap."
     },
     {
-     "file": "img/split_2.png",
-     "why": "A split log."
-    },
-    {
-     "file": "img/split_3.png",
-     "why": "Doing the splits."
+     "file": "img/knit_5.png",
+     "why": "Rocking chair, cat with the yarn."
     }
    ]
   },
@@ -225,30 +226,20 @@
    ]
   },
   {
-   "word": "nip",
-   "source": "bank:-ip",
-   "options": [
-    {
-     "file": "img/nip_1.png",
-     "why": "A crab nips a toe."
-    },
-    {
-     "file": "img/nip_2.png",
-     "why": "A puppy nips."
-    }
-   ]
-  },
-  {
    "word": "drip",
    "source": "bank:-ip",
    "options": [
     {
-     "file": "img/drip_1.png",
-     "why": "A drip from the faucet."
-    },
-    {
      "file": "img/drip_2.png",
      "why": "Ice cream drips."
+    },
+    {
+     "file": "img/drip_3.png",
+     "why": "Faucet, two drops falling."
+    },
+    {
+     "file": "img/drip_5.png",
+     "why": "Close-up of the spout, two drops."
     }
    ]
   },
@@ -285,12 +276,16 @@
    "source": "bank:-ip",
    "options": [
     {
-     "file": "img/whip_1.png",
-     "why": "Whipping cream."
+     "file": "img/whip_3.png",
+     "why": "Cowboy cracking a whip."
     },
     {
-     "file": "img/whip_2.png",
-     "why": "Whipped cream."
+     "file": "img/whip_4.png",
+     "why": "A coiled cowboy whip."
+    },
+    {
+     "file": "img/whip_5.png",
+     "why": "Cowgirl swinging a whip."
     }
    ]
   },
@@ -305,20 +300,6 @@
     {
      "file": "img/bid_2.png",
      "why": "Bidding on a teddy bear."
-    }
-   ]
-  },
-  {
-   "word": "did",
-   "source": "bank:-id",
-   "options": [
-    {
-     "file": "img/did_1.png",
-     "why": "'I did it!'"
-    },
-    {
-     "file": "img/did_2.png",
-     "why": "'I did it!' at the top."
     }
    ]
   },
@@ -421,20 +402,6 @@
    ]
   },
   {
-   "word": "dill",
-   "source": "bank:-ill",
-   "options": [
-    {
-     "file": "img/dill_1.png",
-     "why": "A dill pickle."
-    },
-    {
-     "file": "img/dill_2.png",
-     "why": "Dill herb."
-    }
-   ]
-  },
-  {
    "word": "fill",
    "source": "bank:-ill",
    "options": [
@@ -491,20 +458,6 @@
    ]
   },
   {
-   "word": "will",
-   "source": "bank:-ill",
-   "options": [
-    {
-     "file": "img/will_1.png",
-     "why": "'I will do it myself!'"
-    },
-    {
-     "file": "img/will_2.png",
-     "why": "'I will go down the big slide.'"
-    }
-   ]
-  },
-  {
    "word": "chill",
    "source": "bank:-ill",
    "options": [
@@ -543,20 +496,6 @@
     {
      "file": "img/grill_2.png",
      "why": "Grilling burgers."
-    }
-   ]
-  },
-  {
-   "word": "skill",
-   "source": "bank:-ill",
-   "options": [
-    {
-     "file": "img/skill_1.png",
-     "why": "Juggling is a skill."
-    },
-    {
-     "file": "img/skill_2.png",
-     "why": "A new skill."
     }
    ]
   },
@@ -663,20 +602,6 @@
    ]
   },
   {
-   "word": "sting",
-   "source": "bank:-ing",
-   "options": [
-    {
-     "file": "img/sting_1.png",
-     "why": "A bee's sting."
-    },
-    {
-     "file": "img/sting_2.png",
-     "why": "A bee sting - ouch!"
-    }
-   ]
-  },
-  {
    "word": "string",
    "source": "bank:-ing",
    "options": [
@@ -691,20 +616,6 @@
    ]
   },
   {
-   "word": "thing",
-   "source": "bank:-ing",
-   "options": [
-    {
-     "file": "img/thing_1.png",
-     "why": "What is that thing?"
-    },
-    {
-     "file": "img/thing_2.png",
-     "why": "What is this thing?"
-    }
-   ]
-  },
-  {
    "word": "link",
    "source": "bank:-ink",
    "options": [
@@ -715,20 +626,6 @@
     {
      "file": "img/link_2.png",
      "why": "Paper chain links."
-    }
-   ]
-  },
-  {
-   "word": "mink",
-   "source": "bank:-ink",
-   "options": [
-    {
-     "file": "img/mink_1.png",
-     "why": "A mink."
-    },
-    {
-     "file": "img/mink_2.png",
-     "why": "A mink by the river."
     }
    ]
   },
@@ -849,12 +746,16 @@
    "source": "bank:cl-",
    "options": [
     {
-     "file": "img/click_1.png",
-     "why": "Click the mouse."
+     "file": "img/click_3.png",
+     "why": "Car seat buckle clicking shut."
     },
     {
-     "file": "img/click_2.png",
-     "why": "Click! Buckle up."
+     "file": "img/click_4.png",
+     "why": "Close-up of the car seat buckle."
+    },
+    {
+     "file": "img/click_5.png",
+     "why": "Baby in car seat, arrow at the buckle."
     }
    ]
   },
@@ -895,12 +796,28 @@
    "source": "bank:sl-",
    "options": [
     {
-     "file": "img/slim_1.png",
-     "why": "Slim vs wide."
+     "file": "img/slim_3.png",
+     "why": "Tall striped-shirt guy, belt cinched super tight."
     },
     {
-     "file": "img/slim_2.png",
-     "why": "A slim dog."
+     "file": "img/slim_4.png",
+     "why": "Pulling the belt tight, hourglass middle."
+    },
+    {
+     "file": "img/slim_5.png",
+     "why": "Squeeze lines at the waist."
+    },
+    {
+     "file": "img/slim_6.png",
+     "why": "Belt first: hourglass pinch, squeeze lines."
+    },
+    {
+     "file": "img/slim_7.png",
+     "why": "Tugging the belt with both hands."
+    },
+    {
+     "file": "img/slim_8.png",
+     "why": "Hourglass man, arrow at the waist."
     }
    ]
   },
@@ -923,12 +840,12 @@
    "source": "bank:br-",
    "options": [
     {
-     "file": "img/brick_1.png",
-     "why": "A brick."
+     "file": "img/brick_3.png",
+     "why": "A brick wall, nothing on top."
     },
     {
-     "file": "img/brick_2.png",
-     "why": "A brick wall."
+     "file": "img/brick_4.png",
+     "why": "Neat rows of bricks."
     }
    ]
   },
@@ -1119,12 +1036,16 @@
    "source": "bank:-st",
    "options": [
     {
-     "file": "img/fist_1.png",
-     "why": "A fist."
+     "file": "img/fist_3.png",
+     "why": "Fist facing the camera."
     },
     {
-     "file": "img/fist_2.png",
-     "why": "A fist bump."
+     "file": "img/fist_4.png",
+     "why": "Fist punching toward you."
+    },
+    {
+     "file": "img/fist_5.png",
+     "why": "Fist bump toward the viewer."
     }
    ]
   },
@@ -1181,20 +1102,6 @@
     {
      "file": "img/wrist_2.png",
      "why": "The wrist."
-    }
-   ]
-  },
-  {
-   "word": "silk",
-   "source": "bank:-lk",
-   "options": [
-    {
-     "file": "img/silk_1.png",
-     "why": "Silkworms make silk."
-    },
-    {
-     "file": "img/silk_2.png",
-     "why": "A silk scarf."
     }
    ]
   },
@@ -1273,12 +1180,12 @@
    "source": "new:-ix",
    "options": [
     {
-     "file": "img/six_1.png",
-     "why": "Six apples."
+     "file": "img/six_3.png",
+     "why": "One die face: six dots, two columns of three."
     },
     {
-     "file": "img/six_2.png",
-     "why": "Six on a die."
+     "file": "img/six_4.png",
+     "why": "Two straight columns of three."
     }
    ]
   },
@@ -1431,20 +1338,6 @@
    ]
   },
   {
-   "word": "hiss",
-   "source": "new:-iss",
-   "options": [
-    {
-     "file": "img/hiss_1.png",
-     "why": "Sss - a snake hisses."
-    },
-    {
-     "file": "img/hiss_2.png",
-     "why": "A hissing cat."
-    }
-   ]
-  },
-  {
    "word": "kiss",
    "source": "new:-iss",
    "options": [
@@ -1472,5 +1365,90 @@
     }
    ]
   }
- ]
+ ],
+ "picked": {
+  "lit": "lit_1",
+  "wit": "wit_2",
+  "grit": "grit_2",
+  "bin": "bin_2",
+  "tin": "tin_1",
+  "grin": "grin_2",
+  "shin": "shin_2",
+  "thin": "thin_2",
+  "fig": "fig_1",
+  "jig": "jig_2",
+  "rig": "rig_1",
+  "twig": "twig_2",
+  "grip": "grip_1",
+  "ship": "ship_2",
+  "bid": "bid_1",
+  "hid": "hid_2",
+  "kid": "kid_1",
+  "rid": "rid_1",
+  "grid": "grid_2",
+  "skid": "skid_2",
+  "slid": "slid_1",
+  "bill": "bill_1",
+  "fill": "fill_1",
+  "hill": "hill_2",
+  "mill": "mill_1",
+  "pill": "pill_1",
+  "chill": "chill_2",
+  "drill": "drill_1",
+  "grill": "grill_2",
+  "still": "still_2",
+  "thrill": "thrill_2",
+  "bring": "bring_1",
+  "cling": "cling_2",
+  "fling": "fling_1",
+  "sling": "sling_1",
+  "spring": "spring_3",
+  "string": "string_1",
+  "link": "link_1",
+  "pink": "pink_1",
+  "rink": "rink_1",
+  "wink": "wink_1",
+  "blink": "blink_1",
+  "drink": "drink_1",
+  "shrink": "shrink_2",
+  "stink": "stink_1",
+  "think": "think_1",
+  "cliff": "cliff_2",
+  "clip": "clip_3",
+  "slit": "slit_1",
+  "grim": "grim_2",
+  "trick": "trick_1",
+  "trim": "trim_1",
+  "skin": "skin_2",
+  "stick": "stick_2",
+  "strip": "strip_1",
+  "drift": "drift_1",
+  "hint": "hint_1",
+  "lint": "lint_1",
+  "mint": "mint_1",
+  "imp": "imp_2",
+  "limp": "limp_1",
+  "shrimp": "shrimp_2",
+  "list": "list_2",
+  "mist": "mist_1",
+  "twist": "twist_1",
+  "wrist": "wrist_2",
+  "bib": "bib_2",
+  "rib": "rib_2",
+  "crib": "crib_2",
+  "dim": "dim_1",
+  "rim": "rim_1",
+  "kick": "kick_2",
+  "lick": "lick_2",
+  "pick": "pick_1",
+  "sick": "sick_1",
+  "tick": "tick_1",
+  "chick": "chick_1",
+  "dish": "dish_2",
+  "wish": "wish_1",
+  "gift": "gift_1",
+  "lift": "lift_1",
+  "kiss": "kiss_1",
+  "miss": "miss_2"
+ }
 }

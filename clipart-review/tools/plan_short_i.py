@@ -350,3 +350,53 @@ SKIPPED = {
   "stint": "too obscure for K-1; removed from the word bank (user's call)",
 }
 DROP = set()
+
+# ---- round 2 (after the user's round-1 picks, short-i/choices-round1.txt) ----
+NOPIC = "split nip did dill will skill sting thing mink silk hiss".split()
+SKIPPED.update({w: "kept as a word, no picture (user's call)" for w in NOPIC})
+ROUND2 = {
+ "bit": [
+   ("A cartoon dog biting the leg of a mailman's trousers, the mailman with a startled yelling face, a mail bag on his shoulder and letters flying, motion lines", "Dog biting the mailman's leg.", False),
+   ("A funny scene of a small angry cartoon dog clamped onto a mailman's pant leg with its teeth, the mailman in a cap hopping and yelling, letters flying out of his bag", "Small dog clamped on his pant leg.", False),
+   ("A startled cartoon mailman with a cap and mail bag running away while a scruffy dog bites his trouser leg, letters scattering, motion lines", "Running mailman, dog biting.", False)],
+ "knit": [
+   ("A smiling grandmother sitting in a wooden rocking chair knitting a long scarf with two knitting needles, a ball of yarn on the floor beside the chair", "Grandma knitting in a rocking chair.", False),
+   ("A kind grandmother with glasses rocking in a rocking chair, knitting with two needles, the scarf hanging down onto her lap, a ball of yarn at her feet", "Glasses, rocking chair, scarf on her lap.", False),
+   ("A happy grandmother knitting in a rocking chair, a cat playing with the ball of yarn at the foot of the chair", "Rocking chair, cat with the yarn.", False)],
+ "drip": [
+   ("A kitchen faucet with two round water drops falling from the spout, one just leaving the spout and one lower down, drops filled solid black", "Faucet, two drops falling.", False),
+   ("A sink faucet with exactly two water drops dripping from the spout, drops filled solid black, small splash lines in the sink below", "Two drops and a little splash.", False),
+   ("A big close-up of a water faucet spout with two teardrop-shaped water drops dripping down, drops filled solid black", "Close-up of the spout, two drops.", False)],
+ "whip": [
+   ("A cartoon cowboy with a cowboy hat and boots cracking a long leather whip above his head, the whip curling in the air with a crack burst at the tip", "Cowboy cracking a whip.", False),
+   ("A coiled cowboy leather whip with a wooden handle", "A coiled cowboy whip.", False),
+   ("A friendly cartoon cowgirl in a cowboy hat swinging a long leather whip in a big loop, motion lines, a crack burst at the tip", "Cowgirl swinging a whip.", False)],
+ "click": [
+   (f"{C} sitting in a car seat buckling the car seat harness buckle, the two metal tongues clicking into the buckle at the child's tummy, small click lines", "Car seat buckle clicking shut.", False),
+   ("A close-up of a child's car seat harness buckle, two metal tongues snapping into the buckle, small click lines around it", "Close-up of the car seat buckle.", False),
+   ("A baby sitting in a car seat with the five-point harness straps buckled at the tummy, small click lines at the buckle, a bold arrow pointing at the buckle", "Baby in car seat, arrow at the buckle.", False)],
+ "slim": [
+   ("A very tall skinny goofy cartoon man in a striped shirt, round glasses and a bobble hat, his belt cinched super tight making his waist very slim, a big grin", "Tall striped-shirt guy, belt cinched super tight.", False),
+   ("A funny tall lanky cartoon man with glasses, a striped shirt and a pom pom hat pulling his belt very tight so his middle is pinched super slim like an hourglass, a silly face", "Pulling the belt tight, hourglass middle.", False),
+   ("A goofy beanpole cartoon man in a red and white striped shirt and bobble hat, round glasses, his waist cinched in super thin by a tight belt, comic squeeze lines at the waist", "Squeeze lines at the waist.", False)],
+ "brick": [
+   ("A brick wall", "A brick wall, nothing on top.", False),
+   ("A short brick wall seen from the front, neat rows of bricks", "Neat rows of bricks.", False)],
+ "fist": [
+   ("A closed hand making a fist facing straight toward the viewer, knuckles in front, front view", "Fist facing the camera.", False),
+   ("A cartoon child punching a fist straight toward the viewer, the big fist close up in the front, motion lines, a determined face", "Fist punching toward you.", False),
+   ("A front view of a fist bump coming toward the viewer, knuckles facing forward, little sparkles", "Fist bump toward the viewer.", False)],
+ "six": [
+   ("A single big dice face seen straight on, a square with rounded corners and six round dots filled solid black arranged in two columns of three", "One die face: six dots, two columns of three.", False),
+   ("A big square dice face, front view, exactly six solid black dots in two straight vertical columns of three dots each", "Two straight columns of three.", False)],
+}
+PLAN = [(w, src, opts + ROUND2.get(w, [])) for w, src, opts in PLAN if w not in SKIPPED]
+DROP |= {f"{w}_{n}" for w in ("bit", "knit", "whip", "click", "slim", "brick", "fist", "six") for n in (1, 2)} | {"drip_1"}
+
+# slim_3..5 drew a plain skinny man - Krea2 dropped the cinched belt. Lead with the squeeze.
+SLIM2 = [
+   ("Squeeze! A belt pulled super tight around a funny tall cartoon man's waist, pinching his middle into a tiny thin hourglass waist, his chest and hips puffing out above and below the belt, comic squeeze lines at the belt, striped shirt, bobble hat and round glasses, a silly grin", "Belt first: hourglass pinch, squeeze lines.", False),
+   ("A goofy tall cartoon man in a striped shirt and bobble hat tugging the end of his belt with both hands, the belt cinched so tight his waist is pinched tiny like an hourglass, comic squeeze lines, round glasses, a silly strained grin", "Tugging the belt with both hands.", False),
+   ("A cartoon man shaped like an hourglass, a tiny pinched waist where a tight belt is cinched, puffy striped shirt above, baggy pants below, a bobble hat and round glasses, a big goofy grin, a bold arrow pointing at the tiny waist", "Hourglass man, arrow at the waist.", False)]
+PLAN = [(w, src, opts + (SLIM2 if w == "slim" else [])) for w, src, opts in PLAN]
+DROP |= {"drip_4"}

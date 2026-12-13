@@ -1,0 +1,25 @@
+CLIPART REVIEW short-i
+PICK: lit_1 wit_2 grit_2 bin_2 tin_1 grin_2 shin_2 thin_2 fig_1 jig_2 rig_1 twig_2 grip_1 ship_2 bid_1 hid_2 kid_1 rid_1 grid_2 skid_2 slid_1 bill_1 fill_1 hill_2 mill_1 pill_1 chill_2 drill_1 grill_2 still_2 thrill_2 bring_1 cling_2 fling_1 sling_1 spring_3 string_1 link_1 pink_1 rink_1 wink_1 blink_1 drink_1 shrink_2 stink_1 think_1 cliff_2 clip_3 slit_1 grim_2 trick_1 trim_1 skin_2 stick_2 strip_1 drift_1 hint_1 lint_1 mint_1 imp_2 limp_1 shrimp_2 list_2 mist_1 twist_1 wrist_2 bib_2 rib_2 crib_2 dim_1 rim_1 kick_2 lick_2 pick_1 sick_1 tick_1 chick_1 dish_2 wish_1 gift_1 lift_1 kiss_1 miss_2
+REJECT: bit_2 bit_1 split_1 split_2 split_3 whip_1 whip_2 click_1 click_2 slim_2 slim_1 brick_1 brick_2 fist_1 fist_2 six_1 six_2 hiss_1 hiss_2 knit_1 knit_2
+REDO: bit knit split whip click slim brick fist six hiss
+UNDECIDED: nip drip did dill will skill sting thing mink silk
+NOTE bit: let's have a dog biting a mailman's leg.
+NOTE knit: This needs to be redone, the image is good, but it's got some weird artifacts. Let's put her in a rocking chair with the knitting.
+NOTE split: no picture needed for this word.
+NOTE nip: no picture needed for this word.
+NOTE drip: Redo faucet with 2 drops of water coming out.
+NOTE whip: a cowboy whip instead.
+NOTE did: no picture needed for this word.
+NOTE dill: no picture needed for this word.
+NOTE will: no picture needed for this word.
+NOTE skill: no picture needed for this word.
+NOTE sting: no picture needed for this word.
+NOTE thing: no picture needed for this word.
+NOTE mink: no picture needed for this word.
+NOTE click: Redo the belt buckle so it looks like a car seat buckle.
+NOTE slim: A funny tall guy like where's waldo, with his belt sinched in making him really slim through the middle.
+NOTE brick: Brik wall remove the bird.
+NOTE fist: Redo with a fist facing the camera.
+NOTE silk: no picture needed for this word.
+NOTE six: Get a dice face on with actual six dots, two columns of 3.
+NOTE hiss: no picture needed for this word.
