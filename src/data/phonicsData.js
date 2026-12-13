@@ -1263,26 +1263,14 @@ export const phonicsData = {
           "hasClipart": false
         },
         {
-          "word": "din",
-          "hasClipart": false
-        },
-        {
           "word": "fin",
           "hasClipart": true,
           "image": "word_fin.png"
         },
         {
-          "word": "kin",
-          "hasClipart": false
-        },
-        {
           "word": "pin",
           "hasClipart": true,
           "image": "word_pin.png"
-        },
-        {
-          "word": "sin",
-          "hasClipart": false
         },
         {
           "word": "tin",
@@ -1503,6 +1491,89 @@ export const phonicsData = {
       ]
     },
     {
+      "id": "cvc-short-i-families-ib",
+      "displayName": "Short I Families  -ib",
+      "category": "CVC",
+      "family": "Short I Families",
+      "templateType": "cvc",
+      "rime": "-ib",
+      "words": [
+        {
+          "word": "bib",
+          "hasClipart": false
+        },
+        {
+          "word": "rib",
+          "hasClipart": false
+        },
+        {
+          "word": "crib",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-i-families-im",
+      "displayName": "Short I Families  -im",
+      "category": "CVC",
+      "family": "Short I Families",
+      "templateType": "cvc",
+      "rime": "-im",
+      "words": [
+        {
+          "word": "dim",
+          "hasClipart": false
+        },
+        {
+          "word": "him",
+          "hasClipart": false
+        },
+        {
+          "word": "rim",
+          "hasClipart": false
+        },
+        {
+          "word": "grim",
+          "hasClipart": false
+        },
+        {
+          "word": "slim",
+          "hasClipart": false
+        },
+        {
+          "word": "swim",
+          "hasClipart": true,
+          "image": "word_swim.png"
+        },
+        {
+          "word": "trim",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-i-families-ix",
+      "displayName": "Short I Families  -ix",
+      "category": "CVC",
+      "family": "Short I Families",
+      "templateType": "cvc",
+      "rime": "-ix",
+      "words": [
+        {
+          "word": "fix",
+          "hasClipart": false
+        },
+        {
+          "word": "mix",
+          "hasClipart": false
+        },
+        {
+          "word": "six",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
       "id": "cvc-short-i-families-ill",
       "displayName": "Short I Families  -ill",
       "category": "Ending Blends",
@@ -1524,10 +1595,6 @@ export const phonicsData = {
         },
         {
           "word": "hill",
-          "hasClipart": false
-        },
-        {
-          "word": "kill",
           "hasClipart": false
         },
         {
@@ -1678,10 +1745,6 @@ export const phonicsData = {
           "hasClipart": false
         },
         {
-          "word": "brink",
-          "hasClipart": false
-        },
-        {
           "word": "drink",
           "hasClipart": false
         },
@@ -1695,6 +1758,122 @@ export const phonicsData = {
         },
         {
           "word": "think",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-i-families-ick",
+      "displayName": "Short I Families  -ick",
+      "category": "Ending Blends",
+      "family": "Short I Families",
+      "templateType": "blends",
+      "rime": "-ick",
+      "words": [
+        {
+          "word": "kick",
+          "hasClipart": false
+        },
+        {
+          "word": "lick",
+          "hasClipart": false
+        },
+        {
+          "word": "pick",
+          "hasClipart": false
+        },
+        {
+          "word": "sick",
+          "hasClipart": false
+        },
+        {
+          "word": "tick",
+          "hasClipart": false
+        },
+        {
+          "word": "brick",
+          "hasClipart": false
+        },
+        {
+          "word": "chick",
+          "hasClipart": false
+        },
+        {
+          "word": "click",
+          "hasClipart": false
+        },
+        {
+          "word": "stick",
+          "hasClipart": false
+        },
+        {
+          "word": "trick",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-i-families-ish",
+      "displayName": "Short I Families  -ish",
+      "category": "Ending Blends",
+      "family": "Short I Families",
+      "templateType": "blends",
+      "rime": "-ish",
+      "words": [
+        {
+          "word": "dish",
+          "hasClipart": false
+        },
+        {
+          "word": "fish",
+          "hasClipart": false
+        },
+        {
+          "word": "wish",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-i-families-ift",
+      "displayName": "Short I Families  -ift",
+      "category": "Ending Blends",
+      "family": "Short I Families",
+      "templateType": "blends",
+      "rime": "-ift",
+      "words": [
+        {
+          "word": "gift",
+          "hasClipart": false
+        },
+        {
+          "word": "lift",
+          "hasClipart": false
+        },
+        {
+          "word": "drift",
+          "hasClipart": false
+        }
+      ]
+    },
+    {
+      "id": "cvc-short-i-families-iss",
+      "displayName": "Short I Families  -iss",
+      "category": "Ending Blends",
+      "family": "Short I Families",
+      "templateType": "blends",
+      "rime": "-iss",
+      "words": [
+        {
+          "word": "hiss",
+          "hasClipart": false
+        },
+        {
+          "word": "kiss",
+          "hasClipart": false
+        },
+        {
+          "word": "miss",
           "hasClipart": false
         }
       ]
@@ -5108,10 +5287,6 @@ export const phonicsData = {
           "hasClipart": false
         },
         {
-          "word": "brink",
-          "hasClipart": false
-        },
-        {
           "word": "chunk",
           "hasClipart": false
         },
@@ -5319,10 +5494,6 @@ export const phonicsData = {
         },
         {
           "word": "spent",
-          "hasClipart": false
-        },
-        {
-          "word": "stint",
           "hasClipart": false
         },
         {
