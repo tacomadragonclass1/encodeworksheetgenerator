@@ -5,99 +5,134 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CVC Worksheet Maker</title>
   <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/cvc.css" />
 </head>
-<body>
+<body class="cvc-page">
 
-<div id="app">
+<div id="cvc-app">
 
-  <!-- ── Sidebar ───────────────────────────────────────────────────────────── -->
-  <aside id="sidebar">
-    <a id="home-link" href="index.html">&larr; All worksheet makers</a>
-    <h1>
-      CVC Worksheet
-      <span>Maker</span>
-    </h1>
+  <!-- ── Top bar ─────────────────────────────────────────────────────────── -->
+  <header id="topbar">
+    <a id="home-link" href="index.html">&larr; All makers</a>
+    <h1>CVC Worksheet Maker</h1>
+    <button id="dev-toggle" class="topbar-btn" type="button" title="Add clipart for words that have no picture">
+      ⚙ Developer
+    </button>
+  </header>
 
-    <!-- Tab nav -->
-    <div id="tab-nav">
-      <button class="tab-btn active" data-tab="generator">Generator</button>
-      <button class="tab-btn"        data-tab="developer">Developer</button>
-    </div>
+  <div id="workspace">
 
-    <!-- ── Generator panel ─────────────────────────────────────────────────── -->
-    <div id="panel-generator">
+    <!-- ── Left: sounds ─────────────────────────────────────────────────── -->
+    <aside id="left-panel" class="side-panel">
+      <div id="panel-generator" class="panel-body">
 
-      <!-- Worksheet type -->
-      <div class="control-group">
-        <label class="control-label" for="mode-select">Worksheet Type</label>
-        <select id="mode-select">
-          <option value="encode">Encode</option>
-          <option value="decode">Decode</option>
-          <option value="onset">Onset</option>
-          <option value="vowel">Vowel</option>
-          <option value="final">Final Sound</option>
-        </select>
+        <section class="card card--grow" id="sounds-card">
+          <header class="card-head">
+            <span class="step">1</span>
+            <h2>Sounds</h2>
+            <button id="clear-sounds" class="link-btn" type="button" hidden>Clear</button>
+          </header>
+
+          <div id="category-tabs" role="tablist"><!-- built by JS --></div>
+
+          <div id="pattern-selector" class="well"><!-- built by JS --></div>
+
+          <div id="sound-filters" class="sound-filters"><!-- CVC only, built by JS --></div>
+
+          <div id="chosen-sounds" class="chips" aria-live="polite"></div>
+        </section>
+
       </div>
 
-      <!-- Pattern selector -->
-      <div id="pattern-selector-wrap">
-        <div class="control-label">Phonics Patterns</div>
-        <div id="pattern-selector"><!-- built by JS --></div>
-        <div id="pattern-selection-count">0 patterns selected</div>
-      </div>
+      <!-- Developer sidebar (shown instead of the generator controls) -->
+      <div id="panel-developer" class="panel-body" style="display:none;"></div>
 
-      <!-- Drag to trade height between the Patterns and Words boxes -->
-      <div id="split-handle" class="row-resize-handle" role="separator"
-           aria-orientation="horizontal" title="Drag to resize · double-click to reset"></div>
+      <div class="edge-handle edge-handle--right" data-panel="left" role="separator"
+           aria-orientation="vertical" title="Drag to resize · double-click to reset"></div>
+    </aside>
 
-      <!-- Word selector -->
-      <div id="word-list-wrap">
-        <div class="control-label">Select Words</div>
-        <div id="word-list-container" class="empty">
-          <p style="font-size:12px;color:#5a5a7a;text-align:center;">
-            Select patterns above
-          </p>
+    <!-- ── Middle: the sheet ────────────────────────────────────────────── -->
+    <main id="stage">
+
+      <div id="stage-scroll">
+        <div id="preview-placeholder">
+          <div class="icon">📋</div>
+          <p>Your worksheet will appear here</p>
+          <small>Pick sounds on the left, then check words on the right</small>
         </div>
-        <div id="selection-badge"></div>
+
+        <div id="sheet-frame" hidden>
+          <div id="sheet-scaler">
+            <div id="worksheet"></div>
+          </div>
+        </div>
       </div>
 
-      <!-- Generate -->
-      <button id="generate-btn" disabled>Generate Worksheet</button>
+      <div id="view-bar" hidden>
+        <div class="seg seg--small" role="group" aria-label="Preview size">
+          <button type="button" data-view="fit" class="active">Fit</button>
+          <button type="button" data-view="actual">100%</button>
+        </div>
+        <span id="view-scale"></span>
+      </div>
 
-    </div><!-- /#panel-generator -->
+      <!-- Developer: paste workspace -->
+      <div id="dev-workspace" style="display:none;"></div>
+    </main>
 
-    <!-- ── Developer panel ─────────────────────────────────────────────────── -->
-    <div id="panel-developer" style="display:none;">
-      <!-- filled by developer.js -->
-    </div>
+    <!-- ── Right: worksheet type, words, output ─────────────────────────── -->
+    <aside id="right-panel" class="side-panel">
+      <div class="panel-body">
 
-    <!-- Drag the right edge to resize the whole panel -->
-    <div id="sidebar-resize-handle" role="separator" aria-orientation="vertical"
-         title="Drag to resize · double-click to reset"></div>
+        <section class="card">
+          <header class="card-head">
+            <span class="step">2</span>
+            <h2>Worksheet type</h2>
+          </header>
+          <div id="mode-buttons" class="mode-grid" role="radiogroup" aria-label="Worksheet type">
+            <button type="button" data-mode="encode" class="active" title="Picture → student writes the whole word">Encode</button>
+            <button type="button" data-mode="decode" title="Word → student matches the picture">Decode</button>
+            <button type="button" data-mode="onset"  title="Fill in the first sound">Onset</button>
+            <button type="button" data-mode="vowel"  title="Fill in the vowel">Vowel</button>
+            <button type="button" data-mode="final"  title="Fill in the last sound">Final</button>
+          </div>
+        </section>
 
-  </aside>
+        <section class="card card--grow" id="words-card">
+          <header class="card-head">
+            <span class="step">3</span>
+            <h2>Words</h2>
+            <span id="word-count" class="count-pill">0 / 10</span>
+          </header>
+          <div id="word-tools" class="word-tools" hidden>
+            <span id="word-summary"></span>
+            <button id="random-words" class="link-btn" type="button" title="Pick up to 10 at random">Random</button>
+            <button id="clear-words" class="link-btn" type="button">Clear</button>
+          </div>
+          <div id="word-list-container" class="well empty">
+            <p class="empty-note">Pick sounds on the left</p>
+          </div>
+        </section>
 
-  <!-- ── Preview / workspace area ──────────────────────────────────────────── -->
-  <main id="preview-area">
+        <section class="card card--actions">
+          <button id="copy-btn" class="primary-btn" type="button" disabled>Copy image</button>
+          <div class="action-row">
+            <button id="download-btn" class="secondary-btn" type="button" disabled>Download PNG</button>
+            <button id="shuffle-btn" class="secondary-btn" type="button" hidden>Shuffle pictures</button>
+          </div>
+          <div id="action-status" class="action-status" aria-live="polite"></div>
+        </section>
 
-    <!-- Generator: placeholder + worksheet -->
-    <div id="preview-placeholder">
-      <div class="icon">📋</div>
-      <p>Your worksheet will appear here</p>
-      <small>Select patterns, pick your words, and click Generate</small>
-    </div>
+      </div>
 
-    <div id="worksheet" style="display:none;"></div>
+      <div class="edge-handle edge-handle--left" data-panel="right" role="separator"
+           aria-orientation="vertical" title="Drag to resize · double-click to reset"></div>
+    </aside>
 
-    <!-- Developer: paste workspace -->
-    <div id="dev-workspace" style="display:none;">
-      <!-- filled by developer.js -->
-    </div>
-
-  </main>
-
+  </div>
 </div>
 
+<script src="public/vendor/html-to-image.js"></script>
 <script type="module" src="src/app.js"></script>
 </body>
 </html>

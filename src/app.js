@@ -1,102 +1,118 @@
 import { phonicsData }   from './data/phonicsData.js';
 import { getGraphemes }  from './phonicsUtils.js';
 import { initDeveloper } from './developer.js';
-import { initSidebarResize } from './sidebarResize.js';
+import { initPanelResize } from './panelResize.js';
 
 // ── Overrides (populated from clipartOverrides.json at startup) ──────────────
 // Maps word string → image filename for words added via the Developer tab.
 const overrides = new Map();
 
+const MAX_WORDS = 10;   // rows on one worksheet
+
 // ── State ────────────────────────────────────────────────────────────────────
 const state = {
   selectedPatternIds: new Set(),
-  selectedWords: [],
+  selectedWords: [],      // in the order they were checked = row order
   mode: 'encode',
   cvcOnset: '',    // '' = off; otherwise CVC words with this onset are offered
   cvcEnding: '',   // same for the final sound; both set → must match both
+  category: 'CVC', // which pattern tab is showing
 };
 
 const CVC_PATTERNS = phonicsData.patterns.filter(p => p.category === 'CVC');
 
+// Tab order follows teaching order, not the order of the data file.
+const CATEGORY_ORDER = ['CVC', 'CVCe', 'Beginning Blends', 'Ending Blends', 'Vowel Teams & Diphthongs'];
+const CATEGORY_SHORT = {
+  'CVC': 'CVC',
+  'CVCe': 'CVCe',
+  'Beginning Blends': 'Begin blends',
+  'Ending Blends': 'End blends',
+  'Vowel Teams & Diphthongs': 'Vowel teams',
+};
+const CATEGORIES = [
+  ...CATEGORY_ORDER.filter(c => phonicsData.patterns.some(p => p.category === c)),
+  ...[...new Set(phonicsData.patterns.map(p => p.category))].filter(c => !CATEGORY_ORDER.includes(c)),
+];
+
 // ── DOM refs ─────────────────────────────────────────────────────────────────
-const patternSelector    = document.getElementById('pattern-selector');
-const patternCountEl     = document.getElementById('pattern-selection-count');
-const wordListContainer  = document.getElementById('word-list-container');
-const selectionBadge     = document.getElementById('selection-badge');
-const generateBtn        = document.getElementById('generate-btn');
-const previewPlaceholder = document.getElementById('preview-placeholder');
-const worksheet          = document.getElementById('worksheet');
-const modeSelect         = document.getElementById('mode-select');
+const $ = id => document.getElementById(id);
+const categoryTabs       = $('category-tabs');
+const patternSelector    = $('pattern-selector');
+const soundFiltersEl     = $('sound-filters');
+const chosenSoundsEl     = $('chosen-sounds');
+const clearSoundsBtn     = $('clear-sounds');
+const modeButtons        = $('mode-buttons');
+const wordListContainer  = $('word-list-container');
+const wordCountEl        = $('word-count');
+const wordToolsEl        = $('word-tools');
+const wordSummaryEl      = $('word-summary');
+const stageScroll        = $('stage-scroll');
+const previewPlaceholder = $('preview-placeholder');
+const sheetFrame         = $('sheet-frame');
+const sheetScaler        = $('sheet-scaler');
+const worksheet          = $('worksheet');
+const viewBar            = $('view-bar');
+const viewScaleEl        = $('view-scale');
+const copyBtn            = $('copy-btn');
+const downloadBtn        = $('download-btn');
+const shuffleBtn         = $('shuffle-btn');
+const actionStatus       = $('action-status');
+const devToggle          = $('dev-toggle');
+const panelGenerator     = $('panel-generator');
+const panelDeveloper     = $('panel-developer');
+const devWorkspace       = $('dev-workspace');
 
-// Tab elements
-const tabBtns       = document.querySelectorAll('.tab-btn');
-const panelGenerator = document.getElementById('panel-generator');
-const panelDeveloper = document.getElementById('panel-developer');
-const devWorkspace   = document.getElementById('dev-workspace');
-
-// ── Tab switching ─────────────────────────────────────────────────────────────
-let activeTab = 'generator';
+// ── Developer mode ───────────────────────────────────────────────────────────
+// Developer is a maintenance tool (add clipart for words without a picture),
+// so it lives behind a top-bar button instead of a tab next to the generator.
+let devMode = false;
 let devInstance = null;
-// Remember whether the generator had a worksheet showing when we left it
-let generatorMainState = 'placeholder';
 
-function switchTab(name) {
-  if (name === activeTab) return;
+function setDevMode(on) {
+  devMode = on;
+  document.body.classList.toggle('dev-mode', on);
+  devToggle.classList.toggle('active', on);
+  devToggle.textContent = on ? '← Back to maker' : '⚙ Developer';
+  panelGenerator.style.display = on ? 'none' : '';
+  panelDeveloper.style.display = on ? '' : 'none';
+  devWorkspace.style.display   = on ? '' : 'none';
 
-  if (name === 'generator') {
-    panelDeveloper.style.display = 'none';
-    devWorkspace.style.display   = 'none';
-    panelGenerator.style.display = '';
-    // Restore generator main area to its previous state
-    if (generatorMainState === 'worksheet') {
-      previewPlaceholder.style.display = 'none';
-      worksheet.style.display          = 'block';
-    } else {
-      previewPlaceholder.style.display = '';
-      worksheet.style.display          = 'none';
-    }
-    devInstance?.teardown();
-  } else {
-    // Save generator main state before hiding it
-    generatorMainState = worksheet.style.display === 'none' ? 'placeholder' : 'worksheet';
-    panelGenerator.style.display     = 'none';
-    previewPlaceholder.style.display = 'none';
-    worksheet.style.display          = 'none';
-    panelDeveloper.style.display     = '';
-    devWorkspace.style.display       = '';
-
+  if (on) {
     if (!devInstance) {
-      devInstance = initDeveloper(
-        phonicsData, overrides, panelDeveloper, devWorkspace, onOverrideSaved
-      );
+      devInstance = initDeveloper(phonicsData, overrides, panelDeveloper, devWorkspace, onOverrideSaved);
     } else {
       devInstance.refresh();
     }
+  } else {
+    devInstance?.teardown();
+    fitSheet();
   }
-
-  activeTab = name;
-  tabBtns.forEach(b => b.classList.toggle('active', b.dataset.tab === name));
 }
 
 function onOverrideSaved(word, _filename) {
   // overrides Map already updated by developer.js before this is called.
-  // If any patterns are currently selected, the new word should now be
-  // visible and selectable in the generator word list.
+  // The new picture should show up in the word list and on the sheet.
   refreshOnsetOptions();
-  if (hasSource()) {
-    renderWordList();
-    updateGenerateButton();
-  }
+  renderWordList();
+  renderSheet();
 }
 
 // ── Init ─────────────────────────────────────────────────────────────────────
 async function init() {
   await loadOverrides();
-  buildPatternPanel();
-  setupModeSelect();
-  generateBtn.addEventListener('click', onGenerate);
-  tabBtns.forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
-  updateGenerateButton();
+  buildCategoryTabs();
+  buildSoundFilters();
+  renderPatternGrid();
+  renderChips();
+  setupModeButtons();
+  setupWordTools();
+  setupView();
+  setupOutput();
+  devToggle.addEventListener('click', () => setDevMode(!devMode));
+  initPanelResize();
+  renderWordList();
+  renderSheet();
 }
 
 async function loadOverrides() {
@@ -112,43 +128,158 @@ async function loadOverrides() {
   }
 }
 
-// ── Pattern panel (toggle buttons) ───────────────────────────────────────────
-function buildPatternPanel() {
-  const groups = {};
-  for (const pat of phonicsData.patterns) {
-    if (!groups[pat.category]) groups[pat.category] = [];
-    groups[pat.category].push(pat);
+// ── 1 · Sounds: category tabs ────────────────────────────────────────────────
+function buildCategoryTabs() {
+  categoryTabs.innerHTML = '';
+  for (const cat of CATEGORIES) {
+    const tab = document.createElement('button');
+    tab.type = 'button';
+    tab.className = 'cat-tab';
+    tab.dataset.cat = cat;
+    tab.setAttribute('role', 'tab');
+    tab.title = cat;
+    tab.innerHTML = `<span>${CATEGORY_SHORT[cat] || cat}</span><span class="cat-badge" hidden></span>`;
+    tab.addEventListener('click', () => {
+      state.category = cat;
+      renderPatternGrid();
+    });
+    categoryTabs.appendChild(tab);
+  }
+}
+
+function updateCategoryTabs() {
+  for (const tab of categoryTabs.children) {
+    const cat = tab.dataset.cat;
+    tab.classList.toggle('active', cat === state.category);
+    tab.setAttribute('aria-selected', cat === state.category);
+    let n = 0;
+    for (const id of state.selectedPatternIds) {
+      if (phonicsData.patterns.find(p => p.id === id)?.category === cat) n++;
+    }
+    if (cat === 'CVC' && hasSoundFilter()) n += (state.cvcOnset ? 1 : 0) + (state.cvcEnding ? 1 : 0);
+    const badge = tab.querySelector('.cat-badge');
+    badge.hidden = n === 0;
+    badge.textContent = n;
+  }
+}
+
+// Sub-groups inside a tab so 50 buttons aren't one undifferentiated wall.
+function subgroupOf(pat) {
+  const r = pat.rime.toLowerCase();
+  if (pat.category === 'Beginning Blends') {
+    if (r.startsWith('s')) return 's-blends';
+    if (r[1] === 'l') return 'l-blends';
+    if (r[1] === 'r') return 'r-blends';
+    return 'Other';
+  }
+  if (pat.category === 'Vowel Teams & Diphthongs') return '';
+  const v = [...r].find(ch => 'aeiou'.includes(ch));
+  if (!v) return 'Any vowel';
+  return `${pat.category === 'CVCe' ? 'Long' : 'Short'} ${v}`;
+}
+
+function renderPatternGrid() {
+  const pats = phonicsData.patterns.filter(p => p.category === state.category);
+  const groups = new Map();
+  for (const p of pats) {
+    const g = subgroupOf(p);
+    if (!groups.has(g)) groups.set(g, []);
+    groups.get(g).push(p);
   }
 
   patternSelector.innerHTML = '';
-
-  for (const [cat, pats] of Object.entries(groups)) {
+  for (const [label, list] of groups) {
     const group = document.createElement('div');
     group.className = 'pattern-category-group';
-
-    const catLabel = document.createElement('div');
-    catLabel.className   = 'pattern-category-label';
-    catLabel.textContent = cat;
-    group.appendChild(catLabel);
-
-    const btnRow = document.createElement('div');
-    btnRow.className = 'pattern-btns';
-
-    for (const pat of pats) {
+    if (label) {
+      const lbl = document.createElement('div');
+      lbl.className   = 'pattern-category-label';
+      lbl.textContent = label;
+      group.appendChild(lbl);
+    }
+    const row = document.createElement('div');
+    row.className = 'pattern-btns';
+    for (const pat of list) {
       const btn = document.createElement('button');
+      btn.type         = 'button';
       btn.className    = 'pattern-btn';
       btn.dataset.id   = pat.id;
       btn.textContent  = pat.rime;
       btn.title        = pat.displayName;
-      btn.addEventListener('click', () => togglePattern(pat.id, btn));
-      btnRow.appendChild(btn);
+      btn.classList.toggle('active', state.selectedPatternIds.has(pat.id));
+      btn.addEventListener('click', () => togglePattern(pat.id));
+      row.appendChild(btn);
     }
-
-    group.appendChild(btnRow);
-    if (cat === 'CVC') SOUND_FILTERS.forEach(f => group.appendChild(buildSoundFilterRow(f)));
+    group.appendChild(row);
     patternSelector.appendChild(group);
   }
-  refreshOnsetOptions();
+  patternSelector.scrollTop = 0;
+
+  soundFiltersEl.hidden = state.category !== 'CVC';
+  updateCategoryTabs();
+}
+
+function togglePattern(patId) {
+  if (state.selectedPatternIds.has(patId)) state.selectedPatternIds.delete(patId);
+  else state.selectedPatternIds.add(patId);
+  patternSelector.querySelector(`[data-id="${CSS.escape(patId)}"]`)
+    ?.classList.toggle('active', state.selectedPatternIds.has(patId));
+  onSourceChanged();
+}
+
+// Everything picked, across all tabs, as removable chips.
+function renderChips() {
+  chosenSoundsEl.innerHTML = '';
+  const chips = [];
+  for (const id of state.selectedPatternIds) {
+    const pat = phonicsData.patterns.find(p => p.id === id);
+    if (pat) chips.push([pat.rime, () => togglePatternFromChip(id)]);
+  }
+  for (const f of SOUND_FILTERS) {
+    const v = state[f.stateKey];
+    if (v) chips.push([`${f.key} ${v}`, () => setSoundFilter(f, '')]);
+  }
+
+  if (chips.length === 0) {
+    const none = document.createElement('span');
+    none.className = 'chips-empty';
+    none.textContent = 'Nothing picked yet';
+    chosenSoundsEl.appendChild(none);
+  }
+  for (const [text, remove] of chips) {
+    const chip = document.createElement('span');
+    chip.className = 'chip';
+    chip.textContent = text;
+    const x = document.createElement('button');
+    x.type = 'button';
+    x.textContent = '×';
+    x.title = `Remove ${text}`;
+    x.addEventListener('click', remove);
+    chip.appendChild(x);
+    chosenSoundsEl.appendChild(chip);
+  }
+  clearSoundsBtn.hidden = chips.length === 0;
+}
+
+function togglePatternFromChip(id) {
+  state.selectedPatternIds.delete(id);
+  patternSelector.querySelector(`[data-id="${CSS.escape(id)}"]`)?.classList.remove('active');
+  onSourceChanged();
+}
+
+clearSoundsBtn.addEventListener('click', () => {
+  state.selectedPatternIds.clear();
+  for (const f of SOUND_FILTERS) setSoundFilter(f, '', false);
+  patternSelector.querySelectorAll('.pattern-btn.active').forEach(b => b.classList.remove('active'));
+  onSourceChanged();
+});
+
+function onSourceChanged() {
+  pruneDeselectedWords();
+  renderChips();
+  updateCategoryTabs();
+  renderWordList();
+  renderSheet();
 }
 
 // ── Same-onset / same-ending filters (CVC) ───────────────────────────────────
@@ -179,6 +310,12 @@ function matchesSoundFilters(word) {
   return SOUND_FILTERS.some(f => state[f.stateKey] && parts[f.key] === state[f.stateKey]);
 }
 
+function buildSoundFilters() {
+  soundFiltersEl.innerHTML = '';
+  for (const f of SOUND_FILTERS) soundFiltersEl.appendChild(buildSoundFilterRow(f));
+  refreshOnsetOptions();
+}
+
 function buildSoundFilterRow(f) {
   const row = document.createElement('div');
   row.className = 'onset-row';
@@ -191,15 +328,20 @@ function buildSoundFilterRow(f) {
   f.select    = document.createElement('select');
   f.select.id = `${f.key}-select`;
   f.select.className = 'sound-filter-select';
-  f.select.addEventListener('change', () => {
-    state[f.stateKey] = f.select.value;
-    f.select.classList.toggle('active', !!f.select.value);
-    onSourceChanged();
-  });
+  f.select.addEventListener('change', () => setSoundFilter(f, f.select.value));
 
   row.appendChild(lbl);
   row.appendChild(f.select);
   return row;
+}
+
+function setSoundFilter(f, value, notify = true) {
+  state[f.stateKey] = value;
+  if (f.select) {
+    f.select.value = value;
+    f.select.classList.toggle('active', !!value);
+  }
+  if (notify) onSourceChanged();
 }
 
 // Each dropdown lists every onset/ending in the CVC bank, with its word count.
@@ -254,39 +396,6 @@ function* selectedWordEntries() {
   }
 }
 
-function togglePattern(patId, btn) {
-  if (state.selectedPatternIds.has(patId)) {
-    state.selectedPatternIds.delete(patId);
-    btn.classList.remove('active');
-  } else {
-    state.selectedPatternIds.add(patId);
-    btn.classList.add('active');
-  }
-  onSourceChanged();
-}
-
-function onSourceChanged() {
-  pruneDeselectedWords();
-  updatePatternCount();
-  renderWordList();
-  updateGenerateButton();
-  worksheet.innerHTML      = '';
-  worksheet.style.display  = 'none';
-  previewPlaceholder.style.display = '';
-}
-
-function updatePatternCount() {
-  const n = state.selectedPatternIds.size;
-  let text = `${n} pattern${n === 1 ? '' : 's'} selected`;
-  const sounds = [
-    state.cvcOnset  && `onset ${state.cvcOnset}`,
-    state.cvcEnding && `ending ${state.cvcEnding}`,
-  ].filter(Boolean).join(' or ');
-  if (sounds) text = n === 0 ? sounds[0].toUpperCase() + sounds.slice(1) : `${text} + ${sounds}`;
-  patternCountEl.textContent = text;
-  patternCountEl.classList.toggle('has-selection', hasSource());
-}
-
 function pruneDeselectedWords() {
   const available = new Set(getAvailableWords().map(e => e.word));
   state.selectedWords = state.selectedWords.filter(w => available.has(w));
@@ -321,30 +430,27 @@ function buildWordMap() {
   return map;
 }
 
-// ── Word list ─────────────────────────────────────────────────────────────────
+// ── 3 · Words ─────────────────────────────────────────────────────────────────
 function renderWordList() {
   wordListContainer.innerHTML = '';
-
   const available = getAvailableWords();
 
   if (available.length === 0) {
     wordListContainer.classList.add('empty');
     wordListContainer.innerHTML =
-      `<p style="font-size:12px;color:#5a5a7a;text-align:center;padding:8px;">${hasSource() ? 'No words for this selection' : 'Select patterns above'}</p>`;
-    updateBadge();
+      `<p class="empty-note">${hasSource() ? 'No words for this selection' : 'Pick sounds on the left'}</p>`;
+    wordToolsEl.hidden = true;
+    updateWordCount();
     return;
   }
 
   wordListContainer.classList.remove('empty');
-
-  const hdr = document.createElement('div');
-  hdr.className   = 'word-list-header';
+  wordToolsEl.hidden = false;
   const noPic = available.filter(e => !e.hasImage).length;
-  hdr.textContent = `${available.length} word${available.length > 1 ? 's' : ''} available`
-    + (noPic ? ` · ${noPic} without picture` : '');
-  wordListContainer.appendChild(hdr);
+  wordSummaryEl.textContent = `${available.length} word${available.length > 1 ? 's' : ''}`
+    + (noPic ? ` · ${noPic} no picture` : '');
 
-  const byRime     = {};
+  const byRime = {};
   for (const e of available) {
     if (!byRime[e.rime]) byRime[e.rime] = [];
     byRime[e.rime].push(e);
@@ -360,9 +466,9 @@ function renderWordList() {
 
   for (const entries of tiers) {
     for (const e of entries) {
-      const rime = e.rime;
       const row = document.createElement('div');
       row.className = 'word-item';
+      row.dataset.word = e.word;
       if (!e.hasImage) {
         row.classList.add('no-picture');
         row.title = 'No picture yet — the worksheet leaves a blank box to paste one into';
@@ -380,12 +486,13 @@ function renderWordList() {
 
       cb.addEventListener('change', () => {
         if (cb.checked) {
+          if (state.selectedWords.length >= MAX_WORDS) { cb.checked = false; return; }
           if (!state.selectedWords.includes(e.word)) state.selectedWords.push(e.word);
         } else {
           state.selectedWords = state.selectedWords.filter(x => x !== e.word);
         }
-        updateBadge();
-        updateGenerateButton();
+        updateWordCount();
+        renderSheet();
       });
 
       row.appendChild(cb);
@@ -394,61 +501,215 @@ function renderWordList() {
       if (showTags) {
         const tag       = document.createElement('span');
         tag.className   = 'word-pattern-tag';
-        tag.textContent = rime;
+        tag.textContent = e.rime;
         row.appendChild(tag);
       }
 
-      row.addEventListener('click', e => { if (e.target !== cb) cb.click(); });
+      row.addEventListener('click', ev => {
+        if (ev.target !== cb && ev.target !== lbl && !cb.disabled) cb.click();
+      });
       wordListContainer.appendChild(row);
     }
   }
 
-  updateBadge();
+  updateWordCount();
 }
 
-function updateBadge() {
+// Counter in the card header; at the cap, unchecked words grey out.
+function updateWordCount() {
   const n = state.selectedWords.length;
-  if (n === 0) {
-    selectionBadge.textContent = '';
-    return;
-  }
-  if (n > 10) {
-    selectionBadge.textContent = `${n} selected — first 10 will be used`;
-    selectionBadge.style.color = '#66aaff';
-  } else {
-    selectionBadge.textContent = `${n} selected — ready!`;
-    selectionBadge.style.color = '#66cc88';
+  wordCountEl.textContent = `${n} / ${MAX_WORDS}`;
+  wordCountEl.classList.toggle('some', n > 0 && n < MAX_WORDS);
+  wordCountEl.classList.toggle('full', n >= MAX_WORDS);
+  wordCountEl.title = n >= MAX_WORDS ? 'The sheet is full — uncheck a word to swap it' : '';
+
+  const full = n >= MAX_WORDS;
+  for (const row of wordListContainer.querySelectorAll('.word-item')) {
+    const cb = row.querySelector('input');
+    const capped = full && !cb.checked;
+    cb.disabled = capped;
+    row.classList.toggle('capped', capped);
   }
 }
 
-// ── Worksheet mode (encode / decode / onset / vowel / final) ─────────────────
-function setupModeSelect() {
-  modeSelect.addEventListener('change', () => {
-    state.mode = modeSelect.value;
-    // Clear any displayed worksheet so it doesn't misrepresent the new mode
-    worksheet.innerHTML     = '';
-    worksheet.style.display = 'none';
-    previewPlaceholder.style.display = '';
+function setupWordTools() {
+  $('clear-words').addEventListener('click', () => {
+    state.selectedWords = [];
+    renderWordList();
+    renderSheet();
+  });
+  // Random fill: pictured words first, so a random sheet isn't full of blanks.
+  $('random-words').addEventListener('click', () => {
+    const avail = getAvailableWords();
+    const shuffle = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(p => p[1]);
+    const pick = [...shuffle(avail.filter(e => e.hasImage)), ...shuffle(avail.filter(e => !e.hasImage))]
+      .slice(0, MAX_WORDS).map(e => e.word);
+    state.selectedWords = pick;
+    renderWordList();
+    renderSheet();
   });
 }
 
-// ── Generate button state ─────────────────────────────────────────────────────
-function updateGenerateButton() {
-  generateBtn.disabled = !hasSource() || state.selectedWords.length === 0;
+// ── 2 · Worksheet type ───────────────────────────────────────────────────────
+function setupModeButtons() {
+  modeButtons.addEventListener('click', ev => {
+    const btn = ev.target.closest('button[data-mode]');
+    if (!btn) return;
+    state.mode = btn.dataset.mode;
+    for (const b of modeButtons.querySelectorAll('button')) {
+      b.classList.toggle('active', b === btn);
+      b.setAttribute('aria-checked', b === btn);
+    }
+    renderSheet();
+  });
 }
 
-// ── Generate ──────────────────────────────────────────────────────────────────
-function onGenerate() {
-  if (!hasSource()) return;
+// ── The sheet: rebuilt live on every change ──────────────────────────────────
+function renderSheet() {
+  const words = state.selectedWords.slice(0, MAX_WORDS);
+  const ready = words.length > 0;
 
-  const words = state.selectedWords.slice(0, 10);
+  previewPlaceholder.style.display = ready ? 'none' : '';
+  sheetFrame.hidden = !ready;
+  viewBar.hidden    = !ready;
+  copyBtn.disabled     = !ready;
+  downloadBtn.disabled = !ready;
+  shuffleBtn.hidden    = state.mode !== 'decode';
+  shuffleBtn.disabled  = !ready || words.length < 2;
+  setStatus('');
+
+  worksheet.innerHTML = '';
+  if (!ready) return;
 
   const wordMap = buildWordMap();
-  if (state.mode === 'decode') {
-    renderWorksheetDecode(words, wordMap);
-  } else {
-    renderWorksheet(words, wordMap);
+  if (state.mode === 'decode') renderWorksheetDecode(words, wordMap);
+  else                         renderWorksheet(words, wordMap);
+  fitSheet();
+}
+
+// ── Preview size: Fit (whole page in view) or 100% ───────────────────────────
+// Fit is recomputed whenever the window, a panel, or the browser zoom changes
+// the space in the middle. The copied image is always full size either way.
+const VIEW_KEY = 'cvc.view';
+let viewMode = 'fit';
+
+function setupView() {
+  try { if (localStorage.getItem(VIEW_KEY) === 'actual') viewMode = 'actual'; } catch {}
+  for (const b of viewBar.querySelectorAll('button[data-view]')) {
+    b.classList.toggle('active', b.dataset.view === viewMode);
+    b.addEventListener('click', () => {
+      viewMode = b.dataset.view;
+      try { localStorage.setItem(VIEW_KEY, viewMode); } catch {}
+      for (const o of viewBar.querySelectorAll('button[data-view]')) o.classList.toggle('active', o === b);
+      fitSheet();
+    });
   }
+  const ro = new ResizeObserver(() => fitSheet());
+  ro.observe(stageScroll);
+  ro.observe(worksheet);     // grows as pictures load
+}
+
+function fitSheet() {
+  if (sheetFrame.hidden || devMode) return;
+  const w = worksheet.offsetWidth;
+  const h = worksheet.offsetHeight;
+  if (!w || !h) return;
+
+  const cs   = getComputedStyle(stageScroll);
+  const padX = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight);
+  const padY = parseFloat(cs.paddingTop)  + parseFloat(cs.paddingBottom);
+  const availW = stageScroll.clientWidth  - padX;
+  const availH = stageScroll.clientHeight - padY;
+
+  let s = 1;
+  if (viewMode === 'fit') s = Math.max(0.2, Math.min(1, availW / w, availH / h));
+
+  sheetScaler.style.transform = s === 1 ? '' : `scale(${s})`;
+  sheetFrame.style.width  = `${Math.floor(w * s)}px`;
+  sheetFrame.style.height = `${Math.floor(h * s)}px`;
+  stageScroll.classList.toggle('fit', viewMode === 'fit');
+
+  const zoom = Math.round(window.devicePixelRatio * 100);
+  viewScaleEl.textContent = viewMode === 'fit'
+    ? (s < 1 ? `Showing ${Math.round(s * 100)}% so the whole page fits` : 'Showing actual size')
+    : 'Actual size — scroll to see it all';
+  viewScaleEl.title = `Browser zoom/pixel ratio ≈ ${zoom}%. Copy image always makes a full-size picture.`;
+}
+
+// ── Output: copy / download a full-resolution picture of the sheet ───────────
+const EXPORT_SCALE = 2;   // 740px sheet → 1480px image: crisp when printed
+
+function setStatus(text, isError = false) {
+  actionStatus.textContent = text;
+  actionStatus.classList.toggle('error', isError);
+}
+
+async function waitForImages(root) {
+  await Promise.all([...root.querySelectorAll('img')].map(img =>
+    img.complete ? null : new Promise(r => { img.onload = img.onerror = r; })));
+  if (document.fonts?.ready) await document.fonts.ready;
+}
+
+async function sheetBlob() {
+  if (!window.htmlToImage) throw new Error('image library did not load');
+  await waitForImages(worksheet);
+  return window.htmlToImage.toBlob(worksheet, {
+    pixelRatio: EXPORT_SCALE,
+    backgroundColor: '#ffffff',
+    style: { boxShadow: 'none', borderRadius: '0', margin: '0' },
+  });
+}
+
+function downloadBlob(blob) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  const words = state.selectedWords.slice(0, 3).join('-');
+  a.download = `cvc-${state.mode}-${words || 'worksheet'}.png`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+
+function setupOutput() {
+  copyBtn.addEventListener('click', async () => {
+    copyBtn.disabled = true;
+    setStatus('Making picture…');
+    try {
+      if (!navigator.clipboard?.write || !window.ClipboardItem) throw new Error('no clipboard');
+      // Pass the promise straight in so the click still counts as the user's
+      // permission by the time the image is ready (Chrome/Safari need this).
+      await navigator.clipboard.write([new ClipboardItem({ 'image/png': sheetBlob() })]);
+      setStatus('Copied! Paste it into your document (Ctrl+V).');
+    } catch (err) {
+      console.warn('[cvc] clipboard copy failed, downloading instead', err);
+      try {
+        downloadBlob(await sheetBlob());
+        setStatus('This browser blocked copying, so it was downloaded instead.');
+      } catch (err2) {
+        console.error('[cvc] export failed', err2);
+        setStatus('Could not make the picture. Take a screenshot instead.', true);
+      }
+    } finally {
+      copyBtn.disabled = false;
+    }
+  });
+
+  downloadBtn.addEventListener('click', async () => {
+    downloadBtn.disabled = true;
+    setStatus('Making picture…');
+    try {
+      downloadBlob(await sheetBlob());
+      setStatus('Downloaded.');
+    } catch (err) {
+      console.error('[cvc] export failed', err);
+      setStatus('Could not make the picture. Take a screenshot instead.', true);
+    } finally {
+      downloadBtn.disabled = false;
+    }
+  });
+
+  shuffleBtn.addEventListener('click', () => renderSheet());
 }
 
 // ── Missing-sound modes ───────────────────────────────────────────────────────
@@ -467,10 +728,6 @@ function getBlankIndexes(word, category, mode) {
 
 // ── Worksheet render ──────────────────────────────────────────────────────────
 function renderWorksheet(words, wordMap) {
-  previewPlaceholder.style.display = 'none';
-  worksheet.style.display          = 'block';
-  worksheet.innerHTML              = '';
-
   for (const wordStr of words) {
     const entry = wordMap[wordStr] || { word: wordStr, hasClipart: false };
     worksheet.appendChild(buildRow(entry));
@@ -502,7 +759,6 @@ function buildClipartCell(entry) {
     const img    = document.createElement('img');
     img.src      = `public/images/${entry.image}`;
     img.alt      = entry.word;
-    img.loading  = 'lazy';
     img.onerror  = () => {
       cell.innerHTML = '';
       const miss       = document.createElement('div');
@@ -576,10 +832,6 @@ function derange(arr) {
 }
 
 function renderWorksheetDecode(words, wordMap) {
-  previewPlaceholder.style.display = 'none';
-  worksheet.style.display          = 'block';
-  worksheet.innerHTML              = '';
-
   const entries = words.map(w => wordMap[w] || { word: w, hasClipart: false, image: null, category: '' });
   const images  = entries.map(e => e.image);
   const shuffled = derange(images);
@@ -609,7 +861,6 @@ function buildDecodeRow(entry, shuffledImage) {
     const img    = document.createElement('img');
     img.src      = `public/images/${shuffledImage}`;
     img.alt      = '';
-    img.loading  = 'lazy';
     cell.appendChild(img);
   }
   row.appendChild(cell);
@@ -619,5 +870,3 @@ function buildDecodeRow(entry, shuffledImage) {
 
 // ── Boot ──────────────────────────────────────────────────────────────────────
 init();
-
-initSidebarResize();

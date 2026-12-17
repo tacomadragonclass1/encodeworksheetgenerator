@@ -36,15 +36,23 @@ then visit `http://localhost:8000`.
 
 ---
 
-## How to use
+## How to use (`cvc.html`)
 
-1. **Phonics Pattern** — pick a pattern from the dropdown (grouped by category: CVC, CVCe, Beginning Blends, Ending Blends, Vowel Teams)
-2. **Number of Problems** — choose 4–8
-3. **Select Words** — only words with clipart appear; check the ones you want
-   - If you pick fewer than needed, words repeat to fill the count
-   - If you pick more than needed, extras are trimmed
-4. **Generate Worksheet** — click the button; the preview appears on the right
-5. **Screenshot** — take a screenshot of the white worksheet area and paste into your worksheet document
+Three columns: **sounds** on the left, the **sheet** in the middle, **type, words and output** on the right.
+
+1. **Sounds** — pick a category tab (CVC, CVCe, blends, vowel teams), then click patterns.
+   CVC also has *Same onset / Same ending*. Everything picked shows as chips (× to remove).
+2. **Worksheet type** — Encode, Decode, or one missing sound (Onset / Vowel / Final).
+3. **Words** — check up to 10 (one row each, in the order checked). *Random* fills 10, pictured words first.
+4. The sheet updates live. **Fit** scales it to the window (and to browser zoom); **100%** is actual size.
+5. **Copy image** puts a full-resolution PNG (2×) on the clipboard — paste into your document.
+   *Download PNG* saves it instead. Decode adds *Shuffle pictures*.
+
+Drag either side panel's inner edge to resize it (double-click to reset). Sizes are remembered per browser.
+**⚙ Developer** (top right) is the add-missing-clipart tool.
+
+The image export uses `public/vendor/html-to-image.js` (html-to-image 1.11.11, MIT), vendored so it
+works on school networks that block CDNs.
 
 ---
 
