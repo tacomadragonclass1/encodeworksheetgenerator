@@ -1,6 +1,7 @@
 import { phonicsData }   from './data/phonicsData.js';
 import { getGraphemes }  from './phonicsUtils.js';
 import { initDeveloper } from './developer.js';
+import { initSidebarResize } from './sidebarResize.js';
 
 // ── Overrides (populated from clipartOverrides.json at startup) ──────────────
 // Maps word string → image filename for words added via the Developer tab.
@@ -618,3 +619,5 @@ function buildDecodeRow(entry, shuffledImage) {
 
 // ── Boot ──────────────────────────────────────────────────────────────────────
 init();
+
+initSidebarResize();

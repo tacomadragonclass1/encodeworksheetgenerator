@@ -26,7 +26,8 @@ body {
 
 /* ── Sidebar ────────────────────────────────────────────────────────────── */
 #sidebar {
-  width: 380px;
+  width: var(--sidebar-w, 380px);
+  min-width: 300px;
   flex-shrink: 0;
   background: #12122a;
   color: #dcdcf0;
@@ -39,6 +40,52 @@ body {
   position: sticky;
   top: 0;
 }
+
+/* ── Resize handles ─────────────────────────────────────────────────────── */
+#sidebar-resize-handle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 8px;
+  height: 100%;
+  cursor: col-resize;
+  z-index: 5;
+  touch-action: none;
+}
+#sidebar-resize-handle::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0; right: 0;
+  width: 3px;
+  background: transparent;
+  transition: background 0.12s;
+}
+#sidebar-resize-handle:hover::after,
+#sidebar-resize-handle.dragging::after { background: #6c63ff; }
+
+.row-resize-handle {
+  flex-shrink: 0;
+  height: 10px;
+  margin: -14px 0;         /* sits in the 18px gap between the two boxes */
+  cursor: row-resize;
+  position: relative;
+  touch-action: none;
+}
+.row-resize-handle::after {
+  content: '';
+  position: absolute;
+  left: 30%; right: 30%;
+  top: 3px;
+  height: 4px;
+  border-radius: 2px;
+  background: #3a3a60;
+  transition: background 0.12s;
+}
+.row-resize-handle:hover::after,
+.row-resize-handle.dragging::after { background: #6c63ff; left: 0; right: 0; }
+
+body.resizing-col, body.resizing-col * { cursor: col-resize !important; user-select: none !important; }
+body.resizing-row, body.resizing-row * { cursor: row-resize !important; user-select: none !important; }
 
 #home-link {
   font-size: 12px;
@@ -89,7 +136,7 @@ body {
   flex-direction: column;
   gap: 6px;
   flex: 1;
-  min-height: 0;
+  min-height: 80px;
 }
 
 #pattern-selector {
@@ -210,11 +257,18 @@ body {
   flex-direction: column;
   gap: 7px;
   flex-shrink: 0;
-  max-height: 230px;
+  height: var(--words-h, 300px);
+  min-height: 90px;
 }
 
 #word-list-container {
+  flex: 1;
+  min-height: 0;
   overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  align-content: start;
+  gap: 3px 6px;
   background: #1e1e3a;
   border: 1px solid #3a3a60;
   border-radius: 10px;
@@ -237,6 +291,7 @@ body {
   margin-bottom: 4px;
   text-transform: uppercase;
   letter-spacing: 0.06em;
+  grid-column: 1 / -1;
 }
 
 .word-item {
@@ -249,7 +304,6 @@ body {
   user-select: none;
   transition: background 0.1s;
   background: #2a2a4a;
-  margin-bottom: 3px;
   border: 1px solid #44446a;
 }
 
